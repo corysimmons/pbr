@@ -50,7 +50,7 @@ const q=new URLSearchParams(location.search)
 const sizes=[1024,2048,4096]
 let resolution=sizes.includes(+q.get('size'))?+q.get('size'):2048
 const sizeLabel=n=>n/1024+'K'
-let s={...defaults},current,seq=0,stage,request,compare=false
+let s={...defaults},current,seq=0,stage,request,compare=q.get('person')==='1'
 // Keep edits only for the lifetime of this page. A shared URL seeds the
 // same per-material memory as a slider edit, including after a round trip.
 const surfaces=new Map()
@@ -86,6 +86,8 @@ function refresh(save=true){
   remember()
   if(location.search.includes('&'))history.replaceState(null,'','?m='+current.id+(resolution===2048?'':'&size='+resolution))
  }
+ $('person').setAttribute('aria-pressed',compare)
+ $('person').classList.toggle('on',compare)
  $('hdri').value=s.hdri;$('sky').checked=s.sky;$('sky').disabled=!s.hdri
  $('hdrcredit').hidden=!s.hdri;$('hdrcredit').href='https://polyhaven.com/a/'+s.hdri
  for(let [,id,,lo,hi,step] of fields){
@@ -112,6 +114,7 @@ const link=()=>{
  const u=new URL(location.origin+location.pathname)
  u.searchParams.set('m',current.id)
  u.searchParams.set('preset','1')
+ if(compare)u.searchParams.set('person','1')
  if(resolution!==2048)u.searchParams.set('size',resolution)
  for(let k of Object.keys(defaults))if(s[k]!== (current.defaults[k]??defaults[k]))u.searchParams.set(k,s[k])
  return u.href
@@ -129,8 +132,6 @@ $('spin').onclick=()=>{s.spin=!s.spin;refresh()}
 $('person').onclick=()=>{
  if(!current)return
  compare=!compare
- $('person').setAttribute('aria-pressed',compare)
- $('person').classList.toggle('on',compare)
  refresh(false)
 }
 $('center').onclick=()=>stage?.center()

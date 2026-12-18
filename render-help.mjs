@@ -24,7 +24,7 @@ const samples={
  sky:['refinery',{hdri:'venice_sunset',env:1.1},false,true]
 }
 const bundle=await build({
- stdin:{contents:"export {createStage} from './stage.js';export {previewPath} from './request.js'",resolveDir:process.cwd()},
+ stdin:{contents:"export {createStage} from './stage.js';export {dimensions} from './dimensions.js';export {previewPath} from './request.js'",resolveDir:process.cwd()},
  bundle:true,write:false,format:'iife',globalName:'Preview'
 })
 const browser=await chromium.launch({args:['--enable-unsafe-swiftshader']})
@@ -61,7 +61,7 @@ try{
    for(const [i,value] of [low,high].entries()){
     config[key]=value
     if(key==='rig'&&value===2)Object.assign(config,{azimuth:-62,elevation:15})
-    stage.update(config,null,false,id)
+    stage.update(config,Preview.dimensions(config.shape,1,config.tiles),false,id)
     stage.controls.object.position.setLength(config.shape==='Sphere'?3.95:2.1)
     stage.controls.update()
     const frame=()=>new Promise(resolve=>requestAnimationFrame(resolve))
@@ -70,7 +70,7 @@ try{
      await frame()
     }
     await frame()
-    stage.update(config,null,false,id)
+    stage.update(config,Preview.dimensions(config.shape,1,config.tiles),false,id)
     await frame()
     await frame()
     const x=i*240

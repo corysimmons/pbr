@@ -62,6 +62,7 @@ export function createStage(canvas) {
  const key=new T.DirectionalLight(),rim=new T.DirectionalLight(),amb=new T.HemisphereLight(0xcee6ff,0xc0a68e,.38)
  rim.position.set(-3,2,-4);scene.add(key,rim,amb)
  const u=Object.fromEntries(Object.entries({rough:0,metal:0,bump:1,relief:1,base:.5,view:0,heights:null,details:null,packed:null,turn:0}).map(([k,value])=>[k,{value}]))
+ u.surfaceSpan={value:new T.Vector2()}
  u.seam={value:new T.Vector2(1e-8,1e-8)}
  const mat=new T.MeshStandardMaterial({metalness:1,roughness:1,side:T.DoubleSide})
  const mesh=new T.Mesh(new T.BufferGeometry(),mat)
@@ -72,15 +73,34 @@ export function createStage(canvas) {
  scene.add(shade)
  mat.onBeforeCompile=shader=>{
     Object.assign(shader.uniforms,u)
-    shader.vertexShader='attribute float reliefFade; uniform float relief,base; uniform vec2 seam;\n'+shader.vertexShader.replace('#include <displacementmap_vertex>',`
-      float resolution=320.;
-      float elevation=textureLod(displacementMap,vDisplacementMapUv,max(0.,log2(float(textureSize(displacementMap,0).x)*displacementMapTransform[0][0]/resolution))).r;
-      float dist=clamp((elevation-base)*relief,-.5,.5);
+    shader.vertexShader='attribute float reliefFade; uniform float relief,base; uniform vec2 seam, surfaceSpan; varying vec2 vReliefSlope;\n'+shader.vertexShader.replace('#include <displacementmap_vertex>',`
+      // Filter the height field at mesh spacing. The normal map retains the fine detail.
+      float resolution=${small?'108.':'174.'};
+      vec2 texel=vec2(displacementMapTransform[0][0],displacementMapTransform[1][1])/resolution;
+      float lod=max(0.,log2(float(textureSize(displacementMap,0).x)*texel.y));
+      vec2 p=vDisplacementMapUv;
+      float dist=clamp((textureLod(displacementMap,p,lod).r-base)*relief,-.5,.5);
       // Non-integer repeats can sample different heights at a closed UV seam.
       vec2 border=min(uv,1.-uv);
       float fade=min(reliefFade,min(smoothstep(0.,seam.x,border.x+1e-7),smoothstep(0.,seam.y,border.y+1e-7)));
-      transformed+=normalize(objectNormal)*dist*displacementScale*fade;`)
-    shader.fragmentShader='uniform float rough,metal,base,bump,relief,view,turn; uniform sampler2D heights,details,packed;\n'+shader.fragmentShader
+      transformed+=normalize(objectNormal)*dist*displacementScale*fade;
+      // Light the broad slopes of the same displaced surface on all preview shapes.
+      const float radius=2.1;
+      float lightingLod=lod+log2(radius);
+      texel*=radius;
+      vec4 nearHeights=vec4(
+        textureLod(displacementMap,p-vec2(texel.x,0.),lightingLod).r,
+        textureLod(displacementMap,p+vec2(texel.x,0.),lightingLod).r,
+        textureLod(displacementMap,p-vec2(0.,texel.y),lightingLod).r,
+        textureLod(displacementMap,p+vec2(0.,texel.y),lightingLod).r);
+      vec4 heights=clamp((nearHeights-base)*relief,-.5,.5);
+      vec2 slope=(heights.xz-heights.yw)*(resolution*displacementScale*fade)/(2.*radius*surfaceSpan);
+      vReliefSlope=slope*inversesqrt(1.+.45*dot(slope,slope));`)
+    shader.fragmentShader='varying vec2 vReliefSlope; uniform float rough,metal,base,bump,relief,view,turn; uniform sampler2D heights,details,packed;\n'+shader.fragmentShader
+      .replace('#include <normal_fragment_maps>',`#include <normal_fragment_maps>
+      #ifdef USE_NORMALMAP_TANGENTSPACE
+        normal=normalize(normal+tbn*vec3(vReliefSlope*.65,0.));
+      #endif`)
       .replace('#include <roughnessmap_fragment>','#include <roughnessmap_fragment>\nroughnessFactor=clamp(roughnessFactor+rough,.0,1.);')
       .replace('#include <metalnessmap_fragment>','#include <metalnessmap_fragment>\nmetalnessFactor=clamp(metalnessFactor+metal,.0,1.);')
       .replace('#include <opaque_fragment>',`#include <opaque_fragment>
@@ -191,6 +211,7 @@ export function createStage(canvas) {
     mat.color.set(s.tint);mat.aoMapIntensity=s.ao;mat.normalScale.set(s.bump,s.bump)
     for(let k of ['base','rough','metal','bump','relief'])u[k].value=s[k]
     u.view.value=['render','albedo','normal','rough','metal','ao','height'].indexOf(s.channel)
+    u.surfaceSpan.value.set(size.uvWidth,size.uvHeight)
     mat.displacementScale=s.depthScale
     let angle=s.azimuth*Math.PI/180,up=s.elevation*Math.PI/180
     let [hue,edge,e,fill]=[[0xfff2df,0xcaddff,1,1],[0xfff4e8,0xffffff,1.4,.9],[0xff9145,0x88caff,.54,1.4],[0xd8eaff,0xffbe8d,.23,.3]][s.rig]

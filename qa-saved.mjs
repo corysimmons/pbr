@@ -1,13 +1,15 @@
 import assert from 'node:assert/strict'
 import {chromium} from 'playwright'
 const url=process.argv[2]||'http://127.0.0.1:5341/'
+const index=await (await fetch(url+'maps/index.json')).json()
+const cryo=index.find(m=>m.id==='cryogen')
 const browser=await chromium.launch({args:['--enable-unsafe-swiftshader','--disable-quic']})
 try{
  for(const mobile of [false,true]){
   const page=await browser.newPage({isMobile:mobile,hasTouch:mobile,viewport:mobile?{width:390,height:844}:{width:1460,height:960}})
   const errors=[]
   page.on('pageerror',e=>errors.push(e.message))
-  const ready=()=>page.waitForFunction(()=>document.querySelector('#loading')?.hidden)
+  const ready=()=>page.locator('#loading[hidden]').waitFor({state:'attached'})
   const open=async link=>{await page.goto(link,{waitUntil:'domcontentloaded'});await ready()}
   const reload=async()=>{await page.reload({waitUntil:'domcontentloaded'});await ready()}
   const tap=sel=>mobile?page.tap(sel):page.click(sel)
@@ -17,7 +19,7 @@ try{
   const defaults=async()=>{
    assert.equal(await input('tiles'),'1')
    assert.equal(await input('scale'),'1')
-   assert.equal(await input('depthScale'),'0.045')
+   assert.equal(+await input('depthScale'),cryo.defaults.depthScale)
    assert.equal(await input('channel'),'render')
    assert.equal(await page.getAttribute('#Cube','aria-pressed'),'true')
   }
