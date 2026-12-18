@@ -1,4671 +1,4671 @@
 {
- "ablativecarbon": {
-  "accent": "#929597",
-  "color": "#373a39",
-  "contrast": 58.3,
-  "metallic": 0.38,
-  "roughness": 0.479
- },
- "ablativediver": {
-  "accent": "#43220d",
-  "color": "#514b46",
-  "contrast": 63.8,
-  "metallic": 0.375,
-  "roughness": 0.615
- },
- "ablativesiren": {
-  "accent": "#631206",
-  "color": "#3f241d",
-  "contrast": 35.2,
-  "metallic": 0.136,
-  "roughness": 0.456
- },
- "abutment": {
-  "accent": "#96928b",
-  "color": "#928f87",
-  "contrast": 11.7,
-  "metallic": 0.0,
-  "roughness": 0.81
- },
- "airlockcryo": {
-  "accent": "#716046",
-  "color": "#9b9484",
-  "contrast": 40.5,
-  "metallic": 0.298,
-  "roughness": 0.413
- },
- "airlockforge": {
-  "accent": "#ac7e0a",
-  "color": "#9d7418",
-  "contrast": 16.0,
-  "metallic": 0.081,
-  "roughness": 0.47
- },
- "airlockwarden": {
-  "accent": "#38341e",
-  "color": "#535041",
-  "contrast": 34.9,
-  "metallic": 0.211,
-  "roughness": 0.53
- },
- "alluviumc": {
-  "accent": "#878c8f",
-  "color": "#6c6b6a",
-  "contrast": 19.4,
-  "metallic": 0.0,
-  "roughness": 0.75
- },
- "alluviumd": {
-  "accent": "#a87853",
-  "color": "#a77853",
-  "contrast": 5.5,
-  "metallic": 0.0,
-  "roughness": 0.74
- },
- "alluviumn": {
-  "accent": "#7d664a",
-  "color": "#7f6b52",
-  "contrast": 14.6,
-  "metallic": 0.0,
-  "roughness": 0.74
- },
- "alluviumv": {
-  "accent": "#544539",
-  "color": "#3a3331",
-  "contrast": 13.2,
-  "metallic": 0.0,
-  "roughness": 0.7
- },
- "aquifercanyon": {
-  "accent": "#664027",
-  "color": "#77583f",
-  "contrast": 21.4,
-  "metallic": 0.0,
-  "roughness": 0.35
- },
- "aquiferlunar": {
-  "accent": "#8a847d",
-  "color": "#9a9792",
-  "contrast": 13.0,
-  "metallic": 0.0,
-  "roughness": 0.41
- },
- "aquiferobsidian": {
-  "accent": "#4f4e4c",
-  "color": "#393737",
-  "contrast": 15.7,
-  "metallic": 0.0,
-  "roughness": 0.36
- },
- "aquifersulfur": {
-  "accent": "#bda25d",
-  "color": "#867854",
-  "contrast": 27.8,
-  "metallic": 0.0,
-  "roughness": 0.44
- },
- "armaturebeacon": {
-  "accent": "#8a3227",
-  "color": "#874036",
-  "contrast": 14.0,
-  "metallic": 0.117,
-  "roughness": 0.379
- },
- "armaturefield": {
-  "accent": "#524f3d",
-  "color": "#565544",
-  "contrast": 26.9,
-  "metallic": 0.148,
-  "roughness": 0.426
- },
- "armaturelunar": {
-  "accent": "#988f7e",
-  "color": "#aaa395",
-  "contrast": 9.9,
-  "metallic": 0.06,
-  "roughness": 0.46
- },
- "armaturerail": {
-  "accent": "#ac6d02",
-  "color": "#9e6816",
-  "contrast": 16.6,
-  "metallic": 0.117,
-  "roughness": 0.439
- },
- "armorhidec": {
-  "accent": "#48432c",
-  "color": "#484733",
-  "contrast": 19.1,
-  "metallic": 0.126,
-  "roughness": 0.489
- },
- "armorhided": {
-  "accent": "#4d4b36",
-  "color": "#444330",
-  "contrast": 13.3,
-  "metallic": 0.141,
-  "roughness": 0.49
- },
- "armorhiden": {
-  "accent": "#867253",
-  "color": "#534a34",
-  "contrast": 21.9,
-  "metallic": 0.106,
-  "roughness": 0.53
- },
- "armorhidev": {
-  "accent": "#472e14",
-  "color": "#3c3621",
-  "contrast": 15.5,
-  "metallic": 0.12,
-  "roughness": 0.47
- },
- "armorybeacon": {
-  "accent": "#982a15",
-  "color": "#8f3e2f",
-  "contrast": 21.4,
-  "metallic": 0.091,
-  "roughness": 0.53
- },
- "armorymarine": {
-  "accent": "#22373e",
-  "color": "#4a565b",
-  "contrast": 42.2,
-  "metallic": 0.212,
-  "roughness": 0.476
- },
- "armoryrail": {
-  "accent": "#ad7000",
-  "color": "#a46c10",
-  "contrast": 15.6,
-  "metallic": 0.107,
-  "roughness": 0.509
- },
- "armorystorm": {
-  "accent": "#313437",
-  "color": "#3f4041",
-  "contrast": 23.4,
-  "metallic": 0.14,
-  "roughness": 0.55
- },
- "ashcrete": {
-  "accent": "#888581",
-  "color": "#84827e",
-  "contrast": 8.4,
-  "metallic": 0.0,
-  "roughness": 0.78
- },
- "baffleflame": {
-  "accent": "#b35e1e",
-  "color": "#984e1d",
-  "contrast": 15.4,
-  "metallic": 0.0,
-  "roughness": 0.78
- },
- "bafflenight": {
-  "accent": "#233041",
-  "color": "#2a3645",
-  "contrast": 7.2,
-  "metallic": 0.0,
-  "roughness": 0.69
- },
- "baffleolive": {
-  "accent": "#413921",
-  "color": "#48402a",
-  "contrast": 5.3,
-  "metallic": 0.0,
-  "roughness": 0.69
- },
- "bafflesand": {
-  "accent": "#997d53",
-  "color": "#9f855c",
-  "contrast": 6.1,
-  "metallic": 0.0,
-  "roughness": 0.75
- },
- "basin": {
-  "accent": "#3d4853",
-  "color": "#38414b",
-  "contrast": 18.4,
-  "metallic": 0.0,
-  "roughness": 0.78
- },
- "bastioncryo": {
-  "accent": "#5a4e3d",
-  "color": "#99958d",
-  "contrast": 48.4,
-  "metallic": 0.416,
-  "roughness": 0.427
- },
- "bastionforge": {
-  "accent": "#ad8103",
-  "color": "#8c680b",
-  "contrast": 22.8,
-  "metallic": 0.115,
-  "roughness": 0.489
- },
- "bastionwarden": {
-  "accent": "#403722",
-  "color": "#474538",
-  "contrast": 31.7,
-  "metallic": 0.161,
-  "roughness": 0.504
- },
- "blackout": {
-  "accent": "#101516",
-  "color": "#121617",
-  "contrast": 14.4,
-  "metallic": 0.112,
-  "roughness": 0.42
- },
- "blastcoal": {
-  "accent": "#7a766f",
-  "color": "#76736c",
-  "contrast": 9.9,
-  "metallic": 0.0,
-  "roughness": 0.79
- },
- "blastpolar": {
-  "accent": "#a49c8f",
-  "color": "#ada69b",
-  "contrast": 6.3,
-  "metallic": 0.0,
-  "roughness": 0.82
- },
- "blastquarry": {
-  "accent": "#86827a",
-  "color": "#89867e",
-  "contrast": 10.0,
-  "metallic": 0.0,
-  "roughness": 0.77
- },
- "blastrust": {
-  "accent": "#964e2f",
-  "color": "#975539",
-  "contrast": 11.6,
-  "metallic": 0.0,
-  "roughness": 0.75
- },
- "blockadecryo": {
-  "accent": "#665c4c",
-  "color": "#8f897c",
-  "contrast": 34.7,
-  "metallic": 0.199,
-  "roughness": 0.426
- },
- "blockadeforge": {
-  "accent": "#b98b09",
-  "color": "#936a0d",
-  "contrast": 20.6,
-  "metallic": 0.092,
-  "roughness": 0.5
- },
- "blockadewarden": {
-  "accent": "#3b3923",
-  "color": "#434034",
-  "contrast": 20.8,
-  "metallic": 0.146,
-  "roughness": 0.508
- },
- "bone": {
-  "accent": "#bdb3a1",
-  "color": "#bdb3a2",
-  "contrast": 5.6,
-  "metallic": 0.06,
-  "roughness": 0.57
- },
- "bore": {
-  "accent": "#828a92",
-  "color": "#848a91",
-  "contrast": 3.5,
-  "metallic": 1.0,
-  "roughness": 0.35
- },
  "brake": {
+  "color": "#302e2a",
   "accent": "#53504b",
-  "color": "#25231f",
-  "contrast": 30.6,
+  "contrast": 21.17,
   "metallic": 0.0,
-  "roughness": 0.28
- },
- "brass": {
-  "accent": "#f6c858",
-  "color": "#fad362",
-  "contrast": 10.1,
-  "metallic": 1.0,
-  "roughness": 0.33
- },
- "breach": {
-  "accent": "#9d9281",
-  "color": "#9f9585",
-  "contrast": 8.8,
-  "metallic": 0.0,
-  "roughness": 0.82
- },
- "breakerbeacon": {
-  "accent": "#7e1306",
-  "color": "#7f2214",
-  "contrast": 5.6,
-  "metallic": 0.08,
-  "roughness": 0.39
- },
- "breakerboxcarbon": {
-  "accent": "#d7dcdf",
-  "color": "#9fa1a2",
-  "contrast": 70.9,
-  "metallic": 0.741,
-  "roughness": 0.457
- },
- "breakerboxdiver": {
-  "accent": "#7c441a",
-  "color": "#816a5c",
-  "contrast": 70.7,
-  "metallic": 0.472,
-  "roughness": 0.537
- },
- "breakerboxsiren": {
-  "accent": "#8b4a23",
-  "color": "#764d3f",
-  "contrast": 65.4,
-  "metallic": 0.274,
-  "roughness": 0.442
- },
- "breakerfield": {
-  "accent": "#5b5941",
-  "color": "#5b5942",
-  "contrast": 6.7,
-  "metallic": 0.122,
-  "roughness": 0.439
- },
- "breakerlunar": {
-  "accent": "#aea695",
-  "color": "#b1aa9b",
-  "contrast": 3.3,
-  "metallic": 0.07,
-  "roughness": 0.51
- },
- "breakerstorm": {
-  "accent": "#252629",
-  "color": "#202224",
-  "contrast": 4.8,
-  "metallic": 0.11,
-  "roughness": 0.47
- },
- "bulkhead": {
-  "accent": "#021d2e",
-  "color": "#112432",
-  "contrast": 15.5,
-  "metallic": 0.12,
-  "roughness": 0.42
- },
- "bulkmat": {
-  "accent": "#3b3735",
-  "color": "#474544",
-  "contrast": 11.2,
-  "metallic": 0.0,
-  "roughness": 0.78
- },
- "burnt": {
-  "accent": "#6d200f",
-  "color": "#6f2719",
-  "contrast": 5.7,
-  "metallic": 0.111,
-  "roughness": 0.49
- },
- "cablerib": {
-  "accent": "#666769",
-  "color": "#484849",
-  "contrast": 28.1,
-  "metallic": 0.0,
-  "roughness": 0.64
- },
- "canopybeacon": {
-  "accent": "#81301d",
-  "color": "#7a3b2b",
-  "contrast": 25.2,
-  "metallic": 0.04,
-  "roughness": 0.56
- },
- "canopymarine": {
-  "accent": "#162c39",
-  "color": "#3b4c55",
-  "contrast": 33.0,
-  "metallic": 0.105,
-  "roughness": 0.571
- },
- "canopyrail": {
-  "accent": "#ad7317",
-  "color": "#a27232",
-  "contrast": 13.8,
-  "metallic": 0.03,
-  "roughness": 0.61
- },
- "canopystorm": {
-  "accent": "#5c5a55",
-  "color": "#383734",
-  "contrast": 21.0,
-  "metallic": 0.05,
-  "roughness": 0.56
- },
- "canvasflame": {
-  "accent": "#b95f03",
-  "color": "#934a12",
-  "contrast": 17.1,
-  "metallic": 0.0,
-  "roughness": 0.79
- },
- "canvasnight": {
-  "accent": "#172c3c",
-  "color": "#213340",
-  "contrast": 6.3,
-  "metallic": 0.0,
-  "roughness": 0.72
- },
- "canvasolive": {
-  "accent": "#3f3723",
-  "color": "#403925",
-  "contrast": 3.1,
-  "metallic": 0.0,
-  "roughness": 0.68
- },
- "canvassand": {
-  "accent": "#9f8258",
-  "color": "#9d8157",
-  "contrast": 4.6,
-  "metallic": 0.0,
-  "roughness": 0.78
- },
- "capstancryo": {
-  "accent": "#543f22",
-  "color": "#877f70",
-  "contrast": 51.2,
-  "metallic": 0.293,
-  "roughness": 0.417
- },
- "capstanforge": {
-  "accent": "#b07e12",
-  "color": "#936a1d",
-  "contrast": 27.9,
-  "metallic": 0.112,
-  "roughness": 0.49
- },
- "capstanwarden": {
-  "accent": "#6f6350",
-  "color": "#686358",
-  "contrast": 46.2,
-  "metallic": 0.286,
-  "roughness": 0.497
- },
- "carbide": {
-  "accent": "#848a90",
-  "color": "#848a90",
-  "contrast": 4.9,
-  "metallic": 1.0,
-  "roughness": 0.37
- },
- "carbonbathc": {
-  "accent": "#c3dde3",
-  "color": "#bac0c1",
-  "contrast": 35.0,
-  "metallic": 0.863,
-  "roughness": 0.548
- },
- "carbonbathd": {
-  "accent": "#dfe4e7",
-  "color": "#b0b2b4",
-  "contrast": 46.7,
-  "metallic": 0.837,
-  "roughness": 0.557
- },
- "carbonbathn": {
-  "accent": "#735020",
-  "color": "#79694c",
-  "contrast": 43.2,
-  "metallic": 0.276,
-  "roughness": 0.597
- },
- "carbonbathv": {
-  "accent": "#41270c",
-  "color": "#513e2c",
-  "contrast": 55.3,
-  "metallic": 0.202,
-  "roughness": 0.67
- },
- "carrierbeacon": {
-  "accent": "#8b1b0a",
-  "color": "#792215",
-  "contrast": 5.9,
-  "metallic": 0.12,
-  "roughness": 0.5
- },
- "carrierfield": {
-  "accent": "#525040",
-  "color": "#4f4c3d",
-  "contrast": 5.1,
-  "metallic": 0.11,
-  "roughness": 0.51
- },
- "carrierlunar": {
-  "accent": "#b6ad9d",
-  "color": "#b6ae9e",
-  "contrast": 3.0,
-  "metallic": 0.05,
-  "roughness": 0.559
- },
- "carrierrail": {
-  "accent": "#ad7100",
-  "color": "#9b6505",
-  "contrast": 9.9,
-  "metallic": 0.1,
-  "roughness": 0.59
- },
- "cast": {
-  "accent": "#8d796b",
-  "color": "#bfbfc2",
-  "contrast": 34.9,
-  "metallic": 0.906,
-  "roughness": 0.563
- },
- "catwalk": {
-  "accent": "#d4d8dc",
-  "color": "#c9cdd1",
-  "contrast": 7.9,
-  "metallic": 1.0,
-  "roughness": 0.41
- },
- "caulk": {
-  "accent": "#292728",
-  "color": "#282727",
-  "contrast": 5.5,
-  "metallic": 0.0,
-  "roughness": 0.5
- },
- "cellfield": {
-  "accent": "#5f5943",
-  "color": "#5d5843",
-  "contrast": 26.7,
-  "metallic": 0.126,
-  "roughness": 0.415
- },
- "celllunar": {
-  "accent": "#8d8370",
-  "color": "#a59f90",
-  "contrast": 14.5,
-  "metallic": 0.07,
-  "roughness": 0.44
- },
- "cellmarine": {
-  "accent": "#2a3b40",
-  "color": "#3a4749",
-  "contrast": 28.1,
-  "metallic": 0.155,
-  "roughness": 0.375
- },
- "cellrail": {
-  "accent": "#b57901",
-  "color": "#8f5d0b",
-  "contrast": 20.0,
-  "metallic": 0.09,
-  "roughness": 0.44
- },
- "ceramiccarbon": {
-  "accent": "#181a1a",
-  "color": "#171918",
-  "contrast": 5.4,
-  "metallic": 0.0,
-  "roughness": 0.37
- },
- "ceramicflight": {
-  "accent": "#9f998f",
-  "color": "#9e988f",
-  "contrast": 2.9,
-  "metallic": 0.0,
-  "roughness": 0.39
- },
- "ceramichazmat": {
-  "accent": "#ac853f",
-  "color": "#ac8641",
-  "contrast": 2.7,
-  "metallic": 0.0,
-  "roughness": 0.359
- },
- "ceramicsignal": {
-  "accent": "#576b6a",
-  "color": "#5b6a69",
-  "contrast": 5.3,
-  "metallic": 0.0,
-  "roughness": 0.389
- },
- "chainc": {
-  "accent": "#8d867c",
-  "color": "#b7b8b9",
-  "contrast": 34.0,
-  "metallic": 0.855,
-  "roughness": 0.473
- },
- "chaind": {
-  "accent": "#9e9991",
-  "color": "#b0b0b0",
-  "contrast": 39.4,
-  "metallic": 0.843,
-  "roughness": 0.462
- },
- "chainn": {
-  "accent": "#a27640",
-  "color": "#8e7b62",
-  "contrast": 41.0,
-  "metallic": 0.4,
-  "roughness": 0.504
- },
- "chainv": {
-  "accent": "#846949",
-  "color": "#78716a",
-  "contrast": 50.0,
-  "metallic": 0.544,
-  "roughness": 0.508
- },
- "chalk": {
-  "accent": "#aa6b5a",
-  "color": "#aa6d5d",
-  "contrast": 6.6,
-  "metallic": 0.072,
-  "roughness": 0.63
+  "roughness": 0.328
  },
  "chalkaeroshell": {
+  "color": "#8a867d",
   "accent": "#949083",
-  "color": "#827e75",
-  "contrast": 9.6,
-  "metallic": 0.04,
-  "roughness": 0.32
- },
- "chalkbabbitt": {
-  "accent": "#b5b3ae",
-  "color": "#bcbcba",
-  "contrast": 7.7,
-  "metallic": 0.838,
-  "roughness": 0.393
- },
- "chalkburnline": {
-  "accent": "#7e6d59",
-  "color": "#7d6f5c",
-  "contrast": 35.6,
+  "contrast": 18.2,
   "metallic": 0.0,
-  "roughness": 0.71
- },
- "chalkcoburn": {
-  "accent": "#898274",
-  "color": "#a8a59d",
-  "contrast": 26.2,
-  "metallic": 0.406,
-  "roughness": 0.573
- },
- "chalkcoldroll": {
-  "accent": "#d3d6d7",
-  "color": "#c5c7c7",
-  "contrast": 11.5,
-  "metallic": 0.948,
-  "roughness": 0.364
- },
- "chalkcrevasse": {
-  "accent": "#a29a8b",
-  "color": "#a39b8d",
-  "contrast": 10.9,
-  "metallic": 0.0,
-  "roughness": 0.46
- },
- "chalkcrosstie": {
-  "accent": "#847c72",
-  "color": "#918d85",
-  "contrast": 11.0,
-  "metallic": 0.0,
-  "roughness": 0.7
- },
- "chalkcrusher": {
-  "accent": "#9a8b76",
-  "color": "#958a79",
-  "contrast": 16.7,
-  "metallic": 0.0,
-  "roughness": 0.69
- },
- "chalkderelict": {
-  "accent": "#a09988",
-  "color": "#bbbcb9",
-  "contrast": 17.0,
-  "metallic": 0.584,
-  "roughness": 0.473
- },
- "chalkdocklift": {
-  "accent": "#a59f93",
-  "color": "#bbbbb9",
-  "contrast": 21.2,
-  "metallic": 0.596,
-  "roughness": 0.503
- },
- "chalkferrule": {
-  "accent": "#d1d6d8",
-  "color": "#c7cbcc",
-  "contrast": 9.7,
-  "metallic": 0.98,
-  "roughness": 0.385
- },
- "chalkfibreboard": {
-  "accent": "#9f988b",
-  "color": "#969086",
-  "contrast": 8.7,
-  "metallic": 0.0,
-  "roughness": 0.75
- },
- "chalkfieldpack": {
-  "accent": "#9b978c",
-  "color": "#8e8b82",
-  "contrast": 9.9,
-  "metallic": 0.0,
-  "roughness": 0.78
- },
- "chalkfiltersock": {
-  "accent": "#9c968c",
-  "color": "#9b958c",
-  "contrast": 7.6,
-  "metallic": 0.0,
-  "roughness": 0.84
- },
- "chalkfissures": {
-  "accent": "#a09788",
-  "color": "#9c9385",
-  "contrast": 13.5,
-  "metallic": 0.0,
-  "roughness": 0.67
- },
- "chalkforeman": {
-  "accent": "#9e978b",
-  "color": "#989186",
-  "contrast": 5.2,
-  "metallic": 0.0,
-  "roughness": 0.57
- },
- "chalkgranitewall": {
-  "accent": "#918472",
-  "color": "#92887a",
-  "contrast": 27.6,
-  "metallic": 0.0,
-  "roughness": 0.69
- },
- "chalkgravdock": {
-  "accent": "#a5a39e",
-  "color": "#c2c4c4",
-  "contrast": 16.2,
-  "metallic": 0.917,
-  "roughness": 0.496
- },
- "chalkgully": {
-  "accent": "#8c7c67",
-  "color": "#938571",
-  "contrast": 14.3,
-  "metallic": 0.0,
-  "roughness": 0.74
- },
- "chalkhoist": {
-  "accent": "#a09b90",
-  "color": "#959188",
-  "contrast": 10.6,
-  "metallic": 0.0,
-  "roughness": 0.66
- },
- "chalkhummock": {
-  "accent": "#755318",
-  "color": "#766a51",
-  "contrast": 39.8,
-  "metallic": 0.0,
-  "roughness": 0.79
- },
- "chalkjack": {
-  "accent": "#c7cbcc",
-  "color": "#c6c9ca",
-  "contrast": 5.8,
-  "metallic": 0.825,
-  "roughness": 0.408
- },
- "chalklamina": {
-  "accent": "#cdd1d3",
-  "color": "#c8cccd",
-  "contrast": 5.2,
-  "metallic": 0.99,
-  "roughness": 0.372
- },
- "chalklattice": {
-  "accent": "#63523d",
-  "color": "#ada9a2",
-  "contrast": 46.0,
-  "metallic": 0.641,
-  "roughness": 0.506
- },
- "chalkmagdeck": {
-  "accent": "#cacfd1",
-  "color": "#c9cdce",
-  "contrast": 16.6,
-  "metallic": 0.943,
-  "roughness": 0.486
- },
- "chalkmilled": {
-  "accent": "#afada5",
-  "color": "#c4c7c8",
-  "contrast": 15.6,
-  "metallic": 0.905,
-  "roughness": 0.456
- },
- "chalkmorainebed": {
-  "accent": "#706558",
-  "color": "#8f897d",
-  "contrast": 30.6,
-  "metallic": 0.0,
-  "roughness": 0.7
- },
- "chalkoilpit": {
-  "accent": "#9f9c95",
-  "color": "#9f9c96",
-  "contrast": 4.0,
-  "metallic": 0.0,
-  "roughness": 0.49
- },
- "chalkpeatland": {
-  "accent": "#674d18",
-  "color": "#645337",
-  "contrast": 32.1,
-  "metallic": 0.0,
-  "roughness": 0.79
- },
- "chalkplume": {
-  "accent": "#aca799",
-  "color": "#c1c3c1",
-  "contrast": 16.9,
-  "metallic": 0.847,
-  "roughness": 0.446
- },
- "chalkpressure": {
-  "accent": "#817b6f",
-  "color": "#8f8c82",
-  "contrast": 9.7,
-  "metallic": 0.0,
-  "roughness": 0.54
- },
- "chalkprowl": {
-  "accent": "#8c877c",
-  "color": "#babcbb",
-  "contrast": 27.7,
-  "metallic": 0.863,
-  "roughness": 0.441
- },
- "chalkpylon": {
-  "accent": "#8e7f70",
-  "color": "#9d988e",
-  "contrast": 11.8,
-  "metallic": 0.0,
-  "roughness": 0.72
- },
- "chalkquartzmesh": {
-  "accent": "#908b82",
-  "color": "#99958e",
-  "contrast": 6.8,
-  "metallic": 0.0,
-  "roughness": 0.59
- },
- "chalkripples": {
-  "accent": "#9c9080",
-  "color": "#9d9183",
-  "contrast": 7.9,
-  "metallic": 0.0,
-  "roughness": 0.62
- },
- "chalkropeway": {
-  "accent": "#969083",
-  "color": "#a9a499",
-  "contrast": 15.2,
-  "metallic": 0.0,
-  "roughness": 0.79
- },
- "chalksaltpan": {
-  "accent": "#938676",
-  "color": "#a89f93",
-  "contrast": 20.5,
-  "metallic": 0.0,
-  "roughness": 0.64
- },
- "chalksap": {
-  "accent": "#c7ccce",
-  "color": "#c7cbcd",
-  "contrast": 4.2,
-  "metallic": 0.892,
-  "roughness": 0.4
- },
- "chalkscavenge": {
-  "accent": "#d7dee5",
-  "color": "#c6cacc",
-  "contrast": 15.6,
-  "metallic": 0.945,
-  "roughness": 0.496
- },
- "chalkshelling": {
-  "accent": "#9e9991",
-  "color": "#a29e96",
-  "contrast": 7.9,
-  "metallic": 0.0,
-  "roughness": 0.76
- },
- "chalkslope": {
-  "accent": "#8c7e67",
-  "color": "#89806f",
-  "contrast": 15.7,
-  "metallic": 0.0,
-  "roughness": 0.77
- },
- "chalksluicebay": {
-  "accent": "#a29e96",
-  "color": "#a09d95",
-  "contrast": 6.3,
-  "metallic": 0.0,
-  "roughness": 0.8
- },
- "chalkspline": {
-  "accent": "#887b62",
-  "color": "#b3b2aa",
-  "contrast": 35.4,
-  "metallic": 0.648,
-  "roughness": 0.478
- },
- "chalksylvan": {
-  "accent": "#7a6849",
-  "color": "#544539",
-  "contrast": 25.9,
-  "metallic": 0.0,
-  "roughness": 0.8
- },
- "chalkthroat": {
-  "accent": "#988f7e",
-  "color": "#a2a09a",
-  "contrast": 62.1,
-  "metallic": 0.655,
-  "roughness": 0.523
- },
- "chalktimbermill": {
-  "accent": "#aaa498",
-  "color": "#a09b91",
-  "contrast": 7.2,
-  "metallic": 0.0,
-  "roughness": 0.71
- },
- "chalktolbachik": {
-  "accent": "#847863",
-  "color": "#877f6e",
-  "contrast": 23.0,
-  "metallic": 0.0,
-  "roughness": 0.73
- },
- "chalkwireloom": {
-  "accent": "#8e877c",
-  "color": "#babab8",
-  "contrast": 31.7,
-  "metallic": 0.77,
-  "roughness": 0.489
- },
- "charringc": {
-  "accent": "#4b8673",
-  "color": "#4e685b",
-  "contrast": 23.1,
-  "metallic": 0.099,
-  "roughness": 0.577
- },
- "charringd": {
-  "accent": "#47604d",
-  "color": "#3e4f40",
-  "contrast": 21.4,
-  "metallic": 0.074,
-  "roughness": 0.579
- },
- "charringn": {
-  "accent": "#684d25",
-  "color": "#5e553a",
-  "contrast": 20.2,
-  "metallic": 0.083,
-  "roughness": 0.56
- },
- "charringv": {
-  "accent": "#443b27",
-  "color": "#394032",
-  "contrast": 20.6,
-  "metallic": 0.092,
-  "roughness": 0.53
- },
- "chipsc": {
-  "accent": "#8a9197",
-  "color": "#7d8184",
-  "contrast": 36.2,
-  "metallic": 0.0,
-  "roughness": 0.69
- },
- "chipsd": {
-  "accent": "#a87956",
-  "color": "#a68061",
-  "contrast": 12.5,
-  "metallic": 0.0,
-  "roughness": 0.71
- },
- "chipsetcarbon": {
-  "accent": "#3f3d2f",
-  "color": "#1f1f1a",
-  "contrast": 19.8,
-  "metallic": 0.07,
-  "roughness": 0.37
- },
- "chipsetflight": {
-  "accent": "#857d67",
-  "color": "#8e8879",
-  "contrast": 6.9,
-  "metallic": 0.07,
-  "roughness": 0.39
- },
- "chipsethazmat": {
-  "accent": "#977700",
-  "color": "#7d6200",
-  "contrast": 15.5,
-  "metallic": 0.12,
-  "roughness": 0.36
- },
- "chipsetsignal": {
-  "accent": "#93753f",
-  "color": "#293e39",
-  "contrast": 31.3,
-  "metallic": 0.09,
-  "roughness": 0.38
- },
- "chipsn": {
-  "accent": "#998a75",
-  "color": "#857e71",
-  "contrast": 25.2,
-  "metallic": 0.0,
-  "roughness": 0.73
- },
- "chipsv": {
-  "accent": "#4e3c33",
-  "color": "#454445",
-  "contrast": 23.9,
-  "metallic": 0.0,
-  "roughness": 0.68
- },
- "cinder": {
-  "accent": "#716c64",
-  "color": "#807c76",
-  "contrast": 11.3,
-  "metallic": 0.0,
-  "roughness": 0.83
+  "roughness": 0.383
  },
  "cinderaeroshell": {
+  "color": "#544a37",
   "accent": "#706348",
-  "color": "#4d4431",
-  "contrast": 24.3,
-  "metallic": 0.07,
-  "roughness": 0.37
- },
- "cinderbabbitt": {
-  "accent": "#635739",
-  "color": "#797261",
-  "contrast": 36.7,
-  "metallic": 0.447,
-  "roughness": 0.485
- },
- "cinderburnline": {
-  "accent": "#8a582c",
-  "color": "#87552c",
-  "contrast": 15.4,
+  "contrast": 18.65,
   "metallic": 0.0,
-  "roughness": 0.74
- },
- "cindercoburn": {
-  "accent": "#5f512e",
-  "color": "#5f553f",
-  "contrast": 25.8,
-  "metallic": 0.118,
-  "roughness": 0.649
- },
- "cindercoldroll": {
-  "accent": "#504835",
-  "color": "#807d76",
-  "contrast": 41.3,
-  "metallic": 0.603,
-  "roughness": 0.45
- },
- "cindercrevasse": {
-  "accent": "#926435",
-  "color": "#896137",
-  "contrast": 17.0,
-  "metallic": 0.0,
-  "roughness": 0.49
- },
- "cindercrosstie": {
-  "accent": "#5d5136",
-  "color": "#483e2d",
-  "contrast": 14.6,
-  "metallic": 0.0,
-  "roughness": 0.65
- },
- "cindercrusher": {
-  "accent": "#945a31",
-  "color": "#915c35",
-  "contrast": 12.8,
-  "metallic": 0.0,
-  "roughness": 0.72
- },
- "cinderderelict": {
-  "accent": "#8a703d",
-  "color": "#4d402e",
-  "contrast": 24.6,
-  "metallic": 0.11,
-  "roughness": 0.62
- },
- "cinderdocklift": {
-  "accent": "#7b6a4e",
-  "color": "#5a4f3e",
-  "contrast": 23.1,
-  "metallic": 0.152,
-  "roughness": 0.6
- },
- "cinderferrule": {
-  "accent": "#8b7f65",
-  "color": "#8d8778",
-  "contrast": 28.9,
-  "metallic": 0.494,
-  "roughness": 0.492
- },
- "cinderfibreboard": {
-  "accent": "#67593d",
-  "color": "#474030",
-  "contrast": 19.5,
-  "metallic": 0.0,
-  "roughness": 0.74
- },
- "cinderfieldpack": {
-  "accent": "#6f6342",
-  "color": "#4d4833",
-  "contrast": 17.5,
-  "metallic": 0.0,
-  "roughness": 0.77
- },
- "cinderfiltersock": {
-  "accent": "#4a402a",
-  "color": "#3f3622",
-  "contrast": 12.9,
-  "metallic": 0.0,
-  "roughness": 0.85
- },
- "cinderfissures": {
-  "accent": "#894814",
-  "color": "#7d4f2b",
-  "contrast": 16.0,
-  "metallic": 0.0,
-  "roughness": 0.67
- },
- "cinderforeman": {
-  "accent": "#665b42",
-  "color": "#554d38",
-  "contrast": 11.7,
-  "metallic": 0.0,
-  "roughness": 0.55
- },
- "cindergranitewall": {
-  "accent": "#9c5d29",
-  "color": "#89562d",
-  "contrast": 23.3,
-  "metallic": 0.0,
-  "roughness": 0.69
- },
- "cindergravdock": {
-  "accent": "#7c6b48",
-  "color": "#6e6147",
-  "contrast": 23.7,
-  "metallic": 0.339,
-  "roughness": 0.54
- },
- "cindergully": {
-  "accent": "#8c5022",
-  "color": "#875225",
-  "contrast": 16.2,
-  "metallic": 0.0,
-  "roughness": 0.7
- },
- "cinderhoist": {
-  "accent": "#7e6e52",
-  "color": "#655b48",
-  "contrast": 13.8,
-  "metallic": 0.0,
-  "roughness": 0.65
- },
- "cinderhummock": {
-  "accent": "#865b1a",
-  "color": "#7f5124",
-  "contrast": 21.6,
-  "metallic": 0.0,
-  "roughness": 0.75
- },
- "cinderjack": {
-  "accent": "#716346",
-  "color": "#625843",
-  "contrast": 15.4,
-  "metallic": 0.111,
-  "roughness": 0.489
- },
- "cinderlamina": {
-  "accent": "#433a21",
-  "color": "#5c5644",
-  "contrast": 22.8,
-  "metallic": 0.405,
-  "roughness": 0.489
- },
- "cinderlattice": {
-  "accent": "#8e7e5d",
-  "color": "#7a6d52",
-  "contrast": 29.5,
-  "metallic": 0.369,
-  "roughness": 0.532
- },
- "cindermagdeck": {
-  "accent": "#99845f",
-  "color": "#908774",
-  "contrast": 31.7,
-  "metallic": 0.437,
-  "roughness": 0.528
- },
- "cindermilled": {
-  "accent": "#837456",
-  "color": "#807864",
-  "contrast": 37.1,
-  "metallic": 0.392,
-  "roughness": 0.498
- },
- "cindermorainebed": {
-  "accent": "#965e2e",
-  "color": "#82532e",
-  "contrast": 20.1,
-  "metallic": 0.0,
-  "roughness": 0.7
- },
- "cinderoilpit": {
-  "accent": "#554d37",
-  "color": "#534b35",
-  "contrast": 4.0,
-  "metallic": 0.0,
-  "roughness": 0.54
- },
- "cinderpeatland": {
-  "accent": "#83561c",
-  "color": "#78481c",
-  "contrast": 15.8,
-  "metallic": 0.0,
-  "roughness": 0.76
- },
- "cinderplume": {
-  "accent": "#736950",
-  "color": "#8a8578",
-  "contrast": 40.4,
-  "metallic": 0.505,
-  "roughness": 0.464
- },
- "cinderpressure": {
-  "accent": "#b09d80",
-  "color": "#6a6151",
-  "contrast": 43.6,
-  "metallic": 0.0,
-  "roughness": 0.56
- },
- "cinderprowl": {
-  "accent": "#4c452d",
-  "color": "#5e5949",
-  "contrast": 31.8,
-  "metallic": 0.426,
-  "roughness": 0.508
- },
- "cinderpylon": {
-  "accent": "#5a3b22",
-  "color": "#73654f",
-  "contrast": 19.4,
-  "metallic": 0.0,
-  "roughness": 0.77
- },
- "cinderquartzmesh": {
-  "accent": "#705c33",
-  "color": "#74664f",
-  "contrast": 36.2,
-  "metallic": 0.0,
-  "roughness": 0.62
- },
- "cinderripples": {
-  "accent": "#a26e3c",
-  "color": "#a16d3d",
-  "contrast": 8.5,
-  "metallic": 0.0,
-  "roughness": 0.65
- },
- "cinderropeway": {
-  "accent": "#968b75",
-  "color": "#776f5e",
-  "contrast": 22.4,
-  "metallic": 0.0,
-  "roughness": 0.78
- },
- "cindersaltpan": {
-  "accent": "#905727",
-  "color": "#8c5a2d",
-  "contrast": 21.7,
-  "metallic": 0.0,
-  "roughness": 0.67
- },
- "cindersap": {
-  "accent": "#54482b",
-  "color": "#4e4631",
-  "contrast": 18.2,
-  "metallic": 0.091,
-  "roughness": 0.47
- },
- "cinderscavenge": {
-  "accent": "#b1a68f",
-  "color": "#aaaaa3",
-  "contrast": 44.0,
-  "metallic": 0.744,
-  "roughness": 0.549
- },
- "cindershelling": {
-  "accent": "#80765d",
-  "color": "#776d55",
-  "contrast": 8.9,
-  "metallic": 0.0,
-  "roughness": 0.79
- },
- "cinderslope": {
-  "accent": "#945b31",
-  "color": "#935d34",
-  "contrast": 9.0,
-  "metallic": 0.0,
-  "roughness": 0.76
- },
- "cindersluicebay": {
-  "accent": "#7f6f51",
-  "color": "#5e543d",
-  "contrast": 20.7,
-  "metallic": 0.0,
-  "roughness": 0.76
- },
- "cinderspline": {
-  "accent": "#806841",
-  "color": "#86755b",
-  "contrast": 37.5,
-  "metallic": 0.359,
-  "roughness": 0.52
- },
- "cindersylvan": {
-  "accent": "#834216",
-  "color": "#804219",
-  "contrast": 12.8,
-  "metallic": 0.0,
-  "roughness": 0.8
- },
- "cinderthroat": {
-  "accent": "#998d72",
-  "color": "#877f69",
-  "contrast": 35.3,
-  "metallic": 0.405,
-  "roughness": 0.529
- },
- "cindertimbermill": {
-  "accent": "#806e4d",
-  "color": "#4b4333",
-  "contrast": 27.1,
-  "metallic": 0.0,
-  "roughness": 0.7
- },
- "cindertolbachik": {
-  "accent": "#824827",
-  "color": "#7e4929",
-  "contrast": 11.5,
-  "metallic": 0.0,
-  "roughness": 0.73
- },
- "cinderwireloom": {
-  "accent": "#b39a7b",
-  "color": "#a9957b",
-  "contrast": 33.6,
-  "metallic": 0.371,
-  "roughness": 0.489
- },
- "claddingcryo": {
-  "accent": "#6b6352",
-  "color": "#717069",
-  "contrast": 62.5,
-  "metallic": 0.285,
-  "roughness": 0.397
- },
- "claddingforge": {
-  "accent": "#b48203",
-  "color": "#986f10",
-  "contrast": 16.6,
-  "metallic": 0.114,
-  "roughness": 0.469
- },
- "claddingwarden": {
-  "accent": "#423d29",
-  "color": "#48463a",
-  "contrast": 38.2,
-  "metallic": 0.171,
-  "roughness": 0.512
- },
- "cleatc": {
-  "accent": "#878d92",
-  "color": "#7f858a",
-  "contrast": 10.3,
-  "metallic": 0.0,
-  "roughness": 0.63
- },
- "cleatd": {
-  "accent": "#a27252",
-  "color": "#a98568",
-  "contrast": 8.2,
-  "metallic": 0.0,
-  "roughness": 0.64
- },
- "cleatn": {
-  "accent": "#887660",
-  "color": "#847f74",
-  "contrast": 16.9,
-  "metallic": 0.0,
-  "roughness": 0.65
- },
- "cleatv": {
-  "accent": "#48413e",
-  "color": "#464545",
-  "contrast": 7.3,
-  "metallic": 0.0,
-  "roughness": 0.54
- },
- "clutch": {
-  "accent": "#595653",
-  "color": "#444343",
-  "contrast": 15.1,
-  "metallic": 0.0,
-  "roughness": 0.74
- },
- "colliderbronze": {
-  "accent": "#f4c067",
-  "color": "#d3a95b",
-  "contrast": 45.3,
-  "metallic": 0.846,
-  "roughness": 0.475
- },
- "collidercopper": {
-  "accent": "#fdae6e",
-  "color": "#e6a36e",
-  "contrast": 38.5,
-  "metallic": 0.895,
-  "roughness": 0.408
- },
- "collidergunmetal": {
-  "accent": "#8b939a",
-  "color": "#33393e",
-  "contrast": 46.7,
-  "metallic": 0.429,
-  "roughness": 0.507
- },
- "collidernickel": {
-  "accent": "#d7dbdf",
-  "color": "#c5c8cb",
-  "contrast": 26.7,
-  "metallic": 0.964,
-  "roughness": 0.429
- },
- "comb": {
-  "accent": "#443828",
-  "color": "#757574",
-  "contrast": 35.2,
-  "metallic": 0.759,
-  "roughness": 0.51
- },
- "compressorcryo": {
-  "accent": "#695d4a",
-  "color": "#878176",
-  "contrast": 51.5,
-  "metallic": 0.277,
-  "roughness": 0.406
- },
- "compressorforge": {
-  "accent": "#b58302",
-  "color": "#785a1b",
-  "contrast": 34.8,
-  "metallic": 0.096,
-  "roughness": 0.449
- },
- "compressorwarden": {
-  "accent": "#4b4632",
-  "color": "#4c4c3d",
-  "contrast": 48.1,
-  "metallic": 0.225,
-  "roughness": 0.505
- },
- "convectorcryo": {
-  "accent": "#766f62",
-  "color": "#655d52",
-  "contrast": 50.1,
-  "metallic": 0.214,
-  "roughness": 0.389
- },
- "convectorforge": {
-  "accent": "#a37712",
-  "color": "#745a2c",
-  "contrast": 27.6,
-  "metallic": 0.104,
-  "roughness": 0.498
- },
- "convectorwarden": {
-  "accent": "#322f1c",
-  "color": "#3d3c2e",
-  "contrast": 40.3,
-  "metallic": 0.18,
-  "roughness": 0.501
+  "roughness": 0.395
  },
  "core": {
+  "color": "#433f3b",
   "accent": "#38332e",
-  "color": "#3f3b37",
-  "contrast": 12.9,
-  "metallic": 0.07,
-  "roughness": 0.33
- },
- "coredust": {
-  "accent": "#3c3937",
-  "color": "#474443",
-  "contrast": 10.1,
+  "contrast": 14.97,
   "metallic": 0.0,
-  "roughness": 0.8
+  "roughness": 0.31
+ },
+ "slagaeroshell": {
+  "color": "#4a3d31",
+  "accent": "#865d36",
+  "contrast": 20.1,
+  "metallic": 0.0,
+  "roughness": 0.392
+ },
+ "weavecrimson": {
+  "color": "#7e363c",
+  "accent": "#a45c45",
+  "contrast": 21.47,
+  "metallic": 0.0,
+  "roughness": 0.394
+ },
+ "weavemarine": {
+  "color": "#236272",
+  "accent": "#0a5055",
+  "contrast": 14.2,
+  "metallic": 0.0,
+  "roughness": 0.333
+ },
+ "weavesolar": {
+  "color": "#9c853e",
+  "accent": "#927f4d",
+  "contrast": 15.4,
+  "metallic": 0.0,
+  "roughness": 0.436
+ },
+ "weavestealth": {
+  "color": "#6c675e",
+  "accent": "#756f65",
+  "contrast": 17.06,
+  "metallic": 0.0,
+  "roughness": 0.368
+ },
+ "baffleflame": {
+  "color": "#a95427",
+  "accent": "#b35e1e",
+  "contrast": 14.18,
+  "metallic": 0.0,
+  "roughness": 0.781
+ },
+ "bafflenight": {
+  "color": "#2f3945",
+  "accent": "#233041",
+  "contrast": 12.87,
+  "metallic": 0.0,
+  "roughness": 0.684
+ },
+ "baffleolive": {
+  "color": "#57583a",
+  "accent": "#413921",
+  "contrast": 12.04,
+  "metallic": 0.0,
+  "roughness": 0.714
+ },
+ "bafflesand": {
+  "color": "#9d8562",
+  "accent": "#997d53",
+  "contrast": 12.29,
+  "metallic": 0.0,
+  "roughness": 0.76
+ },
+ "canvasflame": {
+  "color": "#a75322",
+  "accent": "#b95f03",
+  "contrast": 12.92,
+  "metallic": 0.0,
+  "roughness": 0.818
+ },
+ "canvasnight": {
+  "color": "#2b3843",
+  "accent": "#172c3c",
+  "contrast": 12.32,
+  "metallic": 0.0,
+  "roughness": 0.716
+ },
+ "canvasolive": {
+  "color": "#55573b",
+  "accent": "#3f3723",
+  "contrast": 10.77,
+  "metallic": 0.0,
+  "roughness": 0.751
+ },
+ "canvassand": {
+  "color": "#9e8661",
+  "accent": "#9f8258",
+  "contrast": 12.3,
+  "metallic": 0.0,
+  "roughness": 0.788
+ },
+ "chalkfieldpack": {
+  "color": "#938f86",
+  "accent": "#9b978c",
+  "contrast": 13.77,
+  "metallic": 0.0,
+  "roughness": 0.832
+ },
+ "chalkfiltersock": {
+  "color": "#8c877f",
+  "accent": "#9c968c",
+  "contrast": 25.68,
+  "metallic": 0.0,
+  "roughness": 0.891
+ },
+ "chalkropeway": {
+  "color": "#aba69a",
+  "accent": "#969083",
+  "contrast": 13.53,
+  "metallic": 0.0,
+  "roughness": 0.827
+ },
+ "cinderfieldpack": {
+  "color": "#534d37",
+  "accent": "#6f6342",
+  "contrast": 15.56,
+  "metallic": 0.0,
+  "roughness": 0.833
+ },
+ "cinderfiltersock": {
+  "color": "#3b3321",
+  "accent": "#4a402a",
+  "contrast": 15.57,
+  "metallic": 0.0,
+  "roughness": 0.891
+ },
+ "cinderropeway": {
+  "color": "#79715f",
+  "accent": "#968b75",
+  "contrast": 16.41,
+  "metallic": 0.0,
+  "roughness": 0.833
  },
  "corsair": {
+  "color": "#454830",
   "accent": "#464a32",
-  "color": "#41442c",
-  "contrast": 5.5,
-  "metallic": 0.0,
-  "roughness": 0.7
- },
- "cowlcarbon": {
-  "accent": "#d8dde1",
-  "color": "#999c9d",
-  "contrast": 57.0,
-  "metallic": 0.764,
-  "roughness": 0.467
- },
- "cowldiver": {
-  "accent": "#511c03",
-  "color": "#705a4e",
-  "contrast": 65.5,
-  "metallic": 0.387,
-  "roughness": 0.588
- },
- "cowlsiren": {
-  "accent": "#984904",
-  "color": "#713110",
-  "contrast": 24.5,
-  "metallic": 0.106,
-  "roughness": 0.429
- },
- "cruisercarbon": {
-  "accent": "#ccd1d6",
-  "color": "#b8bcc0",
-  "contrast": 47.6,
-  "metallic": 0.904,
-  "roughness": 0.439
- },
- "cruiserdiver": {
-  "accent": "#572608",
-  "color": "#685347",
-  "contrast": 73.6,
-  "metallic": 0.373,
-  "roughness": 0.603
- },
- "cruisersiren": {
-  "accent": "#98460e",
-  "color": "#582818",
-  "contrast": 32.4,
-  "metallic": 0.122,
-  "roughness": 0.438
- },
- "crushcopper": {
-  "accent": "#fca367",
-  "color": "#faad72",
-  "contrast": 11.7,
-  "metallic": 0.991,
-  "roughness": 0.382
- },
- "crushgunmetal": {
-  "accent": "#8f9ba7",
-  "color": "#677079",
-  "contrast": 38.2,
-  "metallic": 0.752,
-  "roughness": 0.478
- },
- "crushsteel": {
-  "accent": "#6a4322",
-  "color": "#b3afaa",
-  "contrast": 48.7,
-  "metallic": 0.72,
-  "roughness": 0.504
- },
- "crushtitanium": {
-  "accent": "#d2dde8",
-  "color": "#c4cdd6",
-  "contrast": 18.6,
-  "metallic": 0.994,
-  "roughness": 0.402
- },
- "cryogen": {
-  "accent": "#637d8b",
-  "color": "#6d767b",
-  "contrast": 12.4,
-  "metallic": 0.351,
-  "roughness": 0.494
- },
- "curtain": {
-  "accent": "#707377",
-  "color": "#47484a",
-  "contrast": 40.0,
-  "metallic": 0.493,
-  "roughness": 0.51
- },
- "deepdeckcarbon": {
-  "accent": "#dbe1e5",
-  "color": "#bec3c6",
-  "contrast": 33.1,
-  "metallic": 0.937,
-  "roughness": 0.439
- },
- "deepdeckdiver": {
-  "accent": "#50250e",
-  "color": "#62493d",
-  "contrast": 62.9,
-  "metallic": 0.302,
-  "roughness": 0.63
- },
- "deepdecksiren": {
-  "accent": "#9e4903",
-  "color": "#733014",
-  "contrast": 25.3,
-  "metallic": 0.116,
-  "roughness": 0.439
- },
- "diecastcarbon": {
-  "accent": "#dce0e4",
-  "color": "#b6b8ba",
-  "contrast": 44.1,
-  "metallic": 0.878,
-  "roughness": 0.449
- },
- "diecastdiver": {
-  "accent": "#683a18",
-  "color": "#66493b",
-  "contrast": 48.0,
-  "metallic": 0.286,
-  "roughness": 0.621
- },
- "diecastsiren": {
-  "accent": "#84320d",
-  "color": "#6f3c2b",
-  "contrast": 24.6,
-  "metallic": 0.141,
-  "roughness": 0.448
- },
- "distill": {
-  "accent": "#d7dce0",
-  "color": "#9fa1a4",
-  "contrast": 55.3,
-  "metallic": 0.712,
-  "roughness": 0.472
- },
- "dockteal": {
-  "accent": "#476e74",
-  "color": "#4b7075",
-  "contrast": 4.1,
-  "metallic": 0.091,
-  "roughness": 0.49
- },
- "dockyard": {
-  "accent": "#863824",
-  "color": "#6f3a33",
-  "contrast": 11.0,
-  "metallic": 0.091,
-  "roughness": 0.57
- },
- "driftc": {
-  "accent": "#5b6f79",
-  "color": "#869199",
-  "contrast": 31.3,
-  "metallic": 0.0,
-  "roughness": 0.39
- },
- "driftn": {
-  "accent": "#7596a0",
-  "color": "#787b78",
-  "contrast": 29.2,
-  "metallic": 0.0,
-  "roughness": 0.44
- },
- "driftv": {
-  "accent": "#56828b",
-  "color": "#516266",
-  "contrast": 37.7,
-  "metallic": 0.0,
-  "roughness": 0.39
- },
- "drumbeacon": {
-  "accent": "#93442f",
-  "color": "#854030",
-  "contrast": 8.5,
-  "metallic": 0.09,
-  "roughness": 0.49
- },
- "drumlunar": {
-  "accent": "#ac9d84",
-  "color": "#b7ab96",
-  "contrast": 7.6,
-  "metallic": 0.06,
-  "roughness": 0.56
- },
- "drummarine": {
-  "accent": "#182a35",
-  "color": "#2e373b",
-  "contrast": 11.3,
-  "metallic": 0.11,
-  "roughness": 0.48
- },
- "drumstorm": {
-  "accent": "#2b2c2e",
-  "color": "#2d2e30",
-  "contrast": 9.3,
-  "metallic": 0.12,
-  "roughness": 0.52
- },
- "drydock": {
-  "accent": "#37424c",
-  "color": "#37414b",
-  "contrast": 2.5,
-  "metallic": 0.11,
-  "roughness": 0.41
- },
- "drymud": {
-  "accent": "#b3a593",
-  "color": "#b2a493",
-  "contrast": 11.7,
-  "metallic": 0.0,
-  "roughness": 0.89
- },
- "ember": {
-  "accent": "#531512",
-  "color": "#432222",
-  "contrast": 9.6,
-  "metallic": 0.0,
-  "roughness": 0.64
- },
- "embers": {
-  "accent": "#6f4b39",
-  "color": "#897e6f",
-  "contrast": 22.5,
-  "metallic": 0.0,
-  "roughness": 0.79
- },
- "extrusioncopper": {
-  "accent": "#fba166",
-  "color": "#e3a570",
-  "contrast": 41.7,
-  "metallic": 0.893,
-  "roughness": 0.358
- },
- "extrusiongunmetal": {
-  "accent": "#949da7",
-  "color": "#646a71",
-  "contrast": 33.5,
-  "metallic": 0.713,
-  "roughness": 0.471
- },
- "extrusionnickel": {
-  "accent": "#cfd5d9",
-  "color": "#c8ccd0",
-  "contrast": 16.6,
-  "metallic": 0.99,
-  "roughness": 0.353
- },
- "extrusionsteel": {
-  "accent": "#8d8277",
-  "color": "#c2c4c5",
-  "contrast": 35.0,
-  "metallic": 0.887,
-  "roughness": 0.421
- },
- "feeder": {
-  "accent": "#d8dde4",
-  "color": "#dce0e6",
-  "contrast": 12.2,
-  "metallic": 1.0,
-  "roughness": 0.39
- },
- "fellc": {
-  "accent": "#685f46",
-  "color": "#6a6961",
-  "contrast": 40.3,
-  "metallic": 0.0,
-  "roughness": 0.74
- },
- "felld": {
-  "accent": "#976b49",
-  "color": "#88674b",
-  "contrast": 23.7,
+  "contrast": 13.17,
   "metallic": 0.0,
   "roughness": 0.73
- },
- "felln": {
-  "accent": "#8f745d",
-  "color": "#72685a",
-  "contrast": 34.7,
-  "metallic": 0.0,
-  "roughness": 0.78
- },
- "fellv": {
-  "accent": "#7f6c35",
-  "color": "#3f3c34",
-  "contrast": 27.7,
-  "metallic": 0.0,
-  "roughness": 0.75
  },
  "fireline": {
+  "color": "#91430d",
   "accent": "#9d4602",
-  "color": "#8a3d06",
-  "contrast": 10.0,
-  "metallic": 0.0,
-  "roughness": 0.69
- },
- "fissurecryo": {
-  "accent": "#4e4334",
-  "color": "#807a6b",
-  "contrast": 37.6,
-  "metallic": 0.186,
-  "roughness": 0.433
- },
- "fissureforge": {
-  "accent": "#af8611",
-  "color": "#8a6614",
-  "contrast": 20.9,
-  "metallic": 0.094,
-  "roughness": 0.489
- },
- "fissurewarden": {
-  "accent": "#473f2e",
-  "color": "#444234",
-  "contrast": 31.4,
-  "metallic": 0.156,
-  "roughness": 0.535
- },
- "flare": {
-  "accent": "#8e0c04",
-  "color": "#871e12",
-  "contrast": 14.2,
-  "metallic": 0.124,
-  "roughness": 0.539
- },
- "flint": {
-  "accent": "#1d1e1f",
-  "color": "#1a1a1c",
-  "contrast": 9.7,
-  "metallic": 0.0,
-  "roughness": 0.54
- },
- "forgewalk": {
-  "accent": "#403934",
-  "color": "#413e3b",
-  "contrast": 19.6,
-  "metallic": 0.0,
-  "roughness": 0.7
- },
- "forgewallcryo": {
-  "accent": "#685d4d",
-  "color": "#a2a099",
-  "contrast": 41.8,
-  "metallic": 0.492,
-  "roughness": 0.396
- },
- "forgewallforge": {
-  "accent": "#b48100",
-  "color": "#a77c1b",
-  "contrast": 14.7,
-  "metallic": 0.086,
-  "roughness": 0.469
- },
- "forgewallwarden": {
-  "accent": "#5b5340",
-  "color": "#504c3a",
-  "contrast": 28.5,
-  "metallic": 0.17,
-  "roughness": 0.515
- },
- "foundry": {
-  "accent": "#eff2f7",
-  "color": "#f0f2f6",
-  "contrast": 5.8,
-  "metallic": 1.0,
-  "roughness": 0.32
- },
- "foundryfloor": {
-  "accent": "#877661",
-  "color": "#837c73",
-  "contrast": 19.2,
-  "metallic": 0.549,
-  "roughness": 0.535
- },
- "foundryhose": {
-  "accent": "#d5d9dc",
-  "color": "#c8cbce",
-  "contrast": 13.7,
-  "metallic": 0.982,
-  "roughness": 0.335
- },
- "freight": {
-  "accent": "#82817d",
-  "color": "#898784",
-  "contrast": 19.5,
+  "contrast": 12.67,
   "metallic": 0.0,
   "roughness": 0.64
  },
- "freighterfield": {
-  "accent": "#584e37",
-  "color": "#63634d",
-  "contrast": 22.4,
-  "metallic": 0.163,
-  "roughness": 0.442
- },
- "freighterlunar": {
-  "accent": "#a29279",
-  "color": "#aba599",
-  "contrast": 10.0,
-  "metallic": 0.06,
-  "roughness": 0.52
- },
- "freighterrail": {
-  "accent": "#a87116",
-  "color": "#a06c1f",
-  "contrast": 9.8,
-  "metallic": 0.08,
-  "roughness": 0.5
- },
- "furnace": {
-  "accent": "#483931",
-  "color": "#2e2c2c",
-  "contrast": 10.9,
+ "kevlar": {
+  "color": "#2e2c2a",
+  "accent": "#393631",
+  "contrast": 14.92,
   "metallic": 0.0,
-  "roughness": 0.7
+  "roughness": 0.671
  },
- "gabbroc": {
-  "accent": "#71777c",
-  "color": "#717679",
-  "contrast": 35.9,
+ "mantle": {
+  "color": "#878584",
+  "accent": "#969492",
+  "contrast": 26.26,
   "metallic": 0.0,
-  "roughness": 0.56
- },
- "gabbrod": {
-  "accent": "#9b6c4d",
-  "color": "#956a4d",
-  "contrast": 17.1,
-  "metallic": 0.0,
-  "roughness": 0.6
- },
- "gabbron": {
-  "accent": "#907c6a",
-  "color": "#777066",
-  "contrast": 22.8,
-  "metallic": 0.0,
-  "roughness": 0.57
- },
- "gabbrov": {
-  "accent": "#42322b",
-  "color": "#3b3b3c",
-  "contrast": 21.7,
-  "metallic": 0.0,
-  "roughness": 0.53
- },
- "gimbalcryo": {
-  "accent": "#645b4c",
-  "color": "#99958c",
-  "contrast": 36.1,
-  "metallic": 0.387,
-  "roughness": 0.413
- },
- "gimbalforge": {
-  "accent": "#b3860a",
-  "color": "#91680b",
-  "contrast": 19.0,
-  "metallic": 0.103,
-  "roughness": 0.45
- },
- "gimbalwarden": {
-  "accent": "#31301c",
-  "color": "#413f32",
-  "contrast": 22.6,
-  "metallic": 0.157,
-  "roughness": 0.497
- },
- "glacierbeacon": {
-  "accent": "#883428",
-  "color": "#823d33",
-  "contrast": 10.3,
-  "metallic": 0.093,
-  "roughness": 0.47
- },
- "glacierlunar": {
-  "accent": "#a9a397",
-  "color": "#a8a399",
-  "contrast": 6.2,
-  "metallic": 0.04,
-  "roughness": 0.49
- },
- "glaciermarine": {
-  "accent": "#384952",
-  "color": "#505f67",
-  "contrast": 29.6,
-  "metallic": 0.216,
-  "roughness": 0.412
- },
- "glacierstorm": {
-  "accent": "#141618",
-  "color": "#28292a",
-  "contrast": 20.6,
-  "metallic": 0.14,
-  "roughness": 0.48
- },
- "graphite": {
-  "accent": "#4f4c4a",
-  "color": "#403c3b",
-  "contrast": 11.2,
-  "metallic": 0.0,
-  "roughness": 0.56
- },
- "grip": {
-  "accent": "#494847",
-  "color": "#393838",
-  "contrast": 9.3,
-  "metallic": 0.0,
-  "roughness": 0.56
- },
- "gunwellcarbon": {
-  "accent": "#ced3d8",
-  "color": "#787b7c",
-  "contrast": 71.3,
-  "metallic": 0.608,
-  "roughness": 0.474
- },
- "gunwelldiver": {
-  "accent": "#633217",
-  "color": "#562d1d",
-  "contrast": 44.0,
-  "metallic": 0.191,
-  "roughness": 0.656
- },
- "gunwellsiren": {
-  "accent": "#7e3e1e",
-  "color": "#67392b",
-  "contrast": 38.7,
-  "metallic": 0.188,
-  "roughness": 0.451
- },
- "hammerbronze": {
-  "accent": "#fabe56",
-  "color": "#eeb857",
-  "contrast": 19.4,
-  "metallic": 0.987,
-  "roughness": 0.403
- },
- "hammernickel": {
-  "accent": "#dadfe3",
-  "color": "#c9ced2",
-  "contrast": 10.0,
-  "metallic": 1.0,
-  "roughness": 0.39
- },
- "hammersteel": {
-  "accent": "#d6dce2",
-  "color": "#c7cdd2",
-  "contrast": 9.4,
-  "metallic": 0.993,
-  "roughness": 0.432
- },
- "hammertitanium": {
-  "accent": "#d1dde9",
-  "color": "#c3ceda",
-  "contrast": 9.2,
-  "metallic": 1.0,
-  "roughness": 0.37
- },
- "hangar": {
-  "accent": "#16191c",
-  "color": "#171a1c",
-  "contrast": 14.8,
-  "metallic": 0.142,
-  "roughness": 0.47
- },
- "hatchwaycryo": {
-  "accent": "#655a46",
-  "color": "#979184",
-  "contrast": 38.2,
-  "metallic": 0.309,
-  "roughness": 0.405
- },
- "hatchwayforge": {
-  "accent": "#ad7e02",
-  "color": "#95690b",
-  "contrast": 22.6,
-  "metallic": 0.103,
-  "roughness": 0.49
- },
- "hatchwaywarden": {
-  "accent": "#333121",
-  "color": "#424134",
-  "contrast": 22.2,
-  "metallic": 0.148,
-  "roughness": 0.527
- },
- "hull": {
-  "accent": "#6c3307",
-  "color": "#624a3e",
-  "contrast": 40.6,
-  "metallic": 0.183,
-  "roughness": 0.734
- },
- "icecap": {
-  "accent": "#b8b1a6",
-  "color": "#b6b0a5",
-  "contrast": 3.5,
-  "metallic": 0.08,
-  "roughness": 0.38
- },
- "igloocarbon": {
-  "accent": "#2d2b23",
-  "color": "#a4a6a6",
-  "contrast": 68.5,
-  "metallic": 0.79,
   "roughness": 0.463
  },
- "igloodiver": {
-  "accent": "#5a2c11",
-  "color": "#655148",
-  "contrast": 66.5,
-  "metallic": 0.368,
-  "roughness": 0.605
- },
- "igloosiren": {
-  "accent": "#7d3817",
-  "color": "#6c3420",
-  "contrast": 27.5,
-  "metallic": 0.113,
-  "roughness": 0.458
- },
- "impactcanyon": {
-  "accent": "#8a583c",
-  "color": "#804e35",
-  "contrast": 7.9,
+ "nylon": {
+  "color": "#9b2115",
+  "accent": "#981a0d",
+  "contrast": 12.12,
   "metallic": 0.0,
-  "roughness": 0.701
+  "roughness": 0.685
  },
- "impactcobalt": {
-  "accent": "#413e3d",
-  "color": "#434140",
-  "contrast": 10.8,
+ "nylonsflame": {
+  "color": "#ab5120",
+  "accent": "#a94d0a",
+  "contrast": 12.25,
   "metallic": 0.0,
-  "roughness": 0.78
+  "roughness": 0.744
  },
- "impactlunar": {
-  "accent": "#7b7a78",
-  "color": "#787775",
-  "contrast": 8.2,
+ "nylonsnight": {
+  "color": "#2c3542",
+  "accent": "#1a2839",
+  "contrast": 12.14,
   "metallic": 0.0,
-  "roughness": 0.761
+  "roughness": 0.639
  },
- "impactobsidian": {
-  "accent": "#232120",
-  "color": "#232221",
-  "contrast": 14.9,
+ "nylonsolive": {
+  "color": "#535539",
+  "accent": "#48402c",
+  "contrast": 11.95,
   "metallic": 0.0,
-  "roughness": 0.68
+  "roughness": 0.688
  },
- "instrumentcarbon": {
-  "accent": "#e1eaed",
-  "color": "#777978",
-  "contrast": 68.1,
-  "metallic": 0.575,
-  "roughness": 0.473
- },
- "instrumentdiver": {
-  "accent": "#401b0a",
-  "color": "#544b45",
-  "contrast": 70.5,
-  "metallic": 0.379,
-  "roughness": 0.594
- },
- "instrumentsiren": {
-  "accent": "#592a0f",
-  "color": "#3c291d",
-  "contrast": 46.9,
-  "metallic": 0.173,
-  "roughness": 0.415
- },
- "ironclad": {
-  "accent": "#746949",
-  "color": "#74694a",
-  "contrast": 7.2,
-  "metallic": 0.163,
-  "roughness": 0.44
- },
- "isotope": {
-  "accent": "#f9a168",
-  "color": "#f7ae74",
-  "contrast": 17.3,
-  "metallic": 0.986,
-  "roughness": 0.344
- },
- "kevlar": {
-  "accent": "#393631",
-  "color": "#282625",
-  "contrast": 14.0,
+ "nylonssand": {
+  "color": "#a08764",
+  "accent": "#a2845e",
+  "contrast": 13.26,
   "metallic": 0.0,
-  "roughness": 0.62
+  "roughness": 0.711
  },
- "kiln": {
-  "accent": "#c6ccd3",
-  "color": "#c7cbcf",
-  "contrast": 4.4,
-  "metallic": 1.0,
-  "roughness": 0.37
- },
- "lifeboat": {
-  "accent": "#559189",
-  "color": "#5d8f85",
-  "contrast": 7.7,
-  "metallic": 0.1,
-  "roughness": 0.52
- },
- "linerash": {
-  "accent": "#3c3c3d",
-  "color": "#383839",
-  "contrast": 6.5,
+ "oilskin": {
+  "color": "#63644d",
+  "accent": "#606149",
+  "contrast": 13.45,
   "metallic": 0.0,
-  "roughness": 0.61
+  "roughness": 0.696
  },
- "linerdune": {
-  "accent": "#a68764",
-  "color": "#a88967",
-  "contrast": 4.2,
+ "quilt": {
+  "color": "#525254",
+  "accent": "#525254",
+  "contrast": 14.02,
   "metallic": 0.0,
-  "roughness": 0.73
+  "roughness": 0.697
  },
- "linerfrost": {
-  "accent": "#5a6571",
-  "color": "#58636e",
-  "contrast": 4.6,
+ "slagfieldpack": {
+  "color": "#73451c",
+  "accent": "#b85901",
+  "contrast": 16.06,
+  "metallic": 0.0,
+  "roughness": 0.831
+ },
+ "slagfiltersock": {
+  "color": "#442819",
+  "accent": "#7f3b11",
+  "contrast": 16.9,
+  "metallic": 0.0,
+  "roughness": 0.885
+ },
+ "slagropeway": {
+  "color": "#714d2c",
+  "accent": "#ac5c13",
+  "contrast": 16.9,
+  "metallic": 0.0,
+  "roughness": 0.824
+ },
+ "abutment": {
+  "color": "#95928a",
+  "accent": "#96928b",
+  "contrast": 18.39,
+  "metallic": 0.0,
+  "roughness": 0.795
+ },
+ "ashcrete": {
+  "color": "#898682",
+  "accent": "#888581",
+  "contrast": 17.78,
+  "metallic": 0.0,
+  "roughness": 0.754
+ },
+ "blastcoal": {
+  "color": "#5b5b59",
+  "accent": "#7a766f",
+  "contrast": 22.32,
+  "metallic": 0.0,
+  "roughness": 0.766
+ },
+ "blastpolar": {
+  "color": "#adaaa2",
+  "accent": "#a49c8f",
+  "contrast": 15.53,
+  "metallic": 0.0,
+  "roughness": 0.826
+ },
+ "blastquarry": {
+  "color": "#938c80",
+  "accent": "#86827a",
+  "contrast": 16.68,
+  "metallic": 0.0,
+  "roughness": 0.727
+ },
+ "blastrust": {
+  "color": "#9d583f",
+  "accent": "#964e2f",
+  "contrast": 16.15,
+  "metallic": 0.0,
+  "roughness": 0.797
+ },
+ "breach": {
+  "color": "#a19787",
+  "accent": "#9d9281",
+  "contrast": 17.66,
+  "metallic": 0.0,
+  "roughness": 0.797
+ },
+ "chalkoilpit": {
+  "color": "#a19e98",
+  "accent": "#9f9c95",
+  "contrast": 17.88,
+  "metallic": 0.0,
+  "roughness": 0.575
+ },
+ "chalkpylon": {
+  "color": "#9c958a",
+  "accent": "#8e7f70",
+  "contrast": 14.05,
+  "metallic": 0.0,
+  "roughness": 0.755
+ },
+ "chalkshelling": {
+  "color": "#a4a098",
+  "accent": "#9e9991",
+  "contrast": 17.38,
+  "metallic": 0.0,
+  "roughness": 0.798
+ },
+ "chalksluicebay": {
+  "color": "#a29f97",
+  "accent": "#a29e96",
+  "contrast": 18.57,
+  "metallic": 0.0,
+  "roughness": 0.796
+ },
+ "cinder": {
+  "color": "#807b75",
+  "accent": "#716c64",
+  "contrast": 14.61,
+  "metallic": 0.0,
+  "roughness": 0.767
+ },
+ "cinderoilpit": {
+  "color": "#574f39",
+  "accent": "#554d37",
+  "contrast": 18.16,
+  "metallic": 0.0,
+  "roughness": 0.577
+ },
+ "cinderpylon": {
+  "color": "#715e47",
+  "accent": "#5a3b22",
+  "contrast": 13.16,
+  "metallic": 0.0,
+  "roughness": 0.755
+ },
+ "cindershelling": {
+  "color": "#7b7158",
+  "accent": "#80765d",
+  "contrast": 19.99,
+  "metallic": 0.0,
+  "roughness": 0.797
+ },
+ "cindersluicebay": {
+  "color": "#6a5e45",
+  "accent": "#7f6f51",
+  "contrast": 23.1,
+  "metallic": 0.0,
+  "roughness": 0.793
+ },
+ "cleatc": {
+  "color": "#82888d",
+  "accent": "#878d92",
+  "contrast": 19.11,
+  "metallic": 0.0,
+  "roughness": 0.603
+ },
+ "cleatd": {
+  "color": "#a88264",
+  "accent": "#a27252",
+  "contrast": 15.1,
+  "metallic": 0.0,
+  "roughness": 0.606
+ },
+ "cleatn": {
+  "color": "#857e71",
+  "accent": "#887660",
+  "contrast": 16.0,
+  "metallic": 0.0,
+  "roughness": 0.603
+ },
+ "cleatv": {
+  "color": "#4b4847",
+  "accent": "#48413e",
+  "contrast": 16.94,
+  "metallic": 0.0,
+  "roughness": 0.608
+ },
+ "coredust": {
+  "color": "#474442",
+  "accent": "#3c3937",
+  "contrast": 15.94,
+  "metallic": 0.0,
+  "roughness": 0.808
+ },
+ "embers": {
+  "color": "#877666",
+  "accent": "#6f4b39",
+  "contrast": 11.81,
+  "metallic": 0.0,
+  "roughness": 0.745
+ },
+ "slabcoal": {
+  "color": "#393a3a",
+  "accent": "#2c2b2a",
+  "contrast": 14.79,
+  "metallic": 0.0,
+  "roughness": 0.704
+ },
+ "slabquarry": {
+  "color": "#948d82",
+  "accent": "#817e78",
+  "contrast": 14.67,
+  "metallic": 0.0,
+  "roughness": 0.666
+ },
+ "slabrust": {
+  "color": "#9c5237",
+  "accent": "#984620",
+  "contrast": 15.21,
+  "metallic": 0.0,
+  "roughness": 0.732
+ },
+ "slagoilpit": {
+  "color": "#442713",
+  "accent": "#4c2a0c",
+  "contrast": 16.28,
+  "metallic": 0.0,
+  "roughness": 0.577
+ },
+ "slagpylon": {
+  "color": "#8a6f52",
+  "accent": "#92561b",
+  "contrast": 13.56,
+  "metallic": 0.0,
+  "roughness": 0.755
+ },
+ "slagshelling": {
+  "color": "#78583a",
+  "accent": "#824917",
+  "contrast": 15.76,
+  "metallic": 0.0,
+  "roughness": 0.795
+ },
+ "slagsluicebay": {
+  "color": "#785a38",
+  "accent": "#884d11",
+  "contrast": 14.68,
+  "metallic": 0.0,
+  "roughness": 0.796
+ },
+ "slipway": {
+  "color": "#9c968a",
+  "accent": "#8e8679",
+  "contrast": 14.83,
+  "metallic": 0.0,
+  "roughness": 0.714
+ },
+ "tarmaccoal": {
+  "color": "#5f5e5c",
+  "accent": "#75716b",
+  "contrast": 27.18,
+  "metallic": 0.0,
+  "roughness": 0.719
+ },
+ "tarmacpolar": {
+  "color": "#b9b4a9",
+  "accent": "#b3a796",
+  "contrast": 20.34,
+  "metallic": 0.0,
+  "roughness": 0.774
+ },
+ "tarmacquarry": {
+  "color": "#979084",
+  "accent": "#8a867f",
+  "contrast": 20.0,
+  "metallic": 0.0,
+  "roughness": 0.674
+ },
+ "tarmacrust": {
+  "color": "#a2624c",
+  "accent": "#9d6145",
+  "contrast": 21.49,
+  "metallic": 0.0,
+  "roughness": 0.747
+ },
+ "terrazzocoal": {
+  "color": "#6a6965",
+  "accent": "#8f8a80",
+  "contrast": 34.87,
+  "metallic": 0.0,
+  "roughness": 0.467
+ },
+ "terrazzopolar": {
+  "color": "#b4aea4",
+  "accent": "#9f907c",
+  "contrast": 17.76,
+  "metallic": 0.0,
+  "roughness": 0.526
+ },
+ "terrazzoquarry": {
+  "color": "#9e978c",
+  "accent": "#908c85",
+  "contrast": 20.65,
+  "metallic": 0.0,
+  "roughness": 0.426
+ },
+ "terrazzorust": {
+  "color": "#a9664b",
+  "accent": "#9e5b3a",
+  "contrast": 19.99,
+  "metallic": 0.0,
+  "roughness": 0.493
+ },
+ "chalkforeman": {
+  "color": "#999287",
+  "accent": "#9e978b",
+  "contrast": 16.04,
+  "metallic": 0.0,
+  "roughness": 0.588
+ },
+ "cinderforeman": {
+  "color": "#544c37",
+  "accent": "#665b42",
+  "contrast": 17.12,
+  "metallic": 0.0,
+  "roughness": 0.592
+ },
+ "scout": {
+  "color": "#1a2635",
+  "accent": "#182636",
+  "contrast": 15.59,
   "metallic": 0.0,
   "roughness": 0.619
  },
- "linersoot": {
-  "accent": "#171819",
-  "color": "#252526",
-  "contrast": 8.5,
-  "metallic": 0.0,
-  "roughness": 0.62
- },
- "litterc": {
-  "accent": "#404b55",
-  "color": "#52575d",
-  "contrast": 38.4,
-  "metallic": 0.0,
-  "roughness": 0.77
- },
- "litterd": {
-  "accent": "#7f5132",
-  "color": "#74482b",
-  "contrast": 10.2,
-  "metallic": 0.0,
-  "roughness": 0.73
- },
- "littern": {
-  "accent": "#865f3c",
-  "color": "#665443",
-  "contrast": 41.1,
-  "metallic": 0.0,
-  "roughness": 0.77
- },
- "litterv": {
-  "accent": "#745132",
-  "color": "#342d29",
-  "contrast": 23.9,
-  "metallic": 0.0,
-  "roughness": 0.74
- },
- "lodec": {
-  "accent": "#8f969d",
-  "color": "#545a5f",
-  "contrast": 40.9,
-  "metallic": 0.0,
-  "roughness": 0.37
- },
- "loded": {
-  "accent": "#9f673e",
-  "color": "#584637",
-  "contrast": 32.6,
-  "metallic": 0.0,
-  "roughness": 0.42
- },
- "loden": {
-  "accent": "#665440",
-  "color": "#534f47",
-  "contrast": 32.2,
-  "metallic": 0.0,
-  "roughness": 0.4
- },
- "lodev": {
-  "accent": "#4c463f",
-  "color": "#393937",
-  "contrast": 24.0,
-  "metallic": 0.0,
-  "roughness": 0.39
- },
- "magnesium": {
-  "accent": "#ccd0d4",
-  "color": "#c9cdd1",
-  "contrast": 10.1,
-  "metallic": 0.999,
-  "roughness": 0.43
- },
- "mains": {
-  "accent": "#554b2c",
-  "color": "#151408",
-  "contrast": 38.4,
-  "metallic": 0.08,
-  "roughness": 0.38
- },
- "mantle": {
-  "accent": "#969492",
-  "color": "#949290",
-  "contrast": 11.9,
-  "metallic": 0.0,
-  "roughness": 0.63
- },
- "matash": {
-  "accent": "#767068",
-  "color": "#505050",
-  "contrast": 17.3,
-  "metallic": 0.0,
-  "roughness": 0.58
- },
- "matdune": {
-  "accent": "#a37d4e",
-  "color": "#9c7c56",
-  "contrast": 6.7,
-  "metallic": 0.0,
-  "roughness": 0.65
- },
- "matfrost": {
-  "accent": "#626a6e",
-  "color": "#6b6f70",
-  "contrast": 13.5,
-  "metallic": 0.0,
-  "roughness": 0.58
- },
- "matsoot": {
-  "accent": "#6c655c",
-  "color": "#424243",
-  "contrast": 18.3,
-  "metallic": 0.0,
-  "roughness": 0.61
- },
- "milspeccarbon": {
-  "accent": "#e4e8ec",
-  "color": "#949799",
-  "contrast": 69.8,
-  "metallic": 0.722,
-  "roughness": 0.468
- },
- "milspecdiver": {
-  "accent": "#69300b",
-  "color": "#623b26",
-  "contrast": 55.4,
-  "metallic": 0.264,
-  "roughness": 0.616
- },
- "milspecsiren": {
-  "accent": "#9a4108",
-  "color": "#72321c",
-  "contrast": 29.7,
-  "metallic": 0.119,
-  "roughness": 0.439
- },
- "minercarbon": {
-  "accent": "#dce1e5",
-  "color": "#c0c4c6",
-  "contrast": 35.9,
-  "metallic": 0.945,
-  "roughness": 0.425
- },
- "minerdiver": {
-  "accent": "#673e1f",
-  "color": "#664b3d",
-  "contrast": 61.6,
-  "metallic": 0.308,
-  "roughness": 0.62
- },
- "minersiren": {
-  "accent": "#903f0f",
-  "color": "#693926",
-  "contrast": 44.7,
-  "metallic": 0.183,
-  "roughness": 0.42
- },
- "mirec": {
-  "accent": "#7b868e",
-  "color": "#4a5157",
-  "contrast": 36.0,
-  "metallic": 0.0,
-  "roughness": 0.54
- },
- "mired": {
-  "accent": "#986642",
-  "color": "#906343",
-  "contrast": 16.7,
-  "metallic": 0.0,
-  "roughness": 0.52
- },
- "miren": {
-  "accent": "#9d8768",
-  "color": "#63574b",
-  "contrast": 30.3,
-  "metallic": 0.0,
-  "roughness": 0.49
- },
- "mirev": {
-  "accent": "#4f453e",
-  "color": "#302e2f",
-  "contrast": 17.5,
-  "metallic": 0.0,
-  "roughness": 0.52
- },
- "modulecryo": {
-  "accent": "#4a3b24",
-  "color": "#655c4a",
-  "contrast": 43.4,
-  "metallic": 0.165,
-  "roughness": 0.442
- },
- "moduleforge": {
-  "accent": "#b98706",
-  "color": "#815e18",
-  "contrast": 40.9,
-  "metallic": 0.118,
-  "roughness": 0.496
- },
- "modulewarden": {
-  "accent": "#624c2e",
-  "color": "#544e3c",
-  "contrast": 37.2,
-  "metallic": 0.183,
-  "roughness": 0.521
- },
- "moon": {
-  "accent": "#64615f",
-  "color": "#625f5d",
-  "contrast": 9.4,
-  "metallic": 0.0,
-  "roughness": 0.77
- },
- "moraine": {
-  "accent": "#7e8994",
-  "color": "#7f8993",
-  "contrast": 16.6,
-  "metallic": 0.0,
-  "roughness": 0.27
- },
- "mortarbeacon": {
-  "accent": "#8a2b1d",
-  "color": "#852f23",
-  "contrast": 9.1,
-  "metallic": 0.121,
-  "roughness": 0.44
- },
- "mortarfield": {
-  "accent": "#52503e",
-  "color": "#484635",
-  "contrast": 15.4,
-  "metallic": 0.126,
-  "roughness": 0.429
- },
- "mortarlunar": {
-  "accent": "#b7b0a2",
-  "color": "#b6afa2",
-  "contrast": 10.8,
-  "metallic": 0.07,
-  "roughness": 0.449
- },
- "mortarstorm": {
-  "accent": "#202225",
-  "color": "#1f2123",
-  "contrast": 11.6,
-  "metallic": 0.12,
-  "roughness": 0.47
- },
- "mudflatc": {
-  "accent": "#8f949a",
-  "color": "#8f9498",
-  "contrast": 19.0,
-  "metallic": 0.0,
-  "roughness": 0.65
- },
- "mudflatd": {
-  "accent": "#ad7d5d",
-  "color": "#ac7f63",
-  "contrast": 14.1,
-  "metallic": 0.0,
-  "roughness": 0.64
- },
- "mudflatn": {
-  "accent": "#8b6c4a",
-  "color": "#8b8073",
-  "contrast": 32.2,
-  "metallic": 0.0,
-  "roughness": 0.63
- },
- "mudflatv": {
-  "accent": "#493e39",
-  "color": "#535253",
-  "contrast": 40.8,
-  "metallic": 0.0,
-  "roughness": 0.6
- },
- "nylon": {
-  "accent": "#981a0d",
-  "color": "#981e11",
-  "contrast": 5.9,
-  "metallic": 0.0,
-  "roughness": 0.59
- },
- "nylonsflame": {
-  "accent": "#a94d0a",
-  "color": "#a44a0c",
-  "contrast": 10.9,
-  "metallic": 0.0,
-  "roughness": 0.67
- },
- "nylonsnight": {
-  "accent": "#1a2839",
-  "color": "#202b3a",
-  "contrast": 9.2,
-  "metallic": 0.0,
-  "roughness": 0.56
- },
- "nylonsolive": {
-  "accent": "#48402c",
-  "color": "#443c28",
-  "contrast": 7.8,
-  "metallic": 0.0,
-  "roughness": 0.59
- },
- "nylonssand": {
-  "accent": "#a2845e",
-  "color": "#a28560",
-  "contrast": 4.7,
-  "metallic": 0.0,
-  "roughness": 0.65
- },
- "obsidian": {
-  "accent": "#454240",
-  "color": "#343232",
-  "contrast": 11.3,
-  "metallic": 0.0,
-  "roughness": 0.34
- },
- "oiled": {
-  "accent": "#6f4927",
-  "color": "#5a371d",
-  "contrast": 14.7,
-  "metallic": 0.0,
-  "roughness": 0.36
- },
- "oilskin": {
-  "accent": "#606149",
-  "color": "#5d5e47",
-  "contrast": 6.9,
-  "metallic": 0.0,
-  "roughness": 0.63
- },
- "outpostcryo": {
-  "accent": "#696255",
-  "color": "#a9a9a3",
-  "contrast": 41.4,
-  "metallic": 0.579,
-  "roughness": 0.403
- },
- "outpostforge": {
-  "accent": "#b08102",
-  "color": "#9b710d",
-  "contrast": 18.0,
-  "metallic": 0.095,
-  "roughness": 0.479
- },
- "outpostwarden": {
-  "accent": "#313115",
-  "color": "#4b4a3a",
-  "contrast": 43.7,
-  "metallic": 0.199,
-  "roughness": 0.489
- },
- "oxidant": {
-  "accent": "#f9a873",
-  "color": "#f1b37f",
-  "contrast": 25.4,
-  "metallic": 0.948,
-  "roughness": 0.323
- },
- "oxideveil": {
-  "accent": "#8b9098",
-  "color": "#81858c",
-  "contrast": 18.0,
-  "metallic": 0.943,
-  "roughness": 0.494
- },
- "palletash": {
-  "accent": "#7a756e",
-  "color": "#8e8b86",
-  "contrast": 13.2,
-  "metallic": 0.0,
-  "roughness": 0.62
- },
- "palletcedar": {
-  "accent": "#9e5d36",
-  "color": "#915130",
-  "contrast": 7.7,
-  "metallic": 0.0,
-  "roughness": 0.65
- },
- "palletpitch": {
-  "accent": "#3c322a",
-  "color": "#23211f",
-  "contrast": 10.6,
-  "metallic": 0.0,
-  "roughness": 0.48
- },
- "palletwalnut": {
-  "accent": "#614128",
-  "color": "#4e321f",
-  "contrast": 9.5,
-  "metallic": 0.0,
-  "roughness": 0.57
- },
- "parkc": {
-  "accent": "#737a80",
-  "color": "#505152",
-  "contrast": 34.8,
-  "metallic": 0.0,
-  "roughness": 0.75
- },
- "parkd": {
-  "accent": "#a16b43",
-  "color": "#9b6d47",
-  "contrast": 12.7,
-  "metallic": 0.0,
-  "roughness": 0.77
- },
- "parkn": {
-  "accent": "#7e6438",
-  "color": "#73664f",
-  "contrast": 26.4,
-  "metallic": 0.0,
-  "roughness": 0.73
- },
- "parkv": {
-  "accent": "#5e5337",
-  "color": "#2f2d2c",
-  "contrast": 20.2,
-  "metallic": 0.0,
-  "roughness": 0.76
- },
- "patchbay": {
-  "accent": "#362a19",
-  "color": "#716b62",
-  "contrast": 52.9,
-  "metallic": 0.408,
-  "roughness": 0.513
- },
- "patchcryo": {
-  "accent": "#503f29",
-  "color": "#8d887d",
-  "contrast": 45.5,
-  "metallic": 0.358,
-  "roughness": 0.418
- },
- "patchforge": {
-  "accent": "#b28805",
-  "color": "#936c04",
-  "contrast": 21.4,
-  "metallic": 0.091,
-  "roughness": 0.46
- },
- "patchwarden": {
-  "accent": "#2b2918",
-  "color": "#414034",
-  "contrast": 34.7,
-  "metallic": 0.18,
-  "roughness": 0.524
- },
- "patinabronze": {
-  "accent": "#fac465",
-  "color": "#ecba60",
-  "contrast": 26.6,
-  "metallic": 0.949,
-  "roughness": 0.493
- },
- "patinacopper": {
-  "accent": "#fca76f",
-  "color": "#ebb07a",
-  "contrast": 33.4,
-  "metallic": 0.927,
-  "roughness": 0.448
- },
- "patinasteel": {
-  "accent": "#774b19",
-  "color": "#7d6d5f",
-  "contrast": 59.1,
-  "metallic": 0.409,
-  "roughness": 0.612
- },
- "patinatitanium": {
-  "accent": "#d4dee7",
-  "color": "#c2cad2",
-  "contrast": 21.2,
-  "metallic": 0.958,
-  "roughness": 0.451
- },
- "pipeworkcarbon": {
-  "accent": "#e6edf3",
-  "color": "#bfc4c7",
-  "contrast": 36.2,
-  "metallic": 0.941,
-  "roughness": 0.436
- },
- "pipeworkdiver": {
-  "accent": "#6f3513",
-  "color": "#755644",
-  "contrast": 61.3,
-  "metallic": 0.322,
-  "roughness": 0.594
- },
- "pipeworksiren": {
-  "accent": "#781e1b",
-  "color": "#876054",
-  "contrast": 60.7,
-  "metallic": 0.327,
-  "roughness": 0.435
- },
- "plasma": {
-  "accent": "#aaacac",
-  "color": "#aaabab",
-  "contrast": 13.4,
-  "metallic": 0.0,
-  "roughness": 0.41
- },
- "plateletcarbon": {
-  "accent": "#d1d6d9",
-  "color": "#a0a3a4",
-  "contrast": 64.5,
-  "metallic": 0.759,
-  "roughness": 0.481
- },
- "plateletdiver": {
-  "accent": "#632f10",
-  "color": "#6c4f40",
-  "contrast": 57.8,
-  "metallic": 0.311,
-  "roughness": 0.631
- },
- "plateletsiren": {
-  "accent": "#9b480e",
-  "color": "#75341b",
-  "contrast": 21.8,
-  "metallic": 0.122,
-  "roughness": 0.45
- },
- "pottingcarbon": {
-  "accent": "#545244",
-  "color": "#8b8c8a",
-  "contrast": 69.6,
-  "metallic": 0.666,
-  "roughness": 0.441
- },
- "pottingdiver": {
-  "accent": "#4c1905",
-  "color": "#543728",
-  "contrast": 49.4,
-  "metallic": 0.265,
-  "roughness": 0.609
- },
- "pottingsiren": {
-  "accent": "#7f310a",
-  "color": "#682d15",
-  "contrast": 32.5,
-  "metallic": 0.106,
-  "roughness": 0.439
- },
- "presscryo": {
-  "accent": "#767064",
-  "color": "#a19f96",
-  "contrast": 33.9,
-  "metallic": 0.459,
-  "roughness": 0.392
- },
- "pressforge": {
-  "accent": "#a97801",
-  "color": "#9d700a",
-  "contrast": 11.9,
-  "metallic": 0.09,
-  "roughness": 0.48
- },
- "presswarden": {
-  "accent": "#35331d",
-  "color": "#4a4639",
-  "contrast": 22.8,
-  "metallic": 0.162,
-  "roughness": 0.517
- },
- "primrose": {
-  "accent": "#a5771d",
-  "color": "#9b6f21",
-  "contrast": 8.0,
-  "metallic": 0.1,
-  "roughness": 0.51
- },
- "propellantbronze": {
-  "accent": "#f8c165",
-  "color": "#f1be64",
-  "contrast": 13.2,
-  "metallic": 0.995,
-  "roughness": 0.431
- },
- "propellantgunmetal": {
-  "accent": "#7d878f",
-  "color": "#788086",
-  "contrast": 19.9,
-  "metallic": 0.902,
-  "roughness": 0.433
- },
- "propellantnickel": {
-  "accent": "#cad1d5",
-  "color": "#c2c6c9",
-  "contrast": 22.5,
-  "metallic": 0.933,
-  "roughness": 0.387
- },
- "propellanttitanium": {
-  "accent": "#c4cdd4",
-  "color": "#c5ccd2",
-  "contrast": 9.1,
-  "metallic": 0.994,
-  "roughness": 0.392
- },
- "quenchcopper": {
-  "accent": "#fca569",
-  "color": "#eea870",
-  "contrast": 32.9,
-  "metallic": 0.947,
-  "roughness": 0.403
- },
- "quenchgunmetal": {
-  "accent": "#41382f",
-  "color": "#4a4b4b",
-  "contrast": 38.2,
-  "metallic": 0.505,
-  "roughness": 0.471
- },
- "quenchsteel": {
-  "accent": "#684824",
-  "color": "#928e88",
-  "contrast": 62.8,
-  "metallic": 0.627,
-  "roughness": 0.514
- },
- "quenchtitanium": {
-  "accent": "#d7dfe6",
-  "color": "#999ea3",
-  "contrast": 56.1,
-  "metallic": 0.755,
-  "roughness": 0.407
- },
- "quilt": {
-  "accent": "#525254",
-  "color": "#4e4d4f",
-  "contrast": 8.0,
-  "metallic": 0.0,
-  "roughness": 0.69
- },
- "rafters": {
-  "accent": "#2a2725",
-  "color": "#262525",
-  "contrast": 20.8,
-  "metallic": 0.0,
-  "roughness": 0.77
- },
- "railcarbon": {
-  "accent": "#2f2d2e",
-  "color": "#2d2b2c",
-  "contrast": 10.9,
-  "metallic": 0.0,
-  "roughness": 0.52
- },
- "railflight": {
-  "accent": "#847f77",
-  "color": "#95928c",
-  "contrast": 11.0,
-  "metallic": 0.0,
-  "roughness": 0.58
- },
- "railhazmat": {
-  "accent": "#a1761f",
-  "color": "#ac8230",
-  "contrast": 5.9,
-  "metallic": 0.0,
-  "roughness": 0.489
- },
- "railsignal": {
-  "accent": "#608a97",
-  "color": "#5e828c",
-  "contrast": 12.9,
-  "metallic": 0.0,
-  "roughness": 0.54
- },
- "reactorcryo": {
-  "accent": "#7c7566",
-  "color": "#9e9b91",
-  "contrast": 28.7,
-  "metallic": 0.356,
-  "roughness": 0.406
- },
- "reactorforge": {
-  "accent": "#aa7903",
-  "color": "#88610d",
-  "contrast": 24.3,
-  "metallic": 0.094,
-  "roughness": 0.459
- },
- "reactorwarden": {
-  "accent": "#2f2c18",
-  "color": "#413f2f",
-  "contrast": 32.9,
-  "metallic": 0.16,
-  "roughness": 0.494
- },
- "refinery": {
-  "accent": "#ac5909",
-  "color": "#a5550a",
-  "contrast": 10.2,
-  "metallic": 0.14,
-  "roughness": 0.46
- },
- "relay": {
-  "accent": "#b1a99e",
-  "color": "#b0a99e",
-  "contrast": 1.6,
-  "metallic": 0.06,
-  "roughness": 0.34
- },
- "relaycoilcryo": {
-  "accent": "#7c5332",
-  "color": "#786c5c",
-  "contrast": 47.4,
-  "metallic": 0.208,
-  "roughness": 0.434
- },
- "relaycoilforge": {
-  "accent": "#bc8a04",
-  "color": "#74531b",
-  "contrast": 35.2,
-  "metallic": 0.102,
-  "roughness": 0.48
- },
- "relaycoilwarden": {
-  "accent": "#432c14",
-  "color": "#494031",
-  "contrast": 42.4,
-  "metallic": 0.189,
-  "roughness": 0.479
- },
- "rescue": {
-  "accent": "#b46500",
-  "color": "#b36501",
-  "contrast": 4.2,
-  "metallic": 0.091,
-  "roughness": 0.379
- },
- "resinfield": {
-  "accent": "#8b8577",
-  "color": "#5e5d4d",
-  "contrast": 22.4,
-  "metallic": 0.143,
-  "roughness": 0.383
- },
- "resinmarine": {
-  "accent": "#0b2734",
-  "color": "#293c43",
-  "contrast": 20.6,
-  "metallic": 0.115,
-  "roughness": 0.359
- },
- "resinrail": {
-  "accent": "#a56a00",
-  "color": "#a36904",
-  "contrast": 9.4,
-  "metallic": 0.085,
-  "roughness": 0.399
- },
- "resinstorm": {
-  "accent": "#434440",
-  "color": "#272827",
-  "contrast": 19.6,
-  "metallic": 0.11,
-  "roughness": 0.39
- },
- "ribbedash": {
-  "accent": "#7a756a",
-  "color": "#43413e",
-  "contrast": 24.8,
-  "metallic": 0.0,
-  "roughness": 0.63
- },
- "ribbeddune": {
-  "accent": "#a37e4c",
-  "color": "#9b794a",
-  "contrast": 9.3,
-  "metallic": 0.0,
-  "roughness": 0.68
- },
- "ribbedfrost": {
-  "accent": "#4f5961",
-  "color": "#737778",
-  "contrast": 23.2,
-  "metallic": 0.0,
-  "roughness": 0.58
- },
- "ribbedsoot": {
-  "accent": "#665c4e",
-  "color": "#393735",
-  "contrast": 18.8,
-  "metallic": 0.0,
-  "roughness": 0.65
- },
- "ridge": {
-  "accent": "#70685b",
-  "color": "#4f4d4a",
-  "contrast": 17.5,
-  "metallic": 0.0,
-  "roughness": 0.6
- },
- "riftcanyon": {
-  "accent": "#562616",
-  "color": "#4b2c22",
-  "contrast": 15.6,
-  "metallic": 0.0,
-  "roughness": 0.49
- },
- "riftcobalt": {
-  "accent": "#555e5f",
-  "color": "#424242",
-  "contrast": 19.7,
-  "metallic": 0.0,
-  "roughness": 0.52
- },
- "riftglacial": {
-  "accent": "#a0aba8",
-  "color": "#7b817f",
-  "contrast": 30.7,
-  "metallic": 0.0,
-  "roughness": 0.44
- },
- "riftsulfur": {
-  "accent": "#7d7959",
-  "color": "#4f4b43",
-  "contrast": 25.8,
-  "metallic": 0.0,
-  "roughness": 0.54
- },
- "rivetbronze": {
-  "accent": "#f9be5d",
-  "color": "#efb959",
-  "contrast": 19.9,
-  "metallic": 0.981,
-  "roughness": 0.465
- },
- "rivetcopper": {
-  "accent": "#fda66b",
-  "color": "#dfa06c",
-  "contrast": 44.8,
-  "metallic": 0.88,
-  "roughness": 0.453
- },
- "riveter": {
-  "accent": "#c6cdd4",
-  "color": "#c5ccd2",
-  "contrast": 9.8,
-  "metallic": 0.996,
-  "roughness": 0.371
- },
- "rivetsteel": {
-  "accent": "#5d442f",
-  "color": "#b4b3b2",
-  "contrast": 54.1,
-  "metallic": 0.804,
-  "roughness": 0.524
- },
- "rivettitanium": {
-  "accent": "#d3dce5",
-  "color": "#a7b0b8",
-  "contrast": 42.0,
-  "metallic": 0.841,
-  "roughness": 0.458
- },
- "roadhog": {
-  "accent": "#7a756e",
-  "color": "#52514f",
-  "contrast": 21.5,
-  "metallic": 0.0,
-  "roughness": 0.68
- },
- "rollupcarbon": {
-  "accent": "#dfe4e8",
-  "color": "#c6cace",
-  "contrast": 27.4,
-  "metallic": 0.969,
-  "roughness": 0.429
- },
- "rollupdiver": {
-  "accent": "#6b3617",
-  "color": "#7d6351",
-  "contrast": 59.6,
-  "metallic": 0.366,
-  "roughness": 0.571
- },
- "rollupsiren": {
-  "accent": "#a6500f",
-  "color": "#7e3f25",
-  "contrast": 23.8,
-  "metallic": 0.114,
-  "roughness": 0.429
- },
- "rosettecarbon": {
-  "accent": "#dbe0e5",
-  "color": "#b0b4b8",
-  "contrast": 42.3,
-  "metallic": 0.87,
-  "roughness": 0.441
- },
- "rosettediver": {
-  "accent": "#5c311c",
-  "color": "#70594d",
-  "contrast": 67.9,
-  "metallic": 0.346,
-  "roughness": 0.586
- },
- "rosettesiren": {
-  "accent": "#89380d",
-  "color": "#6e3821",
-  "contrast": 33.4,
-  "metallic": 0.131,
-  "roughness": 0.457
- },
- "sandplatec": {
-  "accent": "#9a7140",
-  "color": "#a38660",
-  "contrast": 10.3,
-  "metallic": 0.073,
-  "roughness": 0.55
- },
- "sandplated": {
-  "accent": "#a1845b",
-  "color": "#9e8159",
-  "contrast": 8.9,
-  "metallic": 0.061,
-  "roughness": 0.58
- },
- "sandplaten": {
-  "accent": "#9a7d55",
-  "color": "#967b55",
-  "contrast": 11.3,
-  "metallic": 0.05,
-  "roughness": 0.59
- },
- "sandplatev": {
-  "accent": "#825526",
-  "color": "#9e815b",
-  "contrast": 17.2,
-  "metallic": 0.08,
-  "roughness": 0.54
- },
- "schistcanyon": {
-  "accent": "#6c442d",
-  "color": "#8b7966",
-  "contrast": 25.5,
-  "metallic": 0.0,
-  "roughness": 0.64
- },
- "schistcobalt": {
-  "accent": "#4c5f65",
-  "color": "#434445",
-  "contrast": 15.3,
-  "metallic": 0.0,
-  "roughness": 0.7
- },
- "schistglacial": {
-  "accent": "#9ba8a7",
-  "color": "#a2aba9",
-  "contrast": 13.3,
-  "metallic": 0.0,
-  "roughness": 0.61
- },
- "schistlunar": {
-  "accent": "#817c74",
-  "color": "#8b8985",
-  "contrast": 9.1,
-  "metallic": 0.0,
-  "roughness": 0.67
- },
- "scout": {
-  "accent": "#182636",
-  "color": "#1a2735",
-  "contrast": 13.7,
-  "metallic": 0.0,
-  "roughness": 0.47
- },
- "scrapperc": {
-  "accent": "#a9a199",
-  "color": "#c6cace",
-  "contrast": 22.9,
-  "metallic": 0.971,
-  "roughness": 0.477
- },
- "scrapperd": {
-  "accent": "#dde2e6",
-  "color": "#caced1",
-  "contrast": 20.3,
-  "metallic": 0.989,
-  "roughness": 0.463
- },
- "scrappern": {
-  "accent": "#674b27",
-  "color": "#6f6349",
-  "contrast": 31.1,
-  "metallic": 0.298,
-  "roughness": 0.552
- },
- "scrapperv": {
-  "accent": "#482e1b",
-  "color": "#b4b3b1",
-  "contrast": 59.9,
-  "metallic": 0.813,
-  "roughness": 0.54
- },
- "screecobalt": {
-  "accent": "#666c6b",
-  "color": "#4f4f4e",
-  "contrast": 18.3,
-  "metallic": 0.0,
-  "roughness": 0.73
- },
- "screeglacial": {
-  "accent": "#9fa6a4",
-  "color": "#a8adab",
-  "contrast": 17.6,
-  "metallic": 0.0,
-  "roughness": 0.66
- },
- "screenbronze": {
-  "accent": "#fac466",
-  "color": "#ac8643",
-  "contrast": 80.3,
-  "metallic": 0.693,
-  "roughness": 0.515
- },
- "screengunmetal": {
-  "accent": "#4d5761",
-  "color": "#454d54",
-  "contrast": 48.0,
-  "metallic": 0.569,
-  "roughness": 0.559
- },
- "screennickel": {
-  "accent": "#dde4ea",
-  "color": "#7f8385",
-  "contrast": 95.2,
-  "metallic": 0.684,
-  "roughness": 0.482
- },
- "screeobsidian": {
-  "accent": "#3c3b39",
-  "color": "#383836",
-  "contrast": 25.5,
-  "metallic": 0.0,
-  "roughness": 0.67
- },
- "screesulfur": {
-  "accent": "#ab9d55",
-  "color": "#9d9358",
-  "contrast": 32.7,
-  "metallic": 0.0,
-  "roughness": 0.76
- },
- "scrub": {
-  "accent": "#d8dce0",
-  "color": "#c8cacd",
-  "contrast": 20.5,
-  "metallic": 0.979,
-  "roughness": 0.435
- },
- "sealash": {
-  "accent": "#84817b",
-  "color": "#60605f",
-  "contrast": 19.8,
-  "metallic": 0.0,
-  "roughness": 0.64
- },
- "sealdune": {
-  "accent": "#a5835d",
-  "color": "#a58560",
-  "contrast": 5.5,
-  "metallic": 0.0,
-  "roughness": 0.61
- },
- "sealfrost": {
-  "accent": "#758391",
-  "color": "#6f7c89",
-  "contrast": 8.1,
-  "metallic": 0.0,
-  "roughness": 0.6
- },
- "sealsoot": {
-  "accent": "#322f2c",
-  "color": "#353332",
-  "contrast": 11.1,
-  "metallic": 0.0,
-  "roughness": 0.6
- },
- "separatorcryo": {
-  "accent": "#635b4c",
-  "color": "#767369",
-  "contrast": 53.9,
-  "metallic": 0.299,
-  "roughness": 0.41
- },
- "separatorforge": {
-  "accent": "#be8e09",
-  "color": "#896314",
-  "contrast": 23.3,
-  "metallic": 0.097,
-  "roughness": 0.469
- },
- "separatorwarden": {
-  "accent": "#544f3b",
-  "color": "#3b382c",
-  "contrast": 48.0,
-  "metallic": 0.196,
-  "roughness": 0.51
- },
- "service": {
-  "accent": "#666769",
-  "color": "#666768",
-  "contrast": 2.2,
-  "metallic": 0.1,
-  "roughness": 0.4
- },
- "servicebay": {
-  "accent": "#5c6771",
-  "color": "#5c666f",
-  "contrast": 7.6,
-  "metallic": 0.13,
-  "roughness": 0.53
- },
- "severancecarbon": {
-  "accent": "#3c3a31",
-  "color": "#9a9c9a",
-  "contrast": 68.9,
-  "metallic": 0.726,
-  "roughness": 0.454
- },
- "severancediver": {
-  "accent": "#703411",
-  "color": "#5f3d2c",
-  "contrast": 58.8,
-  "metallic": 0.278,
-  "roughness": 0.644
- },
- "severancesiren": {
-  "accent": "#994307",
-  "color": "#6f3c24",
-  "contrast": 37.7,
-  "metallic": 0.142,
-  "roughness": 0.455
- },
- "shale": {
-  "accent": "#303134",
-  "color": "#303133",
-  "contrast": 17.1,
-  "metallic": 0.0,
-  "roughness": 0.57
- },
- "shelfc": {
-  "accent": "#8d9399",
-  "color": "#626265",
-  "contrast": 29.1,
-  "metallic": 0.0,
-  "roughness": 0.56
- },
- "shelfd": {
-  "accent": "#a36f4d",
-  "color": "#5e453b",
-  "contrast": 23.4,
-  "metallic": 0.0,
-  "roughness": 0.58
- },
- "shelfn": {
-  "accent": "#724d38",
-  "color": "#625d59",
-  "contrast": 24.4,
-  "metallic": 0.0,
-  "roughness": 0.59
- },
- "shelfv": {
-  "accent": "#543831",
-  "color": "#444143",
-  "contrast": 19.0,
-  "metallic": 0.0,
-  "roughness": 0.56
- },
- "shockcryo": {
-  "accent": "#644c27",
-  "color": "#8b806d",
-  "contrast": 44.6,
-  "metallic": 0.281,
-  "roughness": 0.419
- },
- "shockforge": {
-  "accent": "#b58606",
-  "color": "#835e12",
-  "contrast": 27.3,
-  "metallic": 0.103,
-  "roughness": 0.47
- },
- "shockwarden": {
-  "accent": "#504733",
-  "color": "#4c4836",
-  "contrast": 27.3,
-  "metallic": 0.17,
-  "roughness": 0.516
- },
  "shred": {
+  "color": "#191a1b",
   "accent": "#2e2b26",
-  "color": "#161819",
-  "contrast": 13.0,
+  "contrast": 17.7,
   "metallic": 0.0,
-  "roughness": 0.54
- },
- "skid": {
-  "accent": "#292421",
-  "color": "#292625",
-  "contrast": 5.3,
-  "metallic": 0.0,
-  "roughness": 0.57
+  "roughness": 0.527
  },
  "skinarmy": {
-  "accent": "#534c35",
   "color": "#554e38",
-  "contrast": 2.9,
+  "accent": "#534c35",
+  "contrast": 14.75,
+  "metallic": 0.0,
+  "roughness": 0.57
+ },
+ "skincargo": {
+  "color": "#ab7f50",
+  "accent": "#a67a4a",
+  "contrast": 15.63,
+  "metallic": 0.0,
+  "roughness": 0.529
+ },
+ "skingraphite": {
+  "color": "#303336",
+  "accent": "#131616",
+  "contrast": 11.35,
+  "metallic": 0.0,
+  "roughness": 0.604
+ },
+ "skinport": {
+  "color": "#6e140b",
+  "accent": "#6d0a00",
+  "contrast": 13.67,
+  "metallic": 0.0,
+  "roughness": 0.495
+ },
+ "slagforeman": {
+  "color": "#683710",
+  "accent": "#a35402",
+  "contrast": 18.92,
+  "metallic": 0.0,
+  "roughness": 0.586
+ },
+ "tannery": {
+  "color": "#551f08",
+  "accent": "#551e01",
+  "contrast": 12.72,
+  "metallic": 0.0,
+  "roughness": 0.509
+ },
+ "ablativecarbon": {
+  "color": "#393f44",
+  "accent": "#929597",
+  "contrast": 30.23,
+  "metallic": 0.772,
+  "roughness": 0.314
+ },
+ "ablativediver": {
+  "color": "#62564c",
+  "accent": "#43220d",
+  "contrast": 30.85,
+  "metallic": 0.754,
+  "roughness": 0.539
+ },
+ "bore": {
+  "color": "#82858b",
+  "accent": "#828a92",
+  "contrast": 22.54,
+  "metallic": 0.848,
+  "roughness": 0.29
+ },
+ "brass": {
+  "color": "#b6854b",
+  "accent": "#f6c858",
+  "contrast": 23.93,
+  "metallic": 0.812,
+  "roughness": 0.258
+ },
+ "breakerboxcarbon": {
+  "color": "#61666b",
+  "accent": "#d7dcdf",
+  "contrast": 43.63,
+  "metallic": 0.749,
+  "roughness": 0.322
+ },
+ "breakerboxdiver": {
+  "color": "#6a584a",
+  "accent": "#7c441a",
+  "contrast": 27.51,
+  "metallic": 0.734,
+  "roughness": 0.54
+ },
+ "carbide": {
+  "color": "#7d8287",
+  "accent": "#848a90",
+  "contrast": 20.55,
+  "metallic": 0.862,
+  "roughness": 0.272
+ },
+ "carbonbathc": {
+  "color": "#aeb3b4",
+  "accent": "#c3dde3",
+  "contrast": 28.64,
+  "metallic": 0.865,
+  "roughness": 0.5
+ },
+ "carbonbathd": {
+  "color": "#a7a8aa",
+  "accent": "#dfe4e7",
+  "contrast": 29.23,
+  "metallic": 0.86,
+  "roughness": 0.505
+ },
+ "carbonbathn": {
+  "color": "#74644a",
+  "accent": "#735020",
+  "contrast": 23.4,
+  "metallic": 0.827,
+  "roughness": 0.517
+ },
+ "carbonbathv": {
+  "color": "#4c3a28",
+  "accent": "#41270c",
+  "contrast": 18.84,
+  "metallic": 0.857,
+  "roughness": 0.507
+ },
+ "cast": {
+  "color": "#b5b1b2",
+  "accent": "#8d796b",
+  "contrast": 29.37,
+  "metallic": 0.826,
+  "roughness": 0.505
+ },
+ "catwalk": {
+  "color": "#8b8d8f",
+  "accent": "#d4d8dc",
+  "contrast": 36.08,
+  "metallic": 0.858,
+  "roughness": 0.359
+ },
+ "chainc": {
+  "color": "#adadae",
+  "accent": "#8d867c",
+  "contrast": 23.54,
+  "metallic": 0.871,
+  "roughness": 0.341
+ },
+ "chaind": {
+  "color": "#a7a4a3",
+  "accent": "#9e9991",
+  "contrast": 26.28,
+  "metallic": 0.843,
+  "roughness": 0.351
+ },
+ "chainn": {
+  "color": "#87745c",
+  "accent": "#a27640",
+  "contrast": 21.34,
+  "metallic": 0.838,
+  "roughness": 0.341
+ },
+ "chainv": {
+  "color": "#736b64",
+  "accent": "#846949",
+  "contrast": 19.85,
+  "metallic": 0.862,
+  "roughness": 0.342
+ },
+ "chalkbabbitt": {
+  "color": "#9b9997",
+  "accent": "#b5b3ae",
+  "contrast": 28.53,
+  "metallic": 0.878,
+  "roughness": 0.272
+ },
+ "chalkcoldroll": {
+  "color": "#797876",
+  "accent": "#d3d6d7",
+  "contrast": 19.97,
+  "metallic": 0.841,
+  "roughness": 0.263
+ },
+ "chalkferrule": {
+  "color": "#babebe",
+  "accent": "#d1d6d8",
+  "contrast": 52.02,
+  "metallic": 0.803,
+  "roughness": 0.273
+ },
+ "chalkgravdock": {
+  "color": "#858686",
+  "accent": "#a5a39e",
+  "contrast": 34.94,
+  "metallic": 0.866,
+  "roughness": 0.505
+ },
+ "chalklamina": {
+  "color": "#bcbfbf",
+  "accent": "#cdd1d3",
+  "contrast": 28.03,
+  "metallic": 0.865,
+  "roughness": 0.259
+ },
+ "chalklattice": {
+  "color": "#827e7a",
+  "accent": "#63523d",
+  "contrast": 63.73,
+  "metallic": 0.575,
+  "roughness": 0.447
+ },
+ "chalkmagdeck": {
+  "color": "#8d8f90",
+  "accent": "#cacfd1",
+  "contrast": 35.66,
+  "metallic": 0.853,
+  "roughness": 0.46
+ },
+ "chalkmilled": {
+  "color": "#777675",
+  "accent": "#afada5",
+  "contrast": 21.02,
+  "metallic": 0.853,
+  "roughness": 0.353
+ },
+ "chalkplume": {
+  "color": "#828280",
+  "accent": "#aca799",
+  "contrast": 49.2,
+  "metallic": 0.667,
+  "roughness": 0.324
+ },
+ "chalkprowl": {
+  "color": "#8f8f8d",
+  "accent": "#8c877c",
+  "contrast": 42.05,
+  "metallic": 0.866,
+  "roughness": 0.321
+ },
+ "chalkscavenge": {
+  "color": "#a6a8a9",
+  "accent": "#d7dee5",
+  "contrast": 30.59,
+  "metallic": 0.882,
+  "roughness": 0.456
+ },
+ "chalkspline": {
+  "color": "#8f8d86",
+  "accent": "#887b62",
+  "contrast": 36.6,
+  "metallic": 0.863,
+  "roughness": 0.366
+ },
+ "chalkthroat": {
+  "color": "#7c7b78",
+  "accent": "#988f7e",
+  "contrast": 61.07,
+  "metallic": 0.605,
+  "roughness": 0.425
+ },
+ "chalkwireloom": {
+  "color": "#afaeac",
+  "accent": "#8e877c",
+  "contrast": 50.77,
+  "metallic": 0.792,
+  "roughness": 0.373
+ },
+ "cinderbabbitt": {
+  "color": "#666052",
+  "accent": "#635739",
+  "contrast": 23.62,
+  "metallic": 0.878,
+  "roughness": 0.264
+ },
+ "cindercoldroll": {
+  "color": "#4f4c46",
+  "accent": "#504835",
+  "contrast": 14.48,
+  "metallic": 0.866,
+  "roughness": 0.249
+ },
+ "cinderferrule": {
+  "color": "#8b8477",
+  "accent": "#8b7f65",
+  "contrast": 38.66,
+  "metallic": 0.774,
+  "roughness": 0.279
+ },
+ "cindergravdock": {
+  "color": "#534b3b",
+  "accent": "#7c6b48",
+  "contrast": 34.1,
+  "metallic": 0.862,
+  "roughness": 0.506
+ },
+ "cinderlamina": {
+  "color": "#564f3e",
+  "accent": "#433a21",
+  "contrast": 18.65,
+  "metallic": 0.855,
+  "roughness": 0.253
+ },
+ "cinderlattice": {
+  "color": "#635b4b",
+  "accent": "#8e7e5d",
+  "contrast": 48.42,
+  "metallic": 0.589,
+  "roughness": 0.448
+ },
+ "cindermagdeck": {
+  "color": "#686357",
+  "accent": "#99845f",
+  "contrast": 32.37,
+  "metallic": 0.863,
+  "roughness": 0.451
+ },
+ "cindermilled": {
+  "color": "#4f493c",
+  "accent": "#837456",
+  "contrast": 14.78,
+  "metallic": 0.871,
+  "roughness": 0.351
+ },
+ "cinderplume": {
+  "color": "#615d55",
+  "accent": "#736950",
+  "contrast": 38.61,
+  "metallic": 0.682,
+  "roughness": 0.326
+ },
+ "cinderprowl": {
+  "color": "#544f43",
+  "accent": "#4c452d",
+  "contrast": 35.47,
+  "metallic": 0.843,
+  "roughness": 0.322
+ },
+ "cinderscavenge": {
+  "color": "#8e8c85",
+  "accent": "#b1a68f",
+  "contrast": 28.67,
+  "metallic": 0.851,
+  "roughness": 0.466
+ },
+ "cinderspline": {
+  "color": "#685a46",
+  "accent": "#806841",
+  "contrast": 26.34,
+  "metallic": 0.861,
+  "roughness": 0.368
+ },
+ "cinderthroat": {
+  "color": "#6c6759",
+  "accent": "#998d72",
+  "contrast": 52.29,
+  "metallic": 0.598,
+  "roughness": 0.431
+ },
+ "cinderwireloom": {
+  "color": "#a39079",
+  "accent": "#b39a7b",
+  "contrast": 40.42,
+  "metallic": 0.797,
+  "roughness": 0.378
+ },
+ "colliderbronze": {
+  "color": "#b48d5a",
+  "accent": "#f4c067",
+  "contrast": 20.88,
+  "metallic": 0.837,
+  "roughness": 0.393
+ },
+ "collidercopper": {
+  "color": "#c6875c",
+  "accent": "#fdae6e",
+  "contrast": 21.19,
+  "metallic": 0.863,
+  "roughness": 0.312
+ },
+ "collidergunmetal": {
+  "color": "#404950",
+  "accent": "#8b939a",
+  "contrast": 18.88,
+  "metallic": 0.855,
+  "roughness": 0.412
+ },
+ "collidernickel": {
+  "color": "#b3b2ac",
+  "accent": "#d7dbdf",
+  "contrast": 26.71,
+  "metallic": 0.846,
+  "roughness": 0.355
+ },
+ "comb": {
+  "color": "#646362",
+  "accent": "#443828",
+  "contrast": 50.96,
+  "metallic": 0.577,
+  "roughness": 0.35
+ },
+ "cowlcarbon": {
+  "color": "#53565a",
+  "accent": "#d8dde1",
+  "contrast": 38.12,
+  "metallic": 0.826,
+  "roughness": 0.315
+ },
+ "cowldiver": {
+  "color": "#564a41",
+  "accent": "#511c03",
+  "contrast": 36.05,
+  "metallic": 0.867,
+  "roughness": 0.518
+ },
+ "cruisercarbon": {
+  "color": "#55595e",
+  "accent": "#ccd1d6",
+  "contrast": 26.25,
+  "metallic": 0.854,
+  "roughness": 0.319
+ },
+ "cruiserdiver": {
+  "color": "#55473a",
+  "accent": "#572608",
+  "contrast": 21.88,
+  "metallic": 0.862,
+  "roughness": 0.519
+ },
+ "crushcopper": {
+  "color": "#b57c52",
+  "accent": "#fca367",
+  "contrast": 37.12,
+  "metallic": 0.873,
+  "roughness": 0.266
+ },
+ "crushgunmetal": {
+  "color": "#464f56",
+  "accent": "#8f9ba7",
+  "contrast": 24.33,
+  "metallic": 0.867,
+  "roughness": 0.372
+ },
+ "crushsteel": {
+  "color": "#818385",
+  "accent": "#6a4322",
+  "contrast": 33.3,
+  "metallic": 0.883,
+  "roughness": 0.335
+ },
+ "crushtitanium": {
+  "color": "#85868c",
+  "accent": "#d2dde8",
+  "contrast": 37.09,
+  "metallic": 0.856,
+  "roughness": 0.306
+ },
+ "curtain": {
+  "color": "#414244",
+  "accent": "#707377",
+  "contrast": 40.61,
+  "metallic": 0.601,
+  "roughness": 0.384
+ },
+ "deepdeckcarbon": {
+  "color": "#4b5155",
+  "accent": "#dbe1e5",
+  "contrast": 34.02,
+  "metallic": 0.873,
+  "roughness": 0.307
+ },
+ "deepdeckdiver": {
+  "color": "#4d423a",
+  "accent": "#50250e",
+  "contrast": 33.24,
+  "metallic": 0.858,
+  "roughness": 0.527
+ },
+ "diecastcarbon": {
+  "color": "#4d5255",
+  "accent": "#dce0e4",
+  "contrast": 24.18,
+  "metallic": 0.875,
+  "roughness": 0.307
+ },
+ "diecastdiver": {
+  "color": "#5b483a",
+  "accent": "#683a18",
+  "contrast": 22.94,
+  "metallic": 0.829,
+  "roughness": 0.535
+ },
+ "distill": {
+  "color": "#929293",
+  "accent": "#d7dce0",
+  "contrast": 28.2,
+  "metallic": 0.834,
+  "roughness": 0.355
+ },
+ "extrusioncopper": {
+  "color": "#b68058",
+  "accent": "#fba166",
+  "contrast": 34.17,
+  "metallic": 0.849,
+  "roughness": 0.235
+ },
+ "extrusiongunmetal": {
+  "color": "#485158",
+  "accent": "#949da7",
+  "contrast": 24.23,
+  "metallic": 0.869,
+  "roughness": 0.316
+ },
+ "extrusionnickel": {
+  "color": "#93938e",
+  "accent": "#cfd5d9",
+  "contrast": 40.45,
+  "metallic": 0.87,
+  "roughness": 0.254
+ },
+ "extrusionsteel": {
+  "color": "#7c7e81",
+  "accent": "#8d8277",
+  "contrast": 39.04,
+  "metallic": 0.854,
+  "roughness": 0.303
+ },
+ "feeder": {
+  "color": "#cfd1d6",
+  "accent": "#d8dde4",
+  "contrast": 28.26,
+  "metallic": 0.861,
+  "roughness": 0.323
+ },
+ "foundry": {
+  "color": "#dfddde",
+  "accent": "#eff2f7",
+  "contrast": 39.18,
+  "metallic": 0.821,
+  "roughness": 0.233
+ },
+ "foundryfloor": {
+  "color": "#615c57",
+  "accent": "#877661",
+  "contrast": 33.25,
+  "metallic": 0.867,
+  "roughness": 0.422
+ },
+ "foundryhose": {
+  "color": "#c1c2c4",
+  "accent": "#d5d9dc",
+  "contrast": 53.82,
+  "metallic": 0.795,
+  "roughness": 0.24
+ },
+ "gunwellcarbon": {
+  "color": "#42464a",
+  "accent": "#ced3d8",
+  "contrast": 27.9,
+  "metallic": 0.858,
+  "roughness": 0.303
+ },
+ "gunwelldiver": {
+  "color": "#4f3c2f",
+  "accent": "#633217",
+  "contrast": 23.2,
+  "metallic": 0.867,
+  "roughness": 0.524
+ },
+ "hammerbronze": {
+  "color": "#bb9159",
+  "accent": "#fabe56",
+  "contrast": 21.21,
+  "metallic": 0.827,
+  "roughness": 0.371
+ },
+ "hammernickel": {
+  "color": "#b3b2ab",
+  "accent": "#dadfe3",
+  "contrast": 29.55,
+  "metallic": 0.842,
+  "roughness": 0.319
+ },
+ "hammersteel": {
+  "color": "#95999d",
+  "accent": "#d6dce2",
+  "contrast": 25.24,
+  "metallic": 0.835,
+  "roughness": 0.385
+ },
+ "hammertitanium": {
+  "color": "#96969f",
+  "accent": "#d1dde9",
+  "contrast": 26.04,
+  "metallic": 0.835,
+  "roughness": 0.293
+ },
+ "hull": {
+  "color": "#594337",
+  "accent": "#6c3307",
+  "contrast": 21.51,
+  "metallic": 0.855,
+  "roughness": 0.396
+ },
+ "igloocarbon": {
+  "color": "#585e63",
+  "accent": "#2d2b23",
+  "contrast": 32.42,
+  "metallic": 0.77,
+  "roughness": 0.328
+ },
+ "igloodiver": {
+  "color": "#63554a",
+  "accent": "#5a2c11",
+  "contrast": 32.38,
+  "metallic": 0.782,
+  "roughness": 0.531
+ },
+ "instrumentcarbon": {
+  "color": "#5e6265",
+  "accent": "#e1eaed",
+  "contrast": 46.03,
+  "metallic": 0.722,
+  "roughness": 0.332
+ },
+ "instrumentdiver": {
+  "color": "#5d5147",
+  "accent": "#401b0a",
+  "contrast": 29.82,
+  "metallic": 0.739,
+  "roughness": 0.549
+ },
+ "isotope": {
+  "color": "#ad6844",
+  "accent": "#f9a168",
+  "contrast": 22.74,
+  "metallic": 0.86,
+  "roughness": 0.244
+ },
+ "kiln": {
+  "color": "#bcbdbf",
+  "accent": "#c6ccd3",
+  "contrast": 30.85,
+  "metallic": 0.838,
+  "roughness": 0.293
+ },
+ "magnesium": {
+  "color": "#bbbcbf",
+  "accent": "#ccd0d4",
+  "contrast": 31.5,
+  "metallic": 0.836,
+  "roughness": 0.358
+ },
+ "milspeccarbon": {
+  "color": "#494e52",
+  "accent": "#e4e8ec",
+  "contrast": 37.83,
+  "metallic": 0.865,
+  "roughness": 0.308
+ },
+ "milspecdiver": {
+  "color": "#54453a",
+  "accent": "#69300b",
+  "contrast": 35.77,
+  "metallic": 0.873,
+  "roughness": 0.524
+ },
+ "minercarbon": {
+  "color": "#64696c",
+  "accent": "#dce1e5",
+  "contrast": 27.78,
+  "metallic": 0.859,
+  "roughness": 0.315
+ },
+ "minerdiver": {
+  "color": "#685344",
+  "accent": "#673e1f",
+  "contrast": 26.52,
+  "metallic": 0.829,
+  "roughness": 0.526
+ },
+ "oxidant": {
+  "color": "#767354",
+  "accent": "#f9a873",
+  "contrast": 18.19,
+  "metallic": 0.438,
+  "roughness": 0.406
+ },
+ "oxideveil": {
+  "color": "#7f8084",
+  "accent": "#8b9098",
+  "contrast": 23.12,
+  "metallic": 0.833,
+  "roughness": 0.479
+ },
+ "patchbay": {
+  "color": "#6a635b",
+  "accent": "#362a19",
+  "contrast": 24.67,
+  "metallic": 0.732,
+  "roughness": 0.331
+ },
+ "patinabronze": {
+  "color": "#b58e5a",
+  "accent": "#fac465",
+  "contrast": 24.22,
+  "metallic": 0.835,
+  "roughness": 0.44
+ },
+ "patinacopper": {
+  "color": "#c48b5f",
+  "accent": "#fca76f",
+  "contrast": 23.63,
+  "metallic": 0.852,
+  "roughness": 0.414
+ },
+ "patinasteel": {
+  "color": "#7d7978",
+  "accent": "#774b19",
+  "contrast": 24.08,
+  "metallic": 0.833,
+  "roughness": 0.478
+ },
+ "patinatitanium": {
+  "color": "#919198",
+  "accent": "#d4dee7",
+  "contrast": 22.23,
+  "metallic": 0.861,
+  "roughness": 0.378
+ },
+ "pipeworkcarbon": {
+  "color": "#676d72",
+  "accent": "#e6edf3",
+  "contrast": 34.28,
+  "metallic": 0.78,
+  "roughness": 0.323
+ },
+ "pipeworkdiver": {
+  "color": "#695647",
+  "accent": "#6f3513",
+  "contrast": 31.07,
+  "metallic": 0.78,
+  "roughness": 0.53
+ },
+ "plateletcarbon": {
+  "color": "#596065",
+  "accent": "#d1d6d9",
+  "contrast": 33.6,
+  "metallic": 0.775,
+  "roughness": 0.323
+ },
+ "plateletdiver": {
+  "color": "#675648",
+  "accent": "#632f10",
+  "contrast": 31.08,
+  "metallic": 0.771,
+  "roughness": 0.541
+ },
+ "pottingcarbon": {
+  "color": "#555a5e",
+  "accent": "#545244",
+  "contrast": 28.43,
+  "metallic": 0.754,
+  "roughness": 0.336
+ },
+ "pottingdiver": {
+  "color": "#5d4b3e",
+  "accent": "#4c1905",
+  "contrast": 25.56,
+  "metallic": 0.755,
+  "roughness": 0.534
+ },
+ "propellantbronze": {
+  "color": "#ae8756",
+  "accent": "#f8c165",
+  "contrast": 24.27,
+  "metallic": 0.865,
+  "roughness": 0.385
+ },
+ "propellantgunmetal": {
+  "color": "#515a61",
+  "accent": "#7d878f",
+  "contrast": 22.37,
+  "metallic": 0.868,
+  "roughness": 0.357
+ },
+ "propellantnickel": {
+  "color": "#a0a19b",
+  "accent": "#cad1d5",
+  "contrast": 26.9,
+  "metallic": 0.877,
+  "roughness": 0.273
+ },
+ "propellanttitanium": {
+  "color": "#86868d",
+  "accent": "#c4cdd4",
+  "contrast": 26.53,
+  "metallic": 0.866,
+  "roughness": 0.322
+ },
+ "quenchcopper": {
+  "color": "#c6875a",
+  "accent": "#fca569",
+  "contrast": 20.55,
+  "metallic": 0.867,
+  "roughness": 0.295
+ },
+ "quenchgunmetal": {
+  "color": "#495055",
+  "accent": "#41382f",
+  "contrast": 18.54,
+  "metallic": 0.848,
+  "roughness": 0.34
+ },
+ "quenchsteel": {
+  "color": "#888a8c",
+  "accent": "#684824",
+  "contrast": 20.04,
+  "metallic": 0.868,
+  "roughness": 0.366
+ },
+ "quenchtitanium": {
+  "color": "#87858b",
+  "accent": "#d7dfe6",
+  "contrast": 23.44,
+  "metallic": 0.827,
+  "roughness": 0.275
+ },
+ "rivetbronze": {
+  "color": "#ae8855",
+  "accent": "#f9be5d",
+  "contrast": 24.73,
+  "metallic": 0.848,
+  "roughness": 0.455
+ },
+ "rivetcopper": {
+  "color": "#b17c55",
+  "accent": "#fda66b",
+  "contrast": 24.91,
+  "metallic": 0.856,
+  "roughness": 0.352
+ },
+ "riveter": {
+  "color": "#adb0b4",
+  "accent": "#c6cdd4",
+  "contrast": 33.0,
+  "metallic": 0.838,
+  "roughness": 0.284
+ },
+ "rivetsteel": {
+  "color": "#838687",
+  "accent": "#5d442f",
+  "contrast": 23.25,
+  "metallic": 0.871,
+  "roughness": 0.419
+ },
+ "rivettitanium": {
+  "color": "#7e7f87",
+  "accent": "#d3dce5",
+  "contrast": 27.65,
+  "metallic": 0.863,
+  "roughness": 0.388
+ },
+ "rollupcarbon": {
+  "color": "#52585d",
+  "accent": "#dfe4e8",
+  "contrast": 28.17,
+  "metallic": 0.863,
+  "roughness": 0.318
+ },
+ "rollupdiver": {
+  "color": "#5c4c3d",
+  "accent": "#6b3617",
+  "contrast": 25.71,
+  "metallic": 0.829,
+  "roughness": 0.535
+ },
+ "rosettecarbon": {
+  "color": "#62686e",
+  "accent": "#dbe0e5",
+  "contrast": 34.72,
+  "metallic": 0.76,
+  "roughness": 0.332
+ },
+ "rosettediver": {
+  "color": "#65564a",
+  "accent": "#5c311c",
+  "contrast": 32.52,
+  "metallic": 0.779,
+  "roughness": 0.536
+ },
+ "scrapperc": {
+  "color": "#bec1c4",
+  "accent": "#a9a199",
+  "contrast": 24.45,
+  "metallic": 0.865,
+  "roughness": 0.437
+ },
+ "scrapperd": {
+  "color": "#bfc1c2",
+  "accent": "#dde2e6",
+  "contrast": 30.2,
+  "metallic": 0.836,
+  "roughness": 0.438
+ },
+ "scrappern": {
+  "color": "#675b42",
+  "accent": "#674b27",
+  "contrast": 18.95,
+  "metallic": 0.863,
+  "roughness": 0.43
+ },
+ "scrapperv": {
+  "color": "#aca9a6",
+  "accent": "#482e1b",
+  "contrast": 24.23,
+  "metallic": 0.856,
+  "roughness": 0.438
+ },
+ "screenbronze": {
+  "color": "#846b4c",
+  "accent": "#fac466",
+  "contrast": 55.52,
+  "metallic": 0.589,
+  "roughness": 0.422
+ },
+ "screengunmetal": {
+  "color": "#42494f",
+  "accent": "#4d5761",
+  "contrast": 44.72,
+  "metallic": 0.571,
+  "roughness": 0.454
+ },
+ "screennickel": {
+  "color": "#7f7f7b",
+  "accent": "#dde4ea",
+  "contrast": 63.5,
+  "metallic": 0.587,
+  "roughness": 0.397
+ },
+ "scrub": {
+  "color": "#bcbcbe",
+  "accent": "#d8dce0",
+  "contrast": 29.59,
+  "metallic": 0.851,
+  "roughness": 0.361
+ },
+ "severancecarbon": {
+  "color": "#595f64",
+  "accent": "#3c3a31",
+  "contrast": 32.22,
+  "metallic": 0.789,
+  "roughness": 0.325
+ },
+ "severancediver": {
+  "color": "#635041",
+  "accent": "#703411",
+  "contrast": 30.42,
+  "metallic": 0.791,
+  "roughness": 0.532
+ },
+ "slagbabbitt": {
+  "color": "#614a37",
+  "accent": "#824308",
+  "contrast": 22.63,
+  "metallic": 0.839,
+  "roughness": 0.277
+ },
+ "slagcoldroll": {
+  "color": "#65615e",
+  "accent": "#624934",
+  "contrast": 16.89,
+  "metallic": 0.854,
+  "roughness": 0.259
+ },
+ "slagferrule": {
+  "color": "#8e847d",
+  "accent": "#7c5f43",
+  "contrast": 40.01,
+  "metallic": 0.793,
+  "roughness": 0.269
+ },
+ "slaggravdock": {
+  "color": "#5f544a",
+  "accent": "#815731",
+  "contrast": 33.14,
+  "metallic": 0.865,
+  "roughness": 0.501
+ },
+ "slaglamina": {
+  "color": "#714f35",
+  "accent": "#864b14",
+  "contrast": 17.44,
+  "metallic": 0.839,
+  "roughness": 0.267
+ },
+ "slaglattice": {
+  "color": "#6c645c",
+  "accent": "#8d7255",
+  "contrast": 53.55,
+  "metallic": 0.564,
+  "roughness": 0.443
+ },
+ "slagmagdeck": {
+  "color": "#584130",
+  "accent": "#894d16",
+  "contrast": 32.83,
+  "metallic": 0.855,
+  "roughness": 0.45
+ },
+ "slagmilled": {
+  "color": "#51443b",
+  "accent": "#7d5534",
+  "contrast": 14.61,
+  "metallic": 0.854,
+  "roughness": 0.35
+ },
+ "slagplume": {
+  "color": "#4f3b2d",
+  "accent": "#974d12",
+  "contrast": 33.09,
+  "metallic": 0.684,
+  "roughness": 0.326
+ },
+ "slagprowl": {
+  "color": "#604834",
+  "accent": "#81470f",
+  "contrast": 36.83,
+  "metallic": 0.859,
+  "roughness": 0.334
+ },
+ "slagscavenge": {
+  "color": "#5f4d3c",
+  "accent": "#633c17",
+  "contrast": 22.29,
+  "metallic": 0.852,
+  "roughness": 0.467
+ },
+ "slagspline": {
+  "color": "#6e6358",
+  "accent": "#9a642b",
+  "contrast": 29.06,
+  "metallic": 0.854,
+  "roughness": 0.359
+ },
+ "slagthroat": {
+  "color": "#685b51",
+  "accent": "#9f6b31",
+  "contrast": 53.05,
+  "metallic": 0.562,
+  "roughness": 0.427
+ },
+ "slagwireloom": {
+  "color": "#796656",
+  "accent": "#9a6c42",
+  "contrast": 33.52,
+  "metallic": 0.787,
+  "roughness": 0.388
+ },
+ "sluicecarbon": {
+  "color": "#53585b",
+  "accent": "#7a746b",
+  "contrast": 28.8,
+  "metallic": 0.87,
+  "roughness": 0.31
+ },
+ "sluicediver": {
+  "color": "#716253",
+  "accent": "#80593d",
+  "contrast": 28.84,
+  "metallic": 0.856,
+  "roughness": 0.527
+ },
+ "smelter": {
+  "color": "#babec3",
+  "accent": "#c9d0d6",
+  "contrast": 26.9,
+  "metallic": 0.867,
+  "roughness": 0.37
+ },
+ "spent": {
+  "color": "#dcab56",
+  "accent": "#f9c665",
+  "contrast": 27.28,
+  "metallic": 0.825,
+  "roughness": 0.265
+ },
+ "spikecarbon": {
+  "color": "#4f5357",
+  "accent": "#d2d6da",
+  "contrast": 34.51,
+  "metallic": 0.857,
+  "roughness": 0.322
+ },
+ "spikediver": {
+  "color": "#50433a",
+  "accent": "#744120",
+  "contrast": 32.24,
+  "metallic": 0.846,
+  "roughness": 0.527
+ },
+ "stairwaycarbon": {
+  "color": "#3d4043",
+  "accent": "#bdc1c6",
+  "contrast": 35.43,
+  "metallic": 0.81,
+  "roughness": 0.333
+ },
+ "stairwaydiver": {
+  "color": "#4e4238",
+  "accent": "#64290b",
+  "contrast": 32.13,
+  "metallic": 0.847,
+  "roughness": 0.531
+ },
+ "striation": {
+  "color": "#bec2c5",
+  "accent": "#a9aeb9",
+  "contrast": 26.73,
+  "metallic": 0.86,
+  "roughness": 0.267
+ },
+ "strutbronze": {
+  "color": "#9f8259",
+  "accent": "#f9c369",
+  "contrast": 46.93,
+  "metallic": 0.837,
+  "roughness": 0.271
+ },
+ "strutcopper": {
+  "color": "#aa7c5b",
+  "accent": "#fca770",
+  "contrast": 45.92,
+  "metallic": 0.855,
+  "roughness": 0.215
+ },
+ "strutgunmetal": {
+  "color": "#333b42",
+  "accent": "#05131d",
+  "contrast": 31.52,
+  "metallic": 0.872,
+  "roughness": 0.236
+ },
+ "strutnickel": {
+  "color": "#91918d",
+  "accent": "#ced4d9",
+  "contrast": 44.06,
+  "metallic": 0.845,
+  "roughness": 0.177
+ },
+ "supplycarbon": {
+  "color": "#5a5f63",
+  "accent": "#dde2e6",
+  "contrast": 28.4,
+  "metallic": 0.856,
+  "roughness": 0.32
+ },
+ "supplydiver": {
+  "color": "#685848",
+  "accent": "#53230c",
+  "contrast": 25.32,
+  "metallic": 0.852,
+  "roughness": 0.521
+ },
+ "terminalcarbon": {
+  "color": "#5e6468",
+  "accent": "#ced2d5",
+  "contrast": 42.29,
+  "metallic": 0.761,
+  "roughness": 0.323
+ },
+ "terminaldiver": {
+  "color": "#615044",
+  "accent": "#602308",
+  "contrast": 28.8,
+  "metallic": 0.739,
+  "roughness": 0.542
+ },
+ "thermal": {
+  "color": "#eac04e",
+  "accent": "#fac349",
+  "contrast": 22.34,
+  "metallic": 0.863,
+  "roughness": 0.17
+ },
+ "transitcarbon": {
+  "color": "#4a4f53",
+  "accent": "#e1e5e9",
+  "contrast": 34.28,
+  "metallic": 0.875,
+  "roughness": 0.307
+ },
+ "transitdiver": {
+  "color": "#54463c",
+  "accent": "#7b4319",
+  "contrast": 31.81,
+  "metallic": 0.863,
+  "roughness": 0.532
+ },
+ "turbinecarbon": {
+  "color": "#3c4043",
+  "accent": "#695f52",
+  "contrast": 33.68,
+  "metallic": 0.693,
+  "roughness": 0.325
+ },
+ "turbinediver": {
+  "color": "#46392f",
+  "accent": "#6f3213",
+  "contrast": 32.46,
+  "metallic": 0.677,
+  "roughness": 0.545
+ },
+ "washc": {
+  "color": "#5f6265",
+  "accent": "#c5cacf",
+  "contrast": 22.12,
+  "metallic": 0.869,
+  "roughness": 0.211
+ },
+ "washd": {
+  "color": "#1f1f1e",
+  "accent": "#0f1314",
+  "contrast": 22.83,
+  "metallic": 0.847,
+  "roughness": 0.222
+ },
+ "washn": {
+  "color": "#656057",
+  "accent": "#655942",
+  "contrast": 22.36,
+  "metallic": 0.839,
+  "roughness": 0.229
+ },
+ "washv": {
+  "color": "#272522",
+  "accent": "#2a2621",
+  "contrast": 23.0,
+  "metallic": 0.834,
+  "roughness": 0.223
+ },
+ "weldcopper": {
+  "color": "#715139",
+  "accent": "#fcad74",
+  "contrast": 14.93,
+  "metallic": 0.859,
+  "roughness": 0.355
+ },
+ "weldgunmetal": {
+  "color": "#313639",
+  "accent": "#8e9faf",
+  "contrast": 15.02,
+  "metallic": 0.862,
+  "roughness": 0.374
+ },
+ "weldnickel": {
+  "color": "#73716b",
+  "accent": "#e0e4e7",
+  "contrast": 20.85,
+  "metallic": 0.838,
+  "roughness": 0.319
+ },
+ "weldsteel": {
+  "color": "#555452",
+  "accent": "#5b3a18",
+  "contrast": 15.34,
+  "metallic": 0.858,
+  "roughness": 0.414
+ },
+ "zincwash": {
+  "color": "#bec1c3",
+  "accent": "#d0d7dc",
+  "contrast": 30.65,
+  "metallic": 0.836,
+  "roughness": 0.366
+ },
+ "cryogen": {
+  "color": "#7b9aa7",
+  "accent": "#bd663a",
+  "contrast": 34.7,
+  "metallic": 0.04,
+  "roughness": 0.538
+ },
+ "ablativesiren": {
+  "color": "#7c362b",
+  "accent": "#631206",
+  "contrast": 31.92,
+  "metallic": 0.021,
+  "roughness": 0.461
+ },
+ "airlockcryo": {
+  "color": "#8498a0",
+  "accent": "#716046",
+  "contrast": 34.31,
+  "metallic": 0.034,
+  "roughness": 0.462
+ },
+ "airlockforge": {
+  "color": "#ac5e2b",
+  "accent": "#ac7e0a",
+  "contrast": 27.24,
+  "metallic": 0.008,
+  "roughness": 0.518
+ },
+ "airlockwarden": {
+  "color": "#636652",
+  "accent": "#38341e",
+  "contrast": 26.19,
+  "metallic": 0.007,
+  "roughness": 0.573
+ },
+ "armaturebeacon": {
+  "color": "#843c32",
+  "accent": "#8a3227",
+  "contrast": 37.38,
+  "metallic": 0.01,
+  "roughness": 0.394
+ },
+ "armaturefield": {
+  "color": "#5d5e4b",
+  "accent": "#524f3d",
+  "contrast": 39.18,
+  "metallic": 0.046,
+  "roughness": 0.444
+ },
+ "armaturelunar": {
+  "color": "#8f8b82",
+  "accent": "#988f7e",
+  "contrast": 42.18,
+  "metallic": 0.014,
+  "roughness": 0.499
+ },
+ "armaturerail": {
+  "color": "#8f6430",
+  "accent": "#ac6d02",
+  "contrast": 39.34,
+  "metallic": 0.045,
+  "roughness": 0.462
+ },
+ "armorhidec": {
+  "color": "#504d3d",
+  "accent": "#48432c",
+  "contrast": 34.34,
+  "metallic": 0.028,
+  "roughness": 0.542
+ },
+ "armorhided": {
+  "color": "#4c4a3a",
+  "accent": "#4d4b36",
+  "contrast": 32.46,
+  "metallic": 0.015,
+  "roughness": 0.552
+ },
+ "armorhiden": {
+  "color": "#59503d",
+  "accent": "#867253",
+  "contrast": 31.77,
+  "metallic": 0.009,
+  "roughness": 0.547
+ },
+ "armorhidev": {
+  "color": "#4c4534",
+  "accent": "#472e14",
+  "contrast": 36.4,
+  "metallic": 0.036,
+  "roughness": 0.548
+ },
+ "armorybeacon": {
+  "color": "#8c3829",
+  "accent": "#982a15",
+  "contrast": 24.76,
+  "metallic": 0.02,
+  "roughness": 0.542
+ },
+ "armorymarine": {
+  "color": "#34555f",
+  "accent": "#22373e",
+  "contrast": 27.82,
+  "metallic": 0.034,
+  "roughness": 0.502
+ },
+ "armoryrail": {
+  "color": "#9f6b2b",
+  "accent": "#ad7000",
+  "contrast": 27.12,
+  "metallic": 0.056,
+  "roughness": 0.582
+ },
+ "armorystorm": {
+  "color": "#484b50",
+  "accent": "#313437",
+  "contrast": 28.88,
+  "metallic": 0.048,
+  "roughness": 0.616
+ },
+ "bastioncryo": {
+  "color": "#7e97a0",
+  "accent": "#5a4e3d",
+  "contrast": 32.38,
+  "metallic": 0.019,
+  "roughness": 0.458
+ },
+ "bastionforge": {
+  "color": "#9e5423",
+  "accent": "#ad8103",
+  "contrast": 28.17,
+  "metallic": 0.017,
+  "roughness": 0.51
+ },
+ "bastionwarden": {
+  "color": "#666755",
+  "accent": "#403722",
+  "contrast": 27.83,
+  "metallic": 0.026,
+  "roughness": 0.571
+ },
+ "blackout": {
+  "color": "#0f1111",
+  "accent": "#101516",
+  "contrast": 17.78,
+  "metallic": 0.004,
+  "roughness": 0.477
+ },
+ "blockadecryo": {
+  "color": "#80939a",
+  "accent": "#665c4c",
+  "contrast": 34.03,
+  "metallic": 0.049,
+  "roughness": 0.455
+ },
+ "blockadeforge": {
+  "color": "#a85f2d",
+  "accent": "#b98b09",
+  "contrast": 31.22,
+  "metallic": 0.034,
+  "roughness": 0.516
+ },
+ "blockadewarden": {
+  "color": "#686855",
+  "accent": "#3b3923",
+  "contrast": 31.92,
+  "metallic": 0.046,
+  "roughness": 0.576
+ },
+ "bone": {
+  "color": "#a49889",
+  "accent": "#bdb3a1",
+  "contrast": 35.98,
+  "metallic": 0.072,
+  "roughness": 0.618
+ },
+ "breakerbeacon": {
+  "color": "#8a3224",
+  "accent": "#7e1306",
+  "contrast": 27.92,
+  "metallic": 0.034,
+  "roughness": 0.432
+ },
+ "breakerboxsiren": {
+  "color": "#874537",
+  "accent": "#8b4a23",
+  "contrast": 31.91,
+  "metallic": 0.025,
+  "roughness": 0.467
+ },
+ "breakerfield": {
+  "color": "#5a6043",
+  "accent": "#5b5941",
+  "contrast": 22.78,
+  "metallic": 0.014,
+  "roughness": 0.468
+ },
+ "breakerlunar": {
+  "color": "#9a9489",
+  "accent": "#aea695",
+  "contrast": 31.82,
+  "metallic": 0.024,
+  "roughness": 0.533
+ },
+ "breakerstorm": {
+  "color": "#343b41",
+  "accent": "#252629",
+  "contrast": 25.12,
+  "metallic": 0.012,
+  "roughness": 0.507
+ },
+ "bulkhead": {
+  "color": "#182631",
+  "accent": "#021d2e",
+  "contrast": 24.81,
+  "metallic": 0.007,
+  "roughness": 0.502
+ },
+ "burnt": {
+  "color": "#6c2c1f",
+  "accent": "#6d200f",
+  "contrast": 25.4,
+  "metallic": 0.037,
+  "roughness": 0.568
+ },
+ "canopybeacon": {
+  "color": "#903927",
+  "accent": "#81301d",
+  "contrast": 21.08,
+  "metallic": 0.028,
+  "roughness": 0.452
+ },
+ "canopymarine": {
+  "color": "#334c55",
+  "accent": "#162c39",
+  "contrast": 33.79,
+  "metallic": 0.08,
+  "roughness": 0.49
+ },
+ "canopyrail": {
+  "color": "#a8712d",
+  "accent": "#ad7317",
+  "contrast": 23.0,
+  "metallic": 0.053,
+  "roughness": 0.551
+ },
+ "canopystorm": {
+  "color": "#535253",
+  "accent": "#5c5a55",
+  "contrast": 28.81,
+  "metallic": 0.074,
+  "roughness": 0.517
+ },
+ "capstancryo": {
+  "color": "#748c97",
+  "accent": "#543f22",
+  "contrast": 39.0,
+  "metallic": 0.01,
+  "roughness": 0.457
+ },
+ "capstanforge": {
+  "color": "#9e5529",
+  "accent": "#b07e12",
+  "contrast": 31.19,
+  "metallic": 0.007,
+  "roughness": 0.516
+ },
+ "capstanwarden": {
+  "color": "#6b6e5e",
+  "accent": "#6f6350",
+  "contrast": 33.43,
+  "metallic": 0.016,
+  "roughness": 0.575
+ },
+ "carrierbeacon": {
+  "color": "#763127",
+  "accent": "#8b1b0a",
+  "contrast": 32.68,
+  "metallic": 0.014,
+  "roughness": 0.605
+ },
+ "carrierfield": {
+  "color": "#4e513f",
+  "accent": "#525040",
+  "contrast": 34.73,
+  "metallic": 0.034,
+  "roughness": 0.57
+ },
+ "carrierlunar": {
+  "color": "#838078",
+  "accent": "#b6ad9d",
+  "contrast": 36.1,
+  "metallic": 0.034,
+  "roughness": 0.634
+ },
+ "carrierrail": {
+  "color": "#825b27",
+  "accent": "#ad7100",
+  "contrast": 32.87,
+  "metallic": 0.022,
+  "roughness": 0.665
+ },
+ "cellfield": {
+  "color": "#656a4e",
+  "accent": "#5f5943",
+  "contrast": 32.84,
+  "metallic": 0.015,
+  "roughness": 0.416
+ },
+ "celllunar": {
+  "color": "#aca89c",
+  "accent": "#8d8370",
+  "contrast": 48.74,
+  "metallic": 0.011,
+  "roughness": 0.477
+ },
+ "cellmarine": {
+  "color": "#335e6b",
+  "accent": "#2a3b40",
+  "contrast": 31.23,
+  "metallic": 0.015,
+  "roughness": 0.372
+ },
+ "cellrail": {
+  "color": "#ad7631",
+  "accent": "#b57901",
+  "contrast": 36.32,
+  "metallic": 0.029,
+  "roughness": 0.441
+ },
+ "chalk": {
+  "color": "#9c6859",
+  "accent": "#aa6b5a",
+  "contrast": 24.47,
+  "metallic": 0.048,
+  "roughness": 0.695
+ },
+ "chalkcoburn": {
+  "color": "#a19e97",
+  "accent": "#898274",
+  "contrast": 47.35,
+  "metallic": 0.008,
+  "roughness": 0.718
+ },
+ "chalkderelict": {
+  "color": "#999894",
+  "accent": "#a09988",
+  "contrast": 30.68,
+  "metallic": 0.024,
+  "roughness": 0.655
+ },
+ "chalkdocklift": {
+  "color": "#93928f",
+  "accent": "#a59f93",
+  "contrast": 44.56,
+  "metallic": 0.008,
+  "roughness": 0.665
+ },
+ "chalkjack": {
+  "color": "#999a9b",
+  "accent": "#c7cbcc",
+  "contrast": 45.93,
+  "metallic": 0.012,
+  "roughness": 0.598
+ },
+ "chalksap": {
+  "color": "#9a9c9d",
+  "accent": "#c7ccce",
+  "contrast": 30.34,
+  "metallic": 0.005,
+  "roughness": 0.545
+ },
+ "charringc": {
+  "color": "#4b6055",
+  "accent": "#4b8673",
+  "contrast": 24.35,
+  "metallic": 0.034,
+  "roughness": 0.625
+ },
+ "charringd": {
+  "color": "#444e43",
+  "accent": "#47604d",
+  "contrast": 35.35,
+  "metallic": 0.094,
+  "roughness": 0.633
+ },
+ "charringn": {
+  "color": "#5b5342",
+  "accent": "#684d25",
+  "contrast": 37.66,
+  "metallic": 0.133,
+  "roughness": 0.624
+ },
+ "charringv": {
+  "color": "#404338",
+  "accent": "#443b27",
+  "contrast": 39.87,
+  "metallic": 0.106,
+  "roughness": 0.631
+ },
+ "cindercoburn": {
+  "color": "#665d4a",
+  "accent": "#5f512e",
+  "contrast": 33.01,
+  "metallic": 0.021,
+  "roughness": 0.734
+ },
+ "cinderderelict": {
+  "color": "#453a2c",
+  "accent": "#8a703d",
+  "contrast": 26.0,
+  "metallic": 0.013,
+  "roughness": 0.65
+ },
+ "cinderdocklift": {
+  "color": "#50493e",
+  "accent": "#7b6a4e",
+  "contrast": 35.85,
+  "metallic": 0.007,
+  "roughness": 0.659
+ },
+ "cinderjack": {
+  "color": "#564f42",
+  "accent": "#716346",
+  "contrast": 36.64,
+  "metallic": 0.009,
+  "roughness": 0.589
+ },
+ "cindersap": {
+  "color": "#494130",
+  "accent": "#54482b",
+  "contrast": 26.59,
+  "metallic": 0.016,
+  "roughness": 0.551
+ },
+ "claddingcryo": {
+  "color": "#5d737f",
+  "accent": "#6b6352",
+  "contrast": 31.96,
+  "metallic": 0.019,
+  "roughness": 0.457
+ },
+ "claddingforge": {
+  "color": "#8e4a1f",
+  "accent": "#b48203",
+  "contrast": 27.99,
+  "metallic": 0.034,
+  "roughness": 0.52
+ },
+ "claddingwarden": {
+  "color": "#5b5e4c",
+  "accent": "#423d29",
+  "contrast": 27.09,
+  "metallic": 0.028,
+  "roughness": 0.578
+ },
+ "compressorcryo": {
+  "color": "#78919d",
+  "accent": "#695d4a",
+  "contrast": 39.13,
+  "metallic": 0.009,
+  "roughness": 0.457
+ },
+ "compressorforge": {
+  "color": "#95502a",
+  "accent": "#b58302",
+  "contrast": 31.07,
+  "metallic": 0.006,
+  "roughness": 0.505
+ },
+ "compressorwarden": {
+  "color": "#656756",
+  "accent": "#4b4632",
+  "contrast": 35.46,
+  "metallic": 0.052,
+  "roughness": 0.577
+ },
+ "convectorcryo": {
+  "color": "#596870",
+  "accent": "#766f62",
+  "contrast": 54.75,
+  "metallic": 0.015,
+  "roughness": 0.449
+ },
+ "convectorforge": {
+  "color": "#784b34",
+  "accent": "#a37712",
+  "contrast": 44.87,
+  "metallic": 0.034,
+  "roughness": 0.518
+ },
+ "convectorwarden": {
+  "color": "#4d5145",
+  "accent": "#322f1c",
+  "contrast": 46.12,
+  "metallic": 0.007,
+  "roughness": 0.571
+ },
+ "cowlsiren": {
+  "color": "#783e31",
+  "accent": "#984904",
+  "contrast": 40.29,
+  "metallic": 0.05,
+  "roughness": 0.468
+ },
+ "cruisersiren": {
+  "color": "#762d1f",
+  "accent": "#98460e",
+  "contrast": 24.68,
+  "metallic": 0.012,
+  "roughness": 0.466
+ },
+ "deepdecksiren": {
+  "color": "#6c3124",
+  "accent": "#9e4903",
+  "contrast": 32.95,
+  "metallic": 0.003,
+  "roughness": 0.466
+ },
+ "diecastsiren": {
+  "color": "#793225",
+  "accent": "#84320d",
+  "contrast": 27.29,
+  "metallic": 0.025,
+  "roughness": 0.46
+ },
+ "dockteal": {
+  "color": "#4c696b",
+  "accent": "#476e74",
+  "contrast": 20.57,
+  "metallic": 0.03,
+  "roughness": 0.585
+ },
+ "dockyard": {
+  "color": "#663933",
+  "accent": "#863824",
+  "contrast": 22.91,
+  "metallic": 0.007,
+  "roughness": 0.604
+ },
+ "drumbeacon": {
+  "color": "#863224",
+  "accent": "#93442f",
+  "contrast": 24.84,
+  "metallic": 0.016,
+  "roughness": 0.506
+ },
+ "drumlunar": {
+  "color": "#999386",
+  "accent": "#ac9d84",
+  "contrast": 42.62,
+  "metallic": 0.04,
+  "roughness": 0.605
+ },
+ "drummarine": {
+  "color": "#2a4d56",
+  "accent": "#182a35",
+  "contrast": 28.91,
+  "metallic": 0.048,
+  "roughness": 0.554
+ },
+ "drumstorm": {
+  "color": "#363c43",
+  "accent": "#2b2c2e",
+  "contrast": 23.32,
+  "metallic": 0.021,
+  "roughness": 0.567
+ },
+ "drydock": {
+  "color": "#31617c",
+  "accent": "#37424c",
+  "contrast": 18.62,
+  "metallic": 0.013,
+  "roughness": 0.476
+ },
+ "fissurecryo": {
+  "color": "#617279",
+  "accent": "#4e4334",
+  "contrast": 28.59,
+  "metallic": 0.037,
+  "roughness": 0.455
+ },
+ "fissureforge": {
+  "color": "#864a24",
+  "accent": "#af8611",
+  "contrast": 27.5,
+  "metallic": 0.026,
+  "roughness": 0.523
+ },
+ "fissurewarden": {
+  "color": "#515242",
+  "accent": "#473f2e",
+  "contrast": 27.33,
+  "metallic": 0.025,
+  "roughness": 0.583
+ },
+ "flare": {
+  "color": "#a93d30",
+  "accent": "#8e0c04",
+  "contrast": 22.7,
+  "metallic": 0.043,
+  "roughness": 0.615
+ },
+ "forgewallcryo": {
+  "color": "#899ea7",
+  "accent": "#685d4d",
+  "contrast": 36.2,
+  "metallic": 0.044,
+  "roughness": 0.465
+ },
+ "forgewallforge": {
+  "color": "#a56033",
+  "accent": "#b48100",
+  "contrast": 32.09,
+  "metallic": 0.061,
+  "roughness": 0.524
+ },
+ "forgewallwarden": {
+  "color": "#666551",
+  "accent": "#5b5340",
+  "contrast": 30.15,
+  "metallic": 0.039,
+  "roughness": 0.579
+ },
+ "freighterfield": {
+  "color": "#565c3f",
+  "accent": "#584e37",
+  "contrast": 24.84,
+  "metallic": 0.016,
+  "roughness": 0.492
+ },
+ "freighterlunar": {
+  "color": "#9f9a8f",
+  "accent": "#a29279",
+  "contrast": 39.5,
+  "metallic": 0.009,
+  "roughness": 0.56
+ },
+ "freighterrail": {
+  "color": "#a96e28",
+  "accent": "#a87116",
+  "contrast": 27.14,
+  "metallic": 0.019,
+  "roughness": 0.595
+ },
+ "gimbalcryo": {
+  "color": "#56676f",
+  "accent": "#645b4c",
+  "contrast": 41.16,
+  "metallic": 0.015,
+  "roughness": 0.453
+ },
+ "gimbalforge": {
+  "color": "#6f3f21",
+  "accent": "#b3860a",
+  "contrast": 34.06,
+  "metallic": 0.025,
+  "roughness": 0.515
+ },
+ "gimbalwarden": {
+  "color": "#44473c",
+  "accent": "#31301c",
+  "contrast": 34.13,
+  "metallic": 0.023,
+  "roughness": 0.564
+ },
+ "glacierbeacon": {
+  "color": "#903829",
+  "accent": "#883428",
+  "contrast": 19.4,
+  "metallic": 0.022,
+  "roughness": 0.484
+ },
+ "glacierlunar": {
+  "color": "#a69e92",
+  "accent": "#a9a397",
+  "contrast": 31.34,
+  "metallic": 0.049,
+  "roughness": 0.53
+ },
+ "glaciermarine": {
+  "color": "#39555e",
+  "accent": "#384952",
+  "contrast": 20.42,
+  "metallic": 0.024,
+  "roughness": 0.447
+ },
+ "glacierstorm": {
+  "color": "#403f41",
+  "accent": "#141618",
+  "contrast": 39.99,
+  "metallic": 0.095,
+  "roughness": 0.552
+ },
+ "gunwellsiren": {
+  "color": "#7c382a",
+  "accent": "#7e3e1e",
+  "contrast": 27.18,
+  "metallic": 0.033,
+  "roughness": 0.469
+ },
+ "hangar": {
+  "color": "#272626",
+  "accent": "#16191c",
+  "contrast": 38.9,
+  "metallic": 0.046,
+  "roughness": 0.584
+ },
+ "hatchwaycryo": {
+  "color": "#8197a0",
+  "accent": "#655a46",
+  "contrast": 34.68,
+  "metallic": 0.026,
+  "roughness": 0.45
+ },
+ "hatchwayforge": {
+  "color": "#a45e2e",
+  "accent": "#ad7e02",
+  "contrast": 31.7,
+  "metallic": 0.043,
+  "roughness": 0.511
+ },
+ "hatchwaywarden": {
+  "color": "#636753",
+  "accent": "#333121",
+  "contrast": 24.46,
+  "metallic": 0.006,
+  "roughness": 0.582
+ },
+ "icecap": {
+  "color": "#a79f94",
+  "accent": "#b8b1a6",
+  "contrast": 28.31,
+  "metallic": 0.039,
+  "roughness": 0.433
+ },
+ "igloosiren": {
+  "color": "#8d3e2f",
+  "accent": "#7d3817",
+  "contrast": 33.22,
+  "metallic": 0.024,
+  "roughness": 0.468
+ },
+ "instrumentsiren": {
+  "color": "#7a3c2f",
+  "accent": "#592a0f",
+  "contrast": 29.82,
+  "metallic": 0.015,
+  "roughness": 0.469
+ },
+ "ironclad": {
+  "color": "#666744",
+  "accent": "#746949",
+  "contrast": 20.02,
+  "metallic": 0.017,
+  "roughness": 0.572
+ },
+ "lifeboat": {
+  "color": "#408168",
+  "accent": "#559189",
+  "contrast": 18.74,
+  "metallic": 0.015,
+  "roughness": 0.601
+ },
+ "milspecsiren": {
+  "color": "#7a3b2b",
+  "accent": "#9a4108",
+  "contrast": 37.25,
+  "metallic": 0.012,
+  "roughness": 0.462
+ },
+ "minersiren": {
+  "color": "#924432",
+  "accent": "#903f0f",
+  "contrast": 32.92,
+  "metallic": 0.037,
+  "roughness": 0.46
+ },
+ "modulecryo": {
+  "color": "#5f7076",
+  "accent": "#4a3b24",
+  "contrast": 25.24,
+  "metallic": 0.027,
+  "roughness": 0.46
+ },
+ "moduleforge": {
+  "color": "#834421",
+  "accent": "#b98706",
+  "contrast": 24.36,
+  "metallic": 0.015,
+  "roughness": 0.507
+ },
+ "modulewarden": {
+  "color": "#4c4e3d",
+  "accent": "#624c2e",
+  "contrast": 21.49,
+  "metallic": 0.002,
+  "roughness": 0.576
+ },
+ "mortarbeacon": {
+  "color": "#8d3d30",
+  "accent": "#8a2b1d",
+  "contrast": 34.02,
+  "metallic": 0.099,
+  "roughness": 0.508
+ },
+ "mortarfield": {
+  "color": "#5a6045",
+  "accent": "#52503e",
+  "contrast": 29.55,
+  "metallic": 0.073,
+  "roughness": 0.473
+ },
+ "mortarlunar": {
+  "color": "#a09c92",
+  "accent": "#b7b0a2",
+  "contrast": 47.75,
+  "metallic": 0.093,
+  "roughness": 0.544
+ },
+ "mortarstorm": {
+  "color": "#494c50",
+  "accent": "#202225",
+  "contrast": 44.93,
+  "metallic": 0.187,
+  "roughness": 0.57
+ },
+ "outpostcryo": {
+  "color": "#869ea8",
+  "accent": "#696255",
+  "contrast": 36.18,
+  "metallic": 0.024,
+  "roughness": 0.453
+ },
+ "outpostforge": {
+  "color": "#a75c27",
+  "accent": "#b08102",
+  "contrast": 29.37,
+  "metallic": 0.02,
+  "roughness": 0.52
+ },
+ "outpostwarden": {
+  "color": "#676955",
+  "accent": "#313115",
+  "contrast": 29.77,
+  "metallic": 0.027,
+  "roughness": 0.574
+ },
+ "patchcryo": {
+  "color": "#687c84",
+  "accent": "#503f29",
+  "contrast": 25.34,
+  "metallic": 0.025,
+  "roughness": 0.456
+ },
+ "patchforge": {
+  "color": "#88491e",
+  "accent": "#b28805",
+  "contrast": 28.16,
+  "metallic": 0.036,
+  "roughness": 0.521
+ },
+ "patchwarden": {
+  "color": "#525645",
+  "accent": "#2b2918",
+  "contrast": 23.35,
+  "metallic": 0.015,
+  "roughness": 0.586
+ },
+ "pipeworksiren": {
+  "color": "#954c3e",
+  "accent": "#781e1b",
+  "contrast": 34.22,
+  "metallic": 0.033,
+  "roughness": 0.478
+ },
+ "plateletsiren": {
+  "color": "#914131",
+  "accent": "#9b480e",
+  "contrast": 35.03,
+  "metallic": 0.028,
+  "roughness": 0.472
+ },
+ "pottingsiren": {
+  "color": "#813d2d",
+  "accent": "#7f310a",
+  "contrast": 33.77,
+  "metallic": 0.039,
+  "roughness": 0.458
+ },
+ "presscryo": {
+  "color": "#596b73",
+  "accent": "#767064",
+  "contrast": 40.85,
+  "metallic": 0.012,
+  "roughness": 0.45
+ },
+ "pressforge": {
+  "color": "#724324",
+  "accent": "#a97801",
+  "contrast": 34.97,
+  "metallic": 0.039,
+  "roughness": 0.519
+ },
+ "presswarden": {
+  "color": "#494b40",
+  "accent": "#35331d",
+  "contrast": 33.63,
+  "metallic": 0.016,
+  "roughness": 0.577
+ },
+ "primrose": {
+  "color": "#916926",
+  "accent": "#a5771d",
+  "contrast": 20.56,
+  "metallic": 0.025,
+  "roughness": 0.552
+ },
+ "reactorcryo": {
+  "color": "#596970",
+  "accent": "#7c7566",
+  "contrast": 41.51,
+  "metallic": 0.03,
+  "roughness": 0.457
+ },
+ "reactorforge": {
+  "color": "#704023",
+  "accent": "#aa7903",
+  "contrast": 33.97,
+  "metallic": 0.023,
+  "roughness": 0.525
+ },
+ "reactorwarden": {
+  "color": "#46483c",
+  "accent": "#2f2c18",
+  "contrast": 34.15,
+  "metallic": 0.024,
+  "roughness": 0.569
+ },
+ "refinery": {
+  "color": "#975821",
+  "accent": "#ac5909",
+  "contrast": 28.04,
+  "metallic": 0.092,
+  "roughness": 0.524
+ },
+ "relay": {
+  "color": "#8d857c",
+  "accent": "#b1a99e",
+  "contrast": 30.75,
+  "metallic": 0.037,
+  "roughness": 0.409
+ },
+ "relaycoilcryo": {
+  "color": "#6e7e84",
+  "accent": "#7c5332",
+  "contrast": 26.19,
+  "metallic": 0.006,
+  "roughness": 0.448
+ },
+ "relaycoilforge": {
+  "color": "#91552f",
+  "accent": "#bc8a04",
+  "contrast": 31.47,
+  "metallic": 0.012,
+  "roughness": 0.51
+ },
+ "relaycoilwarden": {
+  "color": "#5c5c4c",
+  "accent": "#432c14",
+  "contrast": 27.15,
+  "metallic": 0.015,
+  "roughness": 0.574
+ },
+ "rescue": {
+  "color": "#d06a2a",
+  "accent": "#b46500",
+  "contrast": 20.2,
+  "metallic": 0.018,
+  "roughness": 0.446
+ },
+ "resinfield": {
+  "color": "#5c6047",
+  "accent": "#8b8577",
+  "contrast": 28.53,
+  "metallic": 0.048,
+  "roughness": 0.335
+ },
+ "resinmarine": {
+  "color": "#234955",
+  "accent": "#0b2734",
+  "contrast": 21.79,
+  "metallic": 0.008,
+  "roughness": 0.37
+ },
+ "resinrail": {
+  "color": "#9e6721",
+  "accent": "#a56a00",
+  "contrast": 24.55,
+  "metallic": 0.028,
+  "roughness": 0.431
+ },
+ "resinstorm": {
+  "color": "#3f4348",
+  "accent": "#434440",
+  "contrast": 30.22,
+  "metallic": 0.036,
+  "roughness": 0.409
+ },
+ "rollupsiren": {
+  "color": "#853321",
+  "accent": "#a6500f",
+  "contrast": 24.25,
+  "metallic": 0.007,
+  "roughness": 0.461
+ },
+ "rosettesiren": {
+  "color": "#904131",
+  "accent": "#89380d",
+  "contrast": 32.75,
+  "metallic": 0.021,
+  "roughness": 0.47
+ },
+ "sandplatec": {
+  "color": "#967752",
+  "accent": "#9a7140",
+  "contrast": 23.06,
+  "metallic": 0.032,
+  "roughness": 0.629
+ },
+ "sandplated": {
+  "color": "#947954",
+  "accent": "#a1845b",
+  "contrast": 20.55,
+  "metallic": 0.024,
+  "roughness": 0.631
+ },
+ "sandplaten": {
+  "color": "#8e7452",
+  "accent": "#9a7d55",
+  "contrast": 22.44,
+  "metallic": 0.056,
+  "roughness": 0.63
+ },
+ "sandplatev": {
+  "color": "#8a6c49",
+  "accent": "#825526",
+  "contrast": 24.28,
+  "metallic": 0.041,
+  "roughness": 0.626
+ },
+ "separatorcryo": {
+  "color": "#627983",
+  "accent": "#635b4c",
+  "contrast": 22.87,
+  "metallic": 0.008,
+  "roughness": 0.454
+ },
+ "separatorforge": {
+  "color": "#874a25",
+  "accent": "#be8e09",
+  "contrast": 28.49,
+  "metallic": 0.04,
+  "roughness": 0.515
+ },
+ "separatorwarden": {
+  "color": "#515344",
+  "accent": "#544f3b",
+  "contrast": 25.4,
+  "metallic": 0.023,
+  "roughness": 0.57
+ },
+ "service": {
+  "color": "#666463",
+  "accent": "#666769",
+  "contrast": 21.52,
+  "metallic": 0.033,
+  "roughness": 0.468
+ },
+ "servicebay": {
+  "color": "#495156",
+  "accent": "#5c6771",
+  "contrast": 32.84,
+  "metallic": 0.019,
+  "roughness": 0.581
+ },
+ "severancesiren": {
+  "color": "#914232",
+  "accent": "#994307",
+  "contrast": 32.71,
+  "metallic": 0.029,
+  "roughness": 0.473
+ },
+ "shockcryo": {
+  "color": "#798e96",
+  "accent": "#644c27",
+  "contrast": 39.64,
+  "metallic": 0.038,
+  "roughness": 0.451
+ },
+ "shockforge": {
+  "color": "#9b552b",
+  "accent": "#b58606",
+  "contrast": 31.67,
+  "metallic": 0.015,
+  "roughness": 0.517
+ },
+ "shockwarden": {
+  "color": "#646755",
+  "accent": "#504733",
+  "contrast": 31.26,
+  "metallic": 0.012,
+  "roughness": 0.579
+ },
+ "slagcoburn": {
+  "color": "#634026",
+  "accent": "#ac5703",
+  "contrast": 32.12,
+  "metallic": 0.02,
+  "roughness": 0.722
+ },
+ "slagderelict": {
+  "color": "#4f301f",
+  "accent": "#874411",
+  "contrast": 25.89,
+  "metallic": 0.01,
+  "roughness": 0.658
+ },
+ "slagdocklift": {
+  "color": "#524237",
+  "accent": "#875018",
+  "contrast": 40.52,
+  "metallic": 0.033,
+  "roughness": 0.67
+ },
+ "slagjack": {
+  "color": "#5c4536",
+  "accent": "#9a5b2c",
+  "contrast": 42.57,
+  "metallic": 0.014,
+  "roughness": 0.592
+ },
+ "slagsap": {
+  "color": "#4b301c",
+  "accent": "#ad5707",
+  "contrast": 23.58,
+  "metallic": 0.006,
+  "roughness": 0.547
+ },
+ "sledcryo": {
+  "color": "#69818d",
+  "accent": "#514331",
+  "contrast": 31.18,
+  "metallic": 0.007,
+  "roughness": 0.453
+ },
+ "sledforge": {
+  "color": "#82421e",
+  "accent": "#b1840f",
+  "contrast": 24.65,
+  "metallic": 0.011,
+  "roughness": 0.507
+ },
+ "sledwarden": {
+  "color": "#5a5e4f",
+  "accent": "#574f3f",
+  "contrast": 25.2,
+  "metallic": 0.011,
+  "roughness": 0.574
+ },
+ "sluicesiren": {
+  "color": "#934332",
+  "accent": "#893b1f",
+  "contrast": 28.82,
+  "metallic": 0.01,
+  "roughness": 0.474
+ },
+ "spikesiren": {
+  "color": "#6c372c",
+  "accent": "#8f431e",
+  "contrast": 33.58,
+  "metallic": 0.027,
+  "roughness": 0.462
+ },
+ "stairwaysiren": {
+  "color": "#6a3126",
+  "accent": "#933905",
+  "contrast": 32.29,
+  "metallic": 0.006,
+  "roughness": 0.466
+ },
+ "storm": {
+  "color": "#555e67",
+  "accent": "#597081",
+  "contrast": 22.84,
+  "metallic": 0.048,
+  "roughness": 0.588
+ },
+ "sulfur": {
+  "color": "#8d723f",
+  "accent": "#ae7d20",
+  "contrast": 26.9,
+  "metallic": 0.085,
+  "roughness": 0.528
+ },
+ "supplysiren": {
+  "color": "#8a3424",
+  "accent": "#843612",
+  "contrast": 27.89,
+  "metallic": 0.016,
+  "roughness": 0.466
+ },
+ "surplus": {
+  "color": "#373a2e",
+  "accent": "#3b4232",
+  "contrast": 28.06,
+  "metallic": 0.013,
+  "roughness": 0.532
+ },
+ "tensioncryo": {
+  "color": "#607179",
+  "accent": "#6a6050",
+  "contrast": 54.66,
+  "metallic": 0.014,
+  "roughness": 0.459
+ },
+ "tensionforge": {
+  "color": "#754c34",
+  "accent": "#bb8e00",
+  "contrast": 47.39,
+  "metallic": 0.045,
+  "roughness": 0.52
+ },
+ "tensionwarden": {
+  "color": "#56584d",
+  "accent": "#867e6b",
+  "contrast": 46.67,
+  "metallic": 0.019,
+  "roughness": 0.576
+ },
+ "terminalsiren": {
+  "color": "#864438",
+  "accent": "#8b4320",
+  "contrast": 31.02,
+  "metallic": 0.026,
+  "roughness": 0.468
+ },
+ "towerscryo": {
+  "color": "#798f97",
+  "accent": "#9e9683",
+  "contrast": 32.02,
+  "metallic": 0.033,
+  "roughness": 0.455
+ },
+ "towersforge": {
+  "color": "#a45622",
+  "accent": "#af8106",
+  "contrast": 26.74,
+  "metallic": 0.018,
+  "roughness": 0.522
+ },
+ "towerswarden": {
+  "color": "#696d59",
+  "accent": "#565140",
+  "contrast": 26.87,
+  "metallic": 0.01,
+  "roughness": 0.578
+ },
+ "transitsiren": {
+  "color": "#6a332a",
+  "accent": "#8f4b22",
+  "contrast": 32.96,
+  "metallic": 0.02,
+  "roughness": 0.457
+ },
+ "turbinesiren": {
+  "color": "#68332b",
+  "accent": "#9a4228",
+  "contrast": 33.87,
+  "metallic": 0.031,
+  "roughness": 0.468
+ },
+ "undercroftcryo": {
+  "color": "#758a93",
+  "accent": "#736b5b",
+  "contrast": 31.07,
+  "metallic": 0.02,
+  "roughness": 0.458
+ },
+ "undercroftforge": {
+  "color": "#985532",
+  "accent": "#ba9224",
+  "contrast": 31.12,
+  "metallic": 0.049,
+  "roughness": 0.522
+ },
+ "undercroftwarden": {
+  "color": "#656853",
+  "accent": "#494734",
+  "contrast": 27.88,
+  "metallic": 0.027,
+  "roughness": 0.576
+ },
+ "ventstackcryo": {
+  "color": "#5e6e75",
+  "accent": "#a09782",
+  "contrast": 56.06,
+  "metallic": 0.01,
+  "roughness": 0.444
+ },
+ "ventstackforge": {
+  "color": "#72462d",
+  "accent": "#b0810b",
+  "contrast": 47.55,
+  "metallic": 0.019,
+  "roughness": 0.521
+ },
+ "ventstackwarden": {
+  "color": "#4f5346",
+  "accent": "#333318",
+  "contrast": 42.67,
+  "metallic": 0.003,
+  "roughness": 0.573
+ },
+ "warpaintc": {
+  "color": "#504d3c",
+  "accent": "#474a34",
+  "contrast": 32.08,
+  "metallic": 0.083,
+  "roughness": 0.556
+ },
+ "warpaintd": {
+  "color": "#484736",
+  "accent": "#4b4f3b",
+  "contrast": 24.51,
+  "metallic": 0.038,
+  "roughness": 0.554
+ },
+ "warpaintn": {
+  "color": "#5d533a",
+  "accent": "#736542",
+  "contrast": 23.33,
+  "metallic": 0.029,
+  "roughness": 0.56
+ },
+ "warpaintv": {
+  "color": "#423b29",
+  "accent": "#3e3720",
+  "contrast": 30.23,
+  "metallic": 0.051,
+  "roughness": 0.554
+ },
+ "wreckfield": {
+  "color": "#5e573b",
+  "accent": "#863f04",
+  "contrast": 29.58,
+  "metallic": 0.05,
+  "roughness": 0.713
+ },
+ "wreckmarine": {
+  "color": "#314c50",
+  "accent": "#813c0a",
+  "contrast": 25.64,
+  "metallic": 0.015,
+  "roughness": 0.67
+ },
+ "wreckrail": {
+  "color": "#8f5d29",
+  "accent": "#c17100",
+  "contrast": 29.99,
+  "metallic": 0.062,
+  "roughness": 0.732
+ },
+ "wreckstorm": {
+  "color": "#4f4a4a",
+  "accent": "#652c0f",
+  "contrast": 37.99,
+  "metallic": 0.09,
+  "roughness": 0.768
+ },
+ "caulk": {
+  "color": "#262525",
+  "accent": "#292728",
+  "contrast": 11.65,
+  "metallic": 0.0,
+  "roughness": 0.549
+ },
+ "ceramiccarbon": {
+  "color": "#31393f",
+  "accent": "#181a1a",
+  "contrast": 8.31,
+  "metallic": 0.0,
+  "roughness": 0.46
+ },
+ "ceramicflight": {
+  "color": "#b8bab3",
+  "accent": "#9f998f",
+  "contrast": 8.92,
   "metallic": 0.0,
   "roughness": 0.52
  },
- "skincargo": {
-  "accent": "#a67a4a",
-  "color": "#a67a4b",
-  "contrast": 3.5,
+ "ceramichazmat": {
+  "color": "#c3983e",
+  "accent": "#ac853f",
+  "contrast": 8.06,
   "metallic": 0.0,
-  "roughness": 0.51
+  "roughness": 0.415
  },
- "skingraphite": {
-  "accent": "#131616",
-  "color": "#171919",
-  "contrast": 5.8,
+ "ceramicsignal": {
+  "color": "#9d4e46",
+  "accent": "#576b6a",
+  "contrast": 8.86,
   "metallic": 0.0,
-  "roughness": 0.48
+  "roughness": 0.489
  },
- "skinport": {
-  "accent": "#6d0a00",
-  "color": "#6d1307",
-  "contrast": 4.1,
+ "chalkquartzmesh": {
+  "color": "#87847e",
+  "accent": "#908b82",
+  "contrast": 25.21,
   "metallic": 0.0,
-  "roughness": 0.44
+  "roughness": 0.719
  },
- "slabcoal": {
-  "accent": "#2c2b2a",
-  "color": "#282726",
-  "contrast": 10.4,
+ "chipsetcarbon": {
+  "color": "#3e4140",
+  "accent": "#3f3d2f",
+  "contrast": 29.07,
   "metallic": 0.0,
-  "roughness": 0.66
+  "roughness": 0.366
  },
- "slabquarry": {
-  "accent": "#817e78",
-  "color": "#8f8c87",
-  "contrast": 7.7,
+ "chipsetflight": {
+  "color": "#a4a397",
+  "accent": "#857d67",
+  "contrast": 28.78,
   "metallic": 0.0,
-  "roughness": 0.73
+  "roughness": 0.425
  },
- "slabrust": {
-  "accent": "#984620",
-  "color": "#924828",
-  "contrast": 12.3,
+ "chipsethazmat": {
+  "color": "#aa8724",
+  "accent": "#977700",
+  "contrast": 28.9,
   "metallic": 0.0,
-  "roughness": 0.74
+  "roughness": 0.325
  },
- "slagaeroshell": {
-  "accent": "#865d36",
-  "color": "#3f352c",
-  "contrast": 32.0,
-  "metallic": 0.09,
-  "roughness": 0.37
- },
- "slagbabbitt": {
-  "accent": "#824308",
-  "color": "#6f5540",
-  "contrast": 47.9,
-  "metallic": 0.364,
-  "roughness": 0.519
- },
- "slagburnline": {
-  "accent": "#1f292f",
-  "color": "#353c3f",
-  "contrast": 30.4,
+ "chipsetsignal": {
+  "color": "#935741",
+  "accent": "#93753f",
+  "contrast": 29.23,
   "metallic": 0.0,
-  "roughness": 0.75
+  "roughness": 0.399
  },
- "slagcanyon": {
-  "accent": "#633421",
-  "color": "#5b3d2e",
-  "contrast": 13.6,
+ "cinderquartzmesh": {
+  "color": "#695d47",
+  "accent": "#705c33",
+  "contrast": 19.41,
   "metallic": 0.0,
-  "roughness": 0.72
+  "roughness": 0.71
  },
- "slagcobalt": {
-  "accent": "#484542",
-  "color": "#4b4a47",
-  "contrast": 18.2,
+ "flint": {
+  "color": "#18181a",
+  "accent": "#1d1e1f",
+  "contrast": 11.93,
   "metallic": 0.0,
-  "roughness": 0.77
+  "roughness": 0.627
  },
- "slagcoburn": {
-  "accent": "#ac5703",
-  "color": "#603717",
-  "contrast": 21.7,
-  "metallic": 0.061,
-  "roughness": 0.66
- },
- "slagcoldroll": {
-  "accent": "#624934",
-  "color": "#a29e9b",
-  "contrast": 55.4,
-  "metallic": 0.735,
-  "roughness": 0.45
- },
- "slagcrevasse": {
-  "accent": "#5e6568",
-  "color": "#4f5658",
-  "contrast": 11.8,
+ "mains": {
+  "color": "#363222",
+  "accent": "#554b2c",
+  "contrast": 29.23,
   "metallic": 0.0,
-  "roughness": 0.44
+  "roughness": 0.47
  },
- "slagcrosstie": {
-  "accent": "#824f1c",
-  "color": "#583c24",
-  "contrast": 14.2,
+ "obsidian": {
+  "color": "#3d3d41",
+  "accent": "#454240",
+  "contrast": 8.42,
+  "metallic": 0.0,
+  "roughness": 0.484
+ },
+ "railcarbon": {
+  "color": "#30373c",
+  "accent": "#2f2d2e",
+  "contrast": 9.53,
+  "metallic": 0.0,
+  "roughness": 0.576
+ },
+ "railflight": {
+  "color": "#abafa8",
+  "accent": "#847f77",
+  "contrast": 10.0,
+  "metallic": 0.0,
+  "roughness": 0.638
+ },
+ "railhazmat": {
+  "color": "#bc8f30",
+  "accent": "#a1761f",
+  "contrast": 8.91,
+  "metallic": 0.0,
+  "roughness": 0.537
+ },
+ "railsignal": {
+  "color": "#99524e",
+  "accent": "#608a97",
+  "contrast": 9.07,
+  "metallic": 0.0,
+  "roughness": 0.606
+ },
+ "slagquartzmesh": {
+  "color": "#4d3f33",
+  "accent": "#5e4024",
+  "contrast": 16.04,
+  "metallic": 0.0,
+  "roughness": 0.721
+ },
+ "bulkmat": {
+  "color": "#403e3d",
+  "accent": "#3b3735",
+  "contrast": 11.57,
+  "metallic": 0.0,
+  "roughness": 0.763
+ },
+ "cablerib": {
+  "color": "#484849",
+  "accent": "#666769",
+  "contrast": 8.87,
+  "metallic": 0.0,
+  "roughness": 0.656
+ },
+ "chalkhoist": {
+  "color": "#959188",
+  "accent": "#a09b90",
+  "contrast": 11.35,
+  "metallic": 0.0,
+  "roughness": 0.706
+ },
+ "chalkpressure": {
+  "color": "#8e8b81",
+  "accent": "#817b6f",
+  "contrast": 8.62,
+  "metallic": 0.0,
+  "roughness": 0.584
+ },
+ "cinderhoist": {
+  "color": "#665c48",
+  "accent": "#7e6e52",
+  "contrast": 11.59,
+  "metallic": 0.0,
+  "roughness": 0.702
+ },
+ "cinderpressure": {
+  "color": "#6e6554",
+  "accent": "#b09d80",
+  "contrast": 10.38,
+  "metallic": 0.0,
+  "roughness": 0.583
+ },
+ "clutch": {
+  "color": "#414040",
+  "accent": "#595653",
+  "contrast": 14.74,
+  "metallic": 0.0,
+  "roughness": 0.739
+ },
+ "graphite": {
+  "color": "#404243",
+  "accent": "#4f4c4a",
+  "contrast": 13.68,
+  "metallic": 0.0,
+  "roughness": 0.624
+ },
+ "grip": {
+  "color": "#333232",
+  "accent": "#494847",
+  "contrast": 9.68,
+  "metallic": 0.0,
+  "roughness": 0.607
+ },
+ "linerash": {
+  "color": "#323233",
+  "accent": "#3c3c3d",
+  "contrast": 11.94,
+  "metallic": 0.0,
+  "roughness": 0.706
+ },
+ "linerdune": {
+  "color": "#947c63",
+  "accent": "#a68764",
+  "contrast": 14.81,
+  "metallic": 0.0,
+  "roughness": 0.742
+ },
+ "linerfrost": {
+  "color": "#717b85",
+  "accent": "#5a6571",
+  "contrast": 9.49,
+  "metallic": 0.0,
+  "roughness": 0.654
+ },
+ "linersoot": {
+  "color": "#28292c",
+  "accent": "#171819",
+  "contrast": 10.1,
+  "metallic": 0.0,
+  "roughness": 0.722
+ },
+ "matash": {
+  "color": "#4b4b4b",
+  "accent": "#767068",
+  "contrast": 9.68,
+  "metallic": 0.0,
+  "roughness": 0.649
+ },
+ "matdune": {
+  "color": "#8a7258",
+  "accent": "#a37d4e",
+  "contrast": 8.73,
+  "metallic": 0.0,
+  "roughness": 0.71
+ },
+ "matfrost": {
+  "color": "#767e85",
+  "accent": "#626a6e",
+  "contrast": 9.6,
+  "metallic": 0.0,
+  "roughness": 0.603
+ },
+ "matsoot": {
+  "color": "#323335",
+  "accent": "#6c655c",
+  "contrast": 10.14,
+  "metallic": 0.0,
+  "roughness": 0.676
+ },
+ "ribbedash": {
+  "color": "#454340",
+  "accent": "#7a756a",
+  "contrast": 9.81,
+  "metallic": 0.0,
+  "roughness": 0.671
+ },
+ "ribbeddune": {
+  "color": "#8b7355",
+  "accent": "#a37e4c",
+  "contrast": 9.68,
+  "metallic": 0.0,
+  "roughness": 0.722
+ },
+ "ribbedfrost": {
+  "color": "#7e868c",
+  "accent": "#4f5961",
+  "contrast": 8.92,
+  "metallic": 0.0,
+  "roughness": 0.628
+ },
+ "ribbedsoot": {
+  "color": "#303033",
+  "accent": "#665c4e",
+  "contrast": 10.64,
+  "metallic": 0.0,
+  "roughness": 0.698
+ },
+ "ridge": {
+  "color": "#4d4b48",
+  "accent": "#70685b",
+  "contrast": 10.09,
+  "metallic": 0.0,
+  "roughness": 0.642
+ },
+ "roadhog": {
+  "color": "#535250",
+  "accent": "#7a756e",
+  "contrast": 12.36,
+  "metallic": 0.0,
+  "roughness": 0.693
+ },
+ "sealash": {
+  "color": "#5e5e5d",
+  "accent": "#84817b",
+  "contrast": 9.35,
+  "metallic": 0.0,
+  "roughness": 0.674
+ },
+ "sealdune": {
+  "color": "#917960",
+  "accent": "#a5835d",
+  "contrast": 8.75,
+  "metallic": 0.0,
+  "roughness": 0.737
+ },
+ "sealfrost": {
+  "color": "#7e8993",
+  "accent": "#758391",
+  "contrast": 8.67,
+  "metallic": 0.0,
+  "roughness": 0.639
+ },
+ "sealsoot": {
+  "color": "#313134",
+  "accent": "#322f2c",
+  "contrast": 9.07,
+  "metallic": 0.0,
+  "roughness": 0.713
+ },
+ "skid": {
+  "color": "#292625",
+  "accent": "#292421",
+  "contrast": 11.45,
   "metallic": 0.0,
   "roughness": 0.67
  },
- "slagcrusher": {
-  "accent": "#4f5b5d",
-  "color": "#555d5d",
-  "contrast": 26.1,
-  "metallic": 0.0,
-  "roughness": 0.69
- },
- "slagderelict": {
-  "accent": "#874411",
-  "color": "#5b331d",
-  "contrast": 14.6,
-  "metallic": 0.061,
-  "roughness": 0.64
- },
- "slagdocklift": {
-  "accent": "#875018",
-  "color": "#543c2a",
-  "contrast": 14.6,
-  "metallic": 0.131,
-  "roughness": 0.57
- },
- "slagferrule": {
-  "accent": "#7c5f43",
-  "color": "#958b83",
-  "contrast": 55.1,
-  "metallic": 0.603,
-  "roughness": 0.472
- },
- "slagfibreboard": {
-  "accent": "#926b3c",
-  "color": "#5a4027",
-  "contrast": 31.4,
-  "metallic": 0.0,
-  "roughness": 0.77
- },
- "slagfieldpack": {
-  "accent": "#b85901",
-  "color": "#69401c",
-  "contrast": 23.9,
-  "metallic": 0.0,
-  "roughness": 0.81
- },
- "slagfiltersock": {
-  "accent": "#7f3b11",
-  "color": "#432718",
-  "contrast": 18.2,
-  "metallic": 0.0,
-  "roughness": 0.84
- },
- "slagfissures": {
-  "accent": "#5c646c",
-  "color": "#4a4e53",
-  "contrast": 15.3,
-  "metallic": 0.0,
-  "roughness": 0.6
- },
- "slagforeman": {
-  "accent": "#a35402",
-  "color": "#61330e",
-  "contrast": 18.8,
-  "metallic": 0.0,
-  "roughness": 0.59
- },
- "slagglacial": {
-  "accent": "#727d7b",
-  "color": "#6b7573",
-  "contrast": 27.8,
-  "metallic": 0.0,
-  "roughness": 0.69
- },
- "slaggranitewall": {
-  "accent": "#4a5152",
-  "color": "#4b5050",
-  "contrast": 29.1,
-  "metallic": 0.0,
-  "roughness": 0.62
- },
- "slaggravdock": {
-  "accent": "#815731",
-  "color": "#867362",
-  "contrast": 57.0,
-  "metallic": 0.412,
-  "roughness": 0.583
- },
- "slaggully": {
-  "accent": "#4d5756",
-  "color": "#3c4342",
-  "contrast": 15.3,
-  "metallic": 0.0,
-  "roughness": 0.63
- },
  "slaghoist": {
+  "color": "#5e3e21",
   "accent": "#955616",
-  "color": "#5d3e22",
-  "contrast": 17.9,
+  "contrast": 11.56,
   "metallic": 0.0,
-  "roughness": 0.64
+  "roughness": 0.706
  },
- "slaghummock": {
-  "accent": "#50420e",
-  "color": "#51513a",
-  "contrast": 38.4,
+ "slagpressure": {
+  "color": "#5d4a3a",
+  "accent": "#7a532e",
+  "contrast": 9.28,
+  "metallic": 0.0,
+  "roughness": 0.589
+ },
+ "alluviumc": {
+  "color": "#757474",
+  "accent": "#878c8f",
+  "contrast": 24.58,
+  "metallic": 0.0,
+  "roughness": 0.807
+ },
+ "alluviumd": {
+  "color": "#b28058",
+  "accent": "#a87853",
+  "contrast": 23.46,
+  "metallic": 0.0,
+  "roughness": 0.807
+ },
+ "alluviumn": {
+  "color": "#887257",
+  "accent": "#7d664a",
+  "contrast": 21.37,
+  "metallic": 0.0,
+  "roughness": 0.803
+ },
+ "alluviumv": {
+  "color": "#403734",
+  "accent": "#544539",
+  "contrast": 20.43,
+  "metallic": 0.0,
+  "roughness": 0.806
+ },
+ "aquifercanyon": {
+  "color": "#8b634c",
+  "accent": "#664027",
+  "contrast": 22.46,
+  "metallic": 0.0,
+  "roughness": 0.345
+ },
+ "aquiferlunar": {
+  "color": "#aba9a1",
+  "accent": "#8a847d",
+  "contrast": 11.7,
+  "metallic": 0.0,
+  "roughness": 0.413
+ },
+ "aquiferobsidian": {
+  "color": "#4c4d4f",
+  "accent": "#4f4e4c",
+  "contrast": 31.79,
+  "metallic": 0.0,
+  "roughness": 0.386
+ },
+ "aquifersulfur": {
+  "color": "#9c8c5c",
+  "accent": "#bda25d",
+  "contrast": 25.57,
+  "metallic": 0.0,
+  "roughness": 0.445
+ },
+ "basin": {
+  "color": "#565d65",
+  "accent": "#3d4853",
+  "contrast": 26.92,
+  "metallic": 0.0,
+  "roughness": 0.659
+ },
+ "chalkburnline": {
+  "color": "#7c6c4c",
+  "accent": "#7e6d59",
+  "contrast": 20.18,
+  "metallic": 0.0,
+  "roughness": 0.834
+ },
+ "chalkcrevasse": {
+  "color": "#a9b3b7",
+  "accent": "#a29a8b",
+  "contrast": 21.27,
+  "metallic": 0.0,
+  "roughness": 0.328
+ },
+ "chalkcrusher": {
+  "color": "#9d917e",
+  "accent": "#9a8b76",
+  "contrast": 25.08,
+  "metallic": 0.0,
+  "roughness": 0.757
+ },
+ "chalkfissures": {
+  "color": "#3d332d",
+  "accent": "#a09788",
+  "contrast": 14.92,
+  "metallic": 0.0,
+  "roughness": 0.724
+ },
+ "chalkgranitewall": {
+  "color": "#8f8576",
+  "accent": "#918472",
+  "contrast": 23.52,
+  "metallic": 0.0,
+  "roughness": 0.76
+ },
+ "chalkgully": {
+  "color": "#978873",
+  "accent": "#8c7c67",
+  "contrast": 22.46,
+  "metallic": 0.0,
+  "roughness": 0.773
+ },
+ "chalkhummock": {
+  "color": "#736944",
+  "accent": "#755318",
+  "contrast": 19.27,
+  "metallic": 0.0,
+  "roughness": 0.827
+ },
+ "chalkmorainebed": {
+  "color": "#948d80",
+  "accent": "#706558",
+  "contrast": 24.34,
+  "metallic": 0.0,
+  "roughness": 0.763
+ },
+ "chalkpeatland": {
+  "color": "#6c5932",
+  "accent": "#674d18",
+  "contrast": 18.89,
+  "metallic": 0.0,
+  "roughness": 0.815
+ },
+ "chalkripples": {
+  "color": "#a39788",
+  "accent": "#9c9080",
+  "contrast": 23.65,
+  "metallic": 0.0,
+  "roughness": 0.625
+ },
+ "chalksaltpan": {
+  "color": "#a69c8f",
+  "accent": "#938676",
+  "contrast": 14.08,
+  "metallic": 0.0,
+  "roughness": 0.664
+ },
+ "chalkslope": {
+  "color": "#847d62",
+  "accent": "#8c7e67",
+  "contrast": 23.42,
+  "metallic": 0.0,
+  "roughness": 0.837
+ },
+ "chalksylvan": {
+  "color": "#5c5038",
+  "accent": "#7a6849",
+  "contrast": 22.44,
+  "metallic": 0.0,
+  "roughness": 0.855
+ },
+ "chalktolbachik": {
+  "color": "#3b3028",
+  "accent": "#847863",
+  "contrast": 17.3,
+  "metallic": 0.0,
+  "roughness": 0.777
+ },
+ "chipsc": {
+  "color": "#898e92",
+  "accent": "#8a9197",
+  "contrast": 24.89,
+  "metallic": 0.0,
+  "roughness": 0.733
+ },
+ "chipsd": {
+  "color": "#b18765",
+  "accent": "#a87956",
+  "contrast": 24.72,
+  "metallic": 0.0,
+  "roughness": 0.733
+ },
+ "chipsn": {
+  "color": "#92897a",
+  "accent": "#998a75",
+  "contrast": 23.94,
+  "metallic": 0.0,
+  "roughness": 0.733
+ },
+ "chipsv": {
+  "color": "#4a4747",
+  "accent": "#4e3c33",
+  "contrast": 18.64,
+  "metallic": 0.0,
+  "roughness": 0.736
+ },
+ "cinderburnline": {
+  "color": "#845c2d",
+  "accent": "#8a582c",
+  "contrast": 18.32,
+  "metallic": 0.0,
+  "roughness": 0.831
+ },
+ "cindercrevasse": {
+  "color": "#9a978f",
+  "accent": "#926435",
+  "contrast": 24.75,
+  "metallic": 0.0,
+  "roughness": 0.325
+ },
+ "cindercrusher": {
+  "color": "#9c6238",
+  "accent": "#945a31",
+  "contrast": 21.0,
+  "metallic": 0.0,
+  "roughness": 0.757
+ },
+ "cinderfissures": {
+  "color": "#3b291d",
+  "accent": "#894814",
+  "contrast": 19.21,
+  "metallic": 0.0,
+  "roughness": 0.725
+ },
+ "cindergranitewall": {
+  "color": "#855026",
+  "accent": "#9c5d29",
+  "contrast": 24.96,
+  "metallic": 0.0,
+  "roughness": 0.757
+ },
+ "cindergully": {
+  "color": "#8e5525",
+  "accent": "#8c5022",
+  "contrast": 19.04,
+  "metallic": 0.0,
+  "roughness": 0.775
+ },
+ "cinderhummock": {
+  "color": "#7b5725",
+  "accent": "#865b1a",
+  "contrast": 19.54,
+  "metallic": 0.0,
+  "roughness": 0.825
+ },
+ "cindermorainebed": {
+  "color": "#8c5930",
+  "accent": "#965e2e",
+  "contrast": 21.37,
+  "metallic": 0.0,
+  "roughness": 0.763
+ },
+ "cinderpeatland": {
+  "color": "#795422",
+  "accent": "#83561c",
+  "contrast": 20.1,
+  "metallic": 0.0,
+  "roughness": 0.813
+ },
+ "cinderripples": {
+  "color": "#aa7441",
+  "accent": "#a26e3c",
+  "contrast": 20.97,
+  "metallic": 0.0,
+  "roughness": 0.625
+ },
+ "cindersaltpan": {
+  "color": "#915d30",
+  "accent": "#905727",
+  "contrast": 16.59,
+  "metallic": 0.0,
+  "roughness": 0.666
+ },
+ "cinderslope": {
+  "color": "#8a6133",
+  "accent": "#945b31",
+  "contrast": 19.2,
+  "metallic": 0.0,
+  "roughness": 0.834
+ },
+ "cindersylvan": {
+  "color": "#7d4c1f",
+  "accent": "#834216",
+  "contrast": 19.74,
+  "metallic": 0.0,
+  "roughness": 0.855
+ },
+ "cindertolbachik": {
+  "color": "#38261d",
+  "accent": "#824827",
+  "contrast": 15.66,
+  "metallic": 0.0,
+  "roughness": 0.772
+ },
+ "driftc": {
+  "color": "#9badba",
+  "accent": "#5b6f79",
+  "contrast": 22.67,
+  "metallic": 0.0,
+  "roughness": 0.308
+ },
+ "driftn": {
+  "color": "#97a8b1",
+  "accent": "#7596a0",
+  "contrast": 24.29,
+  "metallic": 0.0,
+  "roughness": 0.307
+ },
+ "driftv": {
+  "color": "#889faa",
+  "accent": "#56828b",
+  "contrast": 26.57,
+  "metallic": 0.0,
+  "roughness": 0.308
+ },
+ "drymud": {
+  "color": "#b5a796",
+  "accent": "#b3a593",
+  "contrast": 17.45,
+  "metallic": 0.0,
+  "roughness": 0.826
+ },
+ "ember": {
+  "color": "#2f1f1b",
+  "accent": "#531512",
+  "contrast": 17.46,
   "metallic": 0.0,
   "roughness": 0.74
  },
- "slagjack": {
-  "accent": "#9a5b2c",
-  "color": "#5e412f",
-  "contrast": 16.9,
-  "metallic": 0.137,
-  "roughness": 0.549
- },
- "slaglamina": {
-  "accent": "#864b14",
-  "color": "#724f33",
-  "contrast": 44.3,
-  "metallic": 0.237,
-  "roughness": 0.559
- },
- "slaglattice": {
-  "accent": "#8d7255",
-  "color": "#908375",
-  "contrast": 65.1,
-  "metallic": 0.533,
-  "roughness": 0.489
- },
- "slagmagdeck": {
-  "accent": "#894d16",
-  "color": "#755034",
-  "contrast": 32.3,
-  "metallic": 0.278,
-  "roughness": 0.587
- },
- "slagmilled": {
-  "accent": "#7d5534",
-  "color": "#827062",
-  "contrast": 59.0,
-  "metallic": 0.417,
-  "roughness": 0.511
- },
- "slagmorainebed": {
-  "accent": "#51595c",
-  "color": "#535858",
-  "contrast": 25.7,
+ "fellc": {
+  "color": "#696851",
+  "accent": "#685f46",
+  "contrast": 19.78,
   "metallic": 0.0,
-  "roughness": 0.66
+  "roughness": 0.817
  },
- "slagoilpit": {
-  "accent": "#4c2a0c",
-  "color": "#3e230f",
-  "contrast": 8.3,
+ "felld": {
+  "color": "#846945",
+  "accent": "#976b49",
+  "contrast": 20.05,
   "metallic": 0.0,
-  "roughness": 0.48
+  "roughness": 0.813
  },
- "slagpeatland": {
-  "accent": "#555116",
-  "color": "#3d3814",
-  "contrast": 19.6,
+ "felln": {
+  "color": "#756c52",
+  "accent": "#8f745d",
+  "contrast": 20.57,
+  "metallic": 0.0,
+  "roughness": 0.816
+ },
+ "fellv": {
+  "color": "#524f34",
+  "accent": "#7f6c35",
+  "contrast": 23.92,
+  "metallic": 0.0,
+  "roughness": 0.814
+ },
+ "forgewalk": {
+  "color": "#4f4d4a",
+  "accent": "#403934",
+  "contrast": 30.93,
+  "metallic": 0.0,
+  "roughness": 0.728
+ },
+ "furnace": {
+  "color": "#30241e",
+  "accent": "#483931",
+  "contrast": 20.06,
+  "metallic": 0.0,
+  "roughness": 0.775
+ },
+ "gabbroc": {
+  "color": "#707578",
+  "accent": "#71777c",
+  "contrast": 16.07,
+  "metallic": 0.0,
+  "roughness": 0.623
+ },
+ "gabbrod": {
+  "color": "#966a4d",
+  "accent": "#9b6c4d",
+  "contrast": 16.34,
+  "metallic": 0.0,
+  "roughness": 0.623
+ },
+ "gabbron": {
+  "color": "#776e63",
+  "accent": "#907c6a",
+  "contrast": 18.13,
+  "metallic": 0.0,
+  "roughness": 0.627
+ },
+ "gabbrov": {
+  "color": "#3b3837",
+  "accent": "#42322b",
+  "contrast": 14.32,
+  "metallic": 0.0,
+  "roughness": 0.625
+ },
+ "impactcanyon": {
+  "color": "#8f563c",
+  "accent": "#8a583c",
+  "contrast": 15.65,
+  "metallic": 0.0,
+  "roughness": 0.726
+ },
+ "impactcobalt": {
+  "color": "#454854",
+  "accent": "#413e3d",
+  "contrast": 13.18,
+  "metallic": 0.0,
+  "roughness": 0.829
+ },
+ "impactlunar": {
+  "color": "#9d9b93",
+  "accent": "#7b7a78",
+  "contrast": 10.93,
+  "metallic": 0.0,
+  "roughness": 0.794
+ },
+ "impactobsidian": {
+  "color": "#302f32",
+  "accent": "#232120",
+  "contrast": 12.51,
+  "metallic": 0.0,
+  "roughness": 0.766
+ },
+ "litterc": {
+  "color": "#5e5c4e",
+  "accent": "#404b55",
+  "contrast": 18.33,
+  "metallic": 0.0,
+  "roughness": 0.815
+ },
+ "litterd": {
+  "color": "#79542e",
+  "accent": "#7f5132",
+  "contrast": 18.57,
+  "metallic": 0.0,
+  "roughness": 0.816
+ },
+ "littern": {
+  "color": "#715c3c",
+  "accent": "#865f3c",
+  "contrast": 19.0,
+  "metallic": 0.0,
+  "roughness": 0.815
+ },
+ "litterv": {
+  "color": "#4d412a",
+  "accent": "#745132",
+  "contrast": 28.05,
+  "metallic": 0.0,
+  "roughness": 0.817
+ },
+ "lodec": {
+  "color": "#6a6c69",
+  "accent": "#8f969d",
+  "contrast": 31.54,
+  "metallic": 0.0,
+  "roughness": 0.426
+ },
+ "loded": {
+  "color": "#75593f",
+  "accent": "#9f673e",
+  "contrast": 29.14,
+  "metallic": 0.0,
+  "roughness": 0.425
+ },
+ "loden": {
+  "color": "#665c4a",
+  "accent": "#665440",
+  "contrast": 23.49,
+  "metallic": 0.0,
+  "roughness": 0.425
+ },
+ "lodev": {
+  "color": "#4d483e",
+  "accent": "#4c463f",
+  "contrast": 27.32,
+  "metallic": 0.0,
+  "roughness": 0.429
+ },
+ "mirec": {
+  "color": "#596168",
+  "accent": "#7b868e",
+  "contrast": 27.96,
+  "metallic": 0.0,
+  "roughness": 0.644
+ },
+ "mired": {
+  "color": "#986846",
+  "accent": "#986642",
+  "contrast": 21.44,
+  "metallic": 0.0,
+  "roughness": 0.644
+ },
+ "miren": {
+  "color": "#746555",
+  "accent": "#9d8768",
+  "contrast": 25.4,
+  "metallic": 0.0,
+  "roughness": 0.645
+ },
+ "mirev": {
+  "color": "#363332",
+  "accent": "#4f453e",
+  "contrast": 21.59,
+  "metallic": 0.0,
+  "roughness": 0.647
+ },
+ "moon": {
+  "color": "#958a7f",
+  "accent": "#64615f",
+  "contrast": 22.91,
+  "metallic": 0.0,
+  "roughness": 0.787
+ },
+ "moraine": {
+  "color": "#a7becc",
+  "accent": "#7e8994",
+  "contrast": 16.92,
+  "metallic": 0.0,
+  "roughness": 0.135
+ },
+ "mudflatc": {
+  "color": "#91969a",
+  "accent": "#8f949a",
+  "contrast": 17.09,
+  "metallic": 0.0,
+  "roughness": 0.674
+ },
+ "mudflatd": {
+  "color": "#af8164",
+  "accent": "#ad7d5d",
+  "contrast": 17.39,
+  "metallic": 0.0,
+  "roughness": 0.674
+ },
+ "mudflatn": {
+  "color": "#8c7c6a",
+  "accent": "#8b6c4a",
+  "contrast": 14.87,
+  "metallic": 0.0,
+  "roughness": 0.678
+ },
+ "mudflatv": {
+  "color": "#524f4e",
+  "accent": "#493e39",
+  "contrast": 14.8,
+  "metallic": 0.0,
+  "roughness": 0.676
+ },
+ "parkc": {
+  "color": "#5b5d4e",
+  "accent": "#737a80",
+  "contrast": 22.2,
   "metallic": 0.0,
   "roughness": 0.789
  },
- "slagplume": {
-  "accent": "#974d12",
-  "color": "#70513a",
-  "contrast": 59.1,
-  "metallic": 0.315,
-  "roughness": 0.555
- },
- "slagpressure": {
-  "accent": "#7a532e",
-  "color": "#5e4c3c",
-  "contrast": 18.4,
+ "parkd": {
+  "color": "#946f43",
+  "accent": "#a16b43",
+  "contrast": 20.89,
   "metallic": 0.0,
-  "roughness": 0.56
+  "roughness": 0.784
  },
- "slagprowl": {
-  "accent": "#81470f",
-  "color": "#674a32",
-  "contrast": 49.0,
-  "metallic": 0.285,
-  "roughness": 0.538
- },
- "slagpylon": {
-  "accent": "#92561b",
-  "color": "#87745f",
-  "contrast": 26.3,
+ "parkn": {
+  "color": "#746846",
+  "accent": "#7e6438",
+  "contrast": 19.62,
   "metallic": 0.0,
-  "roughness": 0.75
+  "roughness": 0.783
  },
- "slagquartzmesh": {
-  "accent": "#5e4024",
-  "color": "#554639",
-  "contrast": 16.0,
-  "metallic": 0.06,
-  "roughness": 0.62
- },
- "slagripples": {
-  "accent": "#525c60",
-  "color": "#4e5456",
-  "contrast": 9.5,
+ "parkv": {
+  "color": "#413f2d",
+  "accent": "#5e5337",
+  "contrast": 27.17,
   "metallic": 0.0,
-  "roughness": 0.58
+  "roughness": 0.784
  },
- "slagropeway": {
-  "accent": "#ac5c13",
-  "color": "#69492b",
-  "contrast": 27.8,
+ "plasma": {
+  "color": "#322926",
+  "accent": "#aaacac",
+  "contrast": 16.67,
   "metallic": 0.0,
-  "roughness": 0.77
+  "roughness": 0.368
  },
- "slagsaltpan": {
-  "accent": "#495154",
-  "color": "#494f51",
-  "contrast": 14.4,
+ "riftcanyon": {
+  "color": "#7b4834",
+  "accent": "#562616",
+  "contrast": 12.57,
   "metallic": 0.0,
-  "roughness": 0.57
+  "roughness": 0.536
  },
- "slagsap": {
-  "accent": "#ad5707",
-  "color": "#55341b",
-  "contrast": 28.4,
-  "metallic": 0.08,
-  "roughness": 0.55
- },
- "slagscavenge": {
-  "accent": "#633c17",
-  "color": "#6d5844",
-  "contrast": 63.7,
-  "metallic": 0.335,
-  "roughness": 0.628
- },
- "slagshelling": {
-  "accent": "#824917",
-  "color": "#735b42",
-  "contrast": 22.8,
+ "riftcobalt": {
+  "color": "#4b515e",
+  "accent": "#555e5f",
+  "contrast": 20.7,
   "metallic": 0.0,
-  "roughness": 0.79
+  "roughness": 0.566
  },
- "slagslope": {
-  "accent": "#3b4921",
-  "color": "#2f421b",
-  "contrast": 9.9,
+ "riftglacial": {
+  "color": "#92a3a9",
+  "accent": "#a0aba8",
+  "contrast": 18.76,
   "metallic": 0.0,
-  "roughness": 0.77
- },
- "slagsluicebay": {
-  "accent": "#884d11",
-  "color": "#725b40",
-  "contrast": 27.5,
-  "metallic": 0.0,
-  "roughness": 0.78
- },
- "slagspline": {
-  "accent": "#9a642b",
-  "color": "#8e8174",
-  "contrast": 70.9,
-  "metallic": 0.551,
-  "roughness": 0.51
- },
- "slagsulfur": {
-  "accent": "#7d734b",
-  "color": "#5d513d",
-  "contrast": 22.3,
-  "metallic": 0.0,
-  "roughness": 0.72
- },
- "slagsylvan": {
-  "accent": "#354651",
-  "color": "#2c383f",
-  "contrast": 19.4,
-  "metallic": 0.0,
-  "roughness": 0.76
- },
- "slagthroat": {
-  "accent": "#9f6b31",
-  "color": "#86705e",
-  "contrast": 53.1,
-  "metallic": 0.427,
-  "roughness": 0.538
- },
- "slagtimbermill": {
-  "accent": "#915a22",
-  "color": "#543822",
-  "contrast": 21.7,
-  "metallic": 0.0,
-  "roughness": 0.72
- },
- "slagtolbachik": {
-  "accent": "#505958",
-  "color": "#404744",
-  "contrast": 21.4,
-  "metallic": 0.0,
-  "roughness": 0.71
- },
- "slagwireloom": {
-  "accent": "#9a6c42",
-  "color": "#786452",
-  "contrast": 59.0,
-  "metallic": 0.407,
-  "roughness": 0.518
- },
- "sledcryo": {
-  "accent": "#514331",
-  "color": "#7a7367",
-  "contrast": 57.5,
-  "metallic": 0.309,
-  "roughness": 0.428
- },
- "sledforge": {
-  "accent": "#b1840f",
-  "color": "#826421",
-  "contrast": 35.9,
-  "metallic": 0.126,
-  "roughness": 0.466
- },
- "sledwarden": {
-  "accent": "#574f3f",
-  "color": "#686761",
-  "contrast": 62.9,
-  "metallic": 0.323,
-  "roughness": 0.486
- },
- "slipway": {
-  "accent": "#8e8679",
-  "color": "#9f9a8e",
-  "contrast": 12.0,
-  "metallic": 0.0,
-  "roughness": 0.76
- },
- "sluicecarbon": {
-  "accent": "#7a746b",
-  "color": "#7c7b79",
-  "contrast": 72.0,
-  "metallic": 0.59,
-  "roughness": 0.497
- },
- "sluicediver": {
-  "accent": "#80593d",
-  "color": "#81736b",
-  "contrast": 64.6,
-  "metallic": 0.475,
-  "roughness": 0.537
- },
- "sluicesiren": {
-  "accent": "#893b1f",
-  "color": "#5f4135",
-  "contrast": 44.5,
-  "metallic": 0.202,
-  "roughness": 0.439
- },
- "smelter": {
-  "accent": "#c9d0d6",
-  "color": "#c3c9cf",
-  "contrast": 10.5,
-  "metallic": 0.975,
-  "roughness": 0.416
- },
- "soilglacial": {
-  "accent": "#a7b0ae",
-  "color": "#a1a6a4",
-  "contrast": 12.9,
-  "metallic": 0.0,
-  "roughness": 0.67
- },
- "soillunar": {
-  "accent": "#99948d",
-  "color": "#95918a",
-  "contrast": 15.0,
-  "metallic": 0.0,
-  "roughness": 0.75
- },
- "soilobsidian": {
-  "accent": "#635c55",
-  "color": "#625c56",
-  "contrast": 16.9,
-  "metallic": 0.0,
-  "roughness": 0.73
- },
- "soilsulfur": {
-  "accent": "#9f8d71",
-  "color": "#99876e",
-  "contrast": 18.4,
-  "metallic": 0.0,
-  "roughness": 0.78
- },
- "spent": {
-  "accent": "#f9c665",
-  "color": "#edba5d",
-  "contrast": 19.9,
-  "metallic": 0.964,
-  "roughness": 0.339
- },
- "spikecarbon": {
-  "accent": "#d2d6da",
-  "color": "#babdbf",
-  "contrast": 41.2,
-  "metallic": 0.895,
-  "roughness": 0.441
- },
- "spikediver": {
-  "accent": "#744120",
-  "color": "#6e4b3a",
-  "contrast": 46.1,
-  "metallic": 0.242,
-  "roughness": 0.649
- },
- "spikesiren": {
-  "accent": "#8f431e",
-  "color": "#7d432d",
-  "contrast": 24.7,
-  "metallic": 0.122,
-  "roughness": 0.447
- },
- "stairwaycarbon": {
-  "accent": "#bdc1c6",
-  "color": "#585a5b",
-  "contrast": 63.8,
-  "metallic": 0.521,
-  "roughness": 0.466
- },
- "stairwaydiver": {
-  "accent": "#64290b",
-  "color": "#634636",
-  "contrast": 59.0,
-  "metallic": 0.311,
-  "roughness": 0.611
- },
- "stairwaysiren": {
-  "accent": "#933905",
-  "color": "#652b16",
-  "contrast": 32.0,
-  "metallic": 0.109,
-  "roughness": 0.449
- },
- "storm": {
-  "accent": "#597081",
-  "color": "#5f717e",
-  "contrast": 5.2,
-  "metallic": 0.08,
-  "roughness": 0.52
- },
- "strata": {
-  "accent": "#8d513a",
-  "color": "#87503c",
-  "contrast": 11.4,
-  "metallic": 0.0,
-  "roughness": 0.73
- },
- "stratawallcanyon": {
-  "accent": "#a15d33",
-  "color": "#9e6241",
-  "contrast": 21.3,
-  "metallic": 0.0,
-  "roughness": 0.66
- },
- "stratawallcobalt": {
-  "accent": "#847766",
-  "color": "#474a4c",
-  "contrast": 24.2,
-  "metallic": 0.0,
-  "roughness": 0.68
- },
- "stratawallglacial": {
-  "accent": "#aab5b2",
-  "color": "#9aa09c",
-  "contrast": 13.2,
-  "metallic": 0.0,
-  "roughness": 0.59
- },
- "stratawalllunar": {
-  "accent": "#7b7771",
-  "color": "#8d8a86",
-  "contrast": 14.5,
-  "metallic": 0.0,
-  "roughness": 0.72
- },
- "striation": {
-  "accent": "#a9aeb9",
-  "color": "#c5cace",
-  "contrast": 23.6,
-  "metallic": 0.989,
-  "roughness": 0.373
- },
- "strutbronze": {
-  "accent": "#f9c369",
-  "color": "#eab661",
-  "contrast": 12.1,
-  "metallic": 0.952,
-  "roughness": 0.342
- },
- "strutcopper": {
-  "accent": "#fca770",
-  "color": "#f8ad75",
-  "contrast": 16.5,
-  "metallic": 0.984,
-  "roughness": 0.314
- },
- "strutgunmetal": {
-  "accent": "#05131d",
-  "color": "#07131d",
-  "contrast": 5.7,
-  "metallic": 0.443,
-  "roughness": 0.429
- },
- "strutnickel": {
-  "accent": "#ced4d9",
-  "color": "#c7ccd2",
-  "contrast": 4.1,
-  "metallic": 1.0,
-  "roughness": 0.29
- },
- "sulfur": {
-  "accent": "#ae7d20",
-  "color": "#ab7a20",
-  "contrast": 8.4,
-  "metallic": 0.13,
-  "roughness": 0.47
- },
- "supplycarbon": {
-  "accent": "#dde2e6",
-  "color": "#8a8d8f",
-  "contrast": 86.7,
-  "metallic": 0.667,
-  "roughness": 0.496
- },
- "supplydiver": {
-  "accent": "#53230c",
-  "color": "#746156",
-  "contrast": 72.3,
-  "metallic": 0.422,
-  "roughness": 0.581
- },
- "supplysiren": {
-  "accent": "#843612",
-  "color": "#693121",
-  "contrast": 35.8,
-  "metallic": 0.164,
-  "roughness": 0.445
- },
- "surplus": {
-  "accent": "#3b4232",
-  "color": "#3c4233",
-  "contrast": 7.7,
-  "metallic": 0.122,
-  "roughness": 0.439
- },
- "tannery": {
-  "accent": "#551e01",
-  "color": "#541e01",
-  "contrast": 4.1,
-  "metallic": 0.0,
-  "roughness": 0.43
- },
- "tarmaccoal": {
-  "accent": "#75716b",
-  "color": "#615e59",
-  "contrast": 16.2,
-  "metallic": 0.0,
-  "roughness": 0.77
- },
- "tarmacpolar": {
-  "accent": "#b3a796",
-  "color": "#b2a797",
-  "contrast": 7.8,
-  "metallic": 0.0,
-  "roughness": 0.81
- },
- "tarmacquarry": {
-  "accent": "#8a867f",
-  "color": "#89867f",
-  "contrast": 5.5,
-  "metallic": 0.0,
-  "roughness": 0.68
- },
- "tarmacrust": {
-  "accent": "#9d6145",
-  "color": "#98624a",
-  "contrast": 9.7,
-  "metallic": 0.0,
-  "roughness": 0.75
- },
- "tensioncryo": {
-  "accent": "#6a6050",
-  "color": "#7b7568",
-  "contrast": 40.3,
-  "metallic": 0.21,
-  "roughness": 0.423
- },
- "tensionforge": {
-  "accent": "#bb8e00",
-  "color": "#735616",
-  "contrast": 30.0,
-  "metallic": 0.101,
-  "roughness": 0.47
- },
- "tensionwarden": {
-  "accent": "#867e6b",
-  "color": "#4e4b3c",
-  "contrast": 26.0,
-  "metallic": 0.151,
-  "roughness": 0.507
- },
- "terminalcarbon": {
-  "accent": "#ced2d5",
-  "color": "#959899",
-  "contrast": 82.5,
-  "metallic": 0.702,
-  "roughness": 0.478
- },
- "terminaldiver": {
-  "accent": "#602308",
-  "color": "#644435",
-  "contrast": 65.9,
-  "metallic": 0.306,
-  "roughness": 0.617
- },
- "terminalsiren": {
-  "accent": "#8b4320",
-  "color": "#6f483c",
-  "contrast": 61.3,
-  "metallic": 0.279,
-  "roughness": 0.425
- },
- "terrazzocoal": {
-  "accent": "#8f8a80",
-  "color": "#6a655c",
-  "contrast": 28.7,
-  "metallic": 0.0,
-  "roughness": 0.42
- },
- "terrazzopolar": {
-  "accent": "#9f907c",
-  "color": "#b5a99a",
-  "contrast": 13.5,
-  "metallic": 0.0,
-  "roughness": 0.4
- },
- "terrazzoquarry": {
-  "accent": "#908c85",
-  "color": "#8f8c85",
-  "contrast": 10.4,
-  "metallic": 0.0,
-  "roughness": 0.35
- },
- "terrazzorust": {
-  "accent": "#9e5b3a",
-  "color": "#9e6143",
-  "contrast": 14.7,
-  "metallic": 0.0,
-  "roughness": 0.39
- },
- "thermal": {
-  "accent": "#fac349",
-  "color": "#fccc53",
-  "contrast": 3.9,
-  "metallic": 1.0,
-  "roughness": 0.25
- },
- "towerscryo": {
-  "accent": "#9e9683",
-  "color": "#908c7f",
-  "contrast": 43.9,
-  "metallic": 0.295,
-  "roughness": 0.395
- },
- "towersforge": {
-  "accent": "#af8106",
-  "color": "#946908",
-  "contrast": 23.0,
-  "metallic": 0.112,
-  "roughness": 0.468
- },
- "towerswarden": {
-  "accent": "#565140",
-  "color": "#514f41",
-  "contrast": 33.8,
-  "metallic": 0.18,
-  "roughness": 0.502
- },
- "trackedc": {
-  "accent": "#9ca0a3",
-  "color": "#7f8181",
-  "contrast": 20.3,
-  "metallic": 0.0,
-  "roughness": 0.63
- },
- "trackedd": {
-  "accent": "#9e6a44",
-  "color": "#ab7a56",
-  "contrast": 10.9,
-  "metallic": 0.0,
-  "roughness": 0.61
- },
- "trackedn": {
-  "accent": "#927553",
-  "color": "#897358",
-  "contrast": 16.3,
-  "metallic": 0.0,
-  "roughness": 0.59
- },
- "trackedv": {
-  "accent": "#564030",
-  "color": "#484544",
-  "contrast": 13.2,
-  "metallic": 0.0,
-  "roughness": 0.57
- },
- "trailc": {
-  "accent": "#5b4d42",
-  "color": "#6b6661",
-  "contrast": 38.0,
-  "metallic": 0.0,
-  "roughness": 0.69
- },
- "traild": {
-  "accent": "#a27451",
-  "color": "#9f7250",
-  "contrast": 8.4,
-  "metallic": 0.0,
-  "roughness": 0.7
- },
- "trailn": {
-  "accent": "#735a40",
-  "color": "#78654f",
-  "contrast": 26.5,
-  "metallic": 0.0,
-  "roughness": 0.68
- },
- "trailv": {
-  "accent": "#5c3c26",
-  "color": "#463b33",
-  "contrast": 20.5,
-  "metallic": 0.0,
-  "roughness": 0.69
- },
- "transitcarbon": {
-  "accent": "#e1e5e9",
-  "color": "#b4b8ba",
-  "contrast": 53.9,
-  "metallic": 0.863,
-  "roughness": 0.42
- },
- "transitdiver": {
-  "accent": "#7b4319",
-  "color": "#755442",
-  "contrast": 60.2,
-  "metallic": 0.333,
-  "roughness": 0.618
- },
- "transitsiren": {
-  "accent": "#8f4b22",
-  "color": "#723a2c",
-  "contrast": 37.8,
-  "metallic": 0.156,
-  "roughness": 0.435
- },
- "tundra": {
-  "accent": "#aca88b",
-  "color": "#676662",
-  "contrast": 32.6,
-  "metallic": 0.0,
-  "roughness": 0.81
- },
- "turbinecarbon": {
-  "accent": "#695f52",
-  "color": "#8c8985",
-  "contrast": 73.3,
-  "metallic": 0.592,
   "roughness": 0.493
  },
- "turbinediver": {
-  "accent": "#6f3213",
-  "color": "#5f3e2a",
-  "contrast": 49.1,
-  "metallic": 0.23,
-  "roughness": 0.635
+ "riftsulfur": {
+  "color": "#7e724b",
+  "accent": "#7d7959",
+  "contrast": 20.05,
+  "metallic": 0.0,
+  "roughness": 0.593
  },
- "turbinesiren": {
-  "accent": "#9a4228",
-  "color": "#704034",
-  "contrast": 37.0,
-  "metallic": 0.187,
-  "roughness": 0.431
+ "schistcanyon": {
+  "color": "#8c5d45",
+  "accent": "#6c442d",
+  "contrast": 22.0,
+  "metallic": 0.0,
+  "roughness": 0.687
  },
- "undercroftcryo": {
-  "accent": "#736b5b",
-  "color": "#655d50",
-  "contrast": 47.5,
-  "metallic": 0.233,
-  "roughness": 0.419
+ "schistcobalt": {
+  "color": "#4a5261",
+  "accent": "#4c5f65",
+  "contrast": 27.7,
+  "metallic": 0.0,
+  "roughness": 0.788
  },
- "undercroftforge": {
-  "accent": "#ba9224",
-  "color": "#6f5725",
-  "contrast": 38.2,
-  "metallic": 0.133,
-  "roughness": 0.477
+ "schistglacial": {
+  "color": "#9aacb1",
+  "accent": "#9ba8a7",
+  "contrast": 24.35,
+  "metallic": 0.0,
+  "roughness": 0.73
  },
- "undercroftwarden": {
-  "accent": "#494734",
-  "color": "#595848",
-  "contrast": 44.9,
-  "metallic": 0.237,
-  "roughness": 0.486
+ "schistlunar": {
+  "color": "#a6a399",
+  "accent": "#817c74",
+  "contrast": 20.24,
+  "metallic": 0.0,
+  "roughness": 0.759
+ },
+ "screecobalt": {
+  "color": "#525867",
+  "accent": "#666c6b",
+  "contrast": 21.86,
+  "metallic": 0.0,
+  "roughness": 0.765
+ },
+ "screeglacial": {
+  "color": "#a7b9be",
+  "accent": "#9fa6a4",
+  "contrast": 26.97,
+  "metallic": 0.0,
+  "roughness": 0.697
+ },
+ "screeobsidian": {
+  "color": "#3d3c40",
+  "accent": "#3c3b39",
+  "contrast": 18.73,
+  "metallic": 0.0,
+  "roughness": 0.734
+ },
+ "screesulfur": {
+  "color": "#a39152",
+  "accent": "#ab9d55",
+  "contrast": 24.52,
+  "metallic": 0.0,
+  "roughness": 0.798
+ },
+ "shale": {
+  "color": "#333437",
+  "accent": "#303134",
+  "contrast": 25.59,
+  "metallic": 0.0,
+  "roughness": 0.608
+ },
+ "shelfc": {
+  "color": "#372c27",
+  "accent": "#8d9399",
+  "contrast": 19.47,
+  "metallic": 0.0,
+  "roughness": 0.644
+ },
+ "shelfd": {
+  "color": "#362821",
+  "accent": "#a36f4d",
+  "contrast": 18.18,
+  "metallic": 0.0,
+  "roughness": 0.646
+ },
+ "shelfn": {
+  "color": "#362a24",
+  "accent": "#724d38",
+  "contrast": 18.15,
+  "metallic": 0.0,
+  "roughness": 0.648
+ },
+ "shelfv": {
+  "color": "#2f2521",
+  "accent": "#543831",
+  "contrast": 17.17,
+  "metallic": 0.0,
+  "roughness": 0.647
+ },
+ "slagburnline": {
+  "color": "#4b4938",
+  "accent": "#1f292f",
+  "contrast": 22.99,
+  "metallic": 0.0,
+  "roughness": 0.835
+ },
+ "slagcanyon": {
+  "color": "#3b2820",
+  "accent": "#633421",
+  "contrast": 18.85,
+  "metallic": 0.0,
+  "roughness": 0.764
+ },
+ "slagcobalt": {
+  "color": "#2f2725",
+  "accent": "#484542",
+  "contrast": 16.25,
+  "metallic": 0.0,
+  "roughness": 0.865
+ },
+ "slagcrevasse": {
+  "color": "#8596a0",
+  "accent": "#5e6568",
+  "contrast": 26.59,
+  "metallic": 0.0,
+  "roughness": 0.326
+ },
+ "slagcrusher": {
+  "color": "#586162",
+  "accent": "#4f5b5d",
+  "contrast": 21.75,
+  "metallic": 0.0,
+  "roughness": 0.759
+ },
+ "slagfissures": {
+  "color": "#2f2826",
+  "accent": "#5c646c",
+  "contrast": 15.88,
+  "metallic": 0.0,
+  "roughness": 0.724
+ },
+ "slagglacial": {
+  "color": "#383331",
+  "accent": "#727d7b",
+  "contrast": 14.24,
+  "metallic": 0.0,
+  "roughness": 0.803
+ },
+ "slaggranitewall": {
+  "color": "#4b5151",
+  "accent": "#4a5152",
+  "contrast": 26.78,
+  "metallic": 0.0,
+  "roughness": 0.755
+ },
+ "slaggully": {
+  "color": "#424a49",
+  "accent": "#4d5756",
+  "contrast": 20.76,
+  "metallic": 0.0,
+  "roughness": 0.777
+ },
+ "slaghummock": {
+  "color": "#555533",
+  "accent": "#50420e",
+  "contrast": 20.4,
+  "metallic": 0.0,
+  "roughness": 0.824
+ },
+ "slagmorainebed": {
+  "color": "#585e5e",
+  "accent": "#51595c",
+  "contrast": 20.69,
+  "metallic": 0.0,
+  "roughness": 0.763
+ },
+ "slagpeatland": {
+  "color": "#544b1e",
+  "accent": "#555116",
+  "contrast": 26.26,
+  "metallic": 0.0,
+  "roughness": 0.819
+ },
+ "slagripples": {
+  "color": "#52595b",
+  "accent": "#525c60",
+  "contrast": 20.27,
+  "metallic": 0.0,
+  "roughness": 0.622
+ },
+ "slagsaltpan": {
+  "color": "#4a5153",
+  "accent": "#495154",
+  "contrast": 17.09,
+  "metallic": 0.0,
+  "roughness": 0.665
+ },
+ "slagslope": {
+  "color": "#3c4b1f",
+  "accent": "#3b4921",
+  "contrast": 25.38,
+  "metallic": 0.0,
+  "roughness": 0.833
+ },
+ "slagsulfur": {
+  "color": "#372c22",
+  "accent": "#7d734b",
+  "contrast": 15.09,
+  "metallic": 0.0,
+  "roughness": 0.834
+ },
+ "slagsylvan": {
+  "color": "#3b453d",
+  "accent": "#354651",
+  "contrast": 24.17,
+  "metallic": 0.0,
+  "roughness": 0.852
+ },
+ "slagtolbachik": {
+  "color": "#312823",
+  "accent": "#505958",
+  "contrast": 18.52,
+  "metallic": 0.0,
+  "roughness": 0.778
+ },
+ "soilglacial": {
+  "color": "#a0b3ba",
+  "accent": "#a7b0ae",
+  "contrast": 25.88,
+  "metallic": 0.0,
+  "roughness": 0.735
+ },
+ "soillunar": {
+  "color": "#b7b3a9",
+  "accent": "#99948d",
+  "contrast": 24.69,
+  "metallic": 0.0,
+  "roughness": 0.808
+ },
+ "soilobsidian": {
+  "color": "#524f4f",
+  "accent": "#635c55",
+  "contrast": 21.29,
+  "metallic": 0.0,
+  "roughness": 0.772
+ },
+ "soilsulfur": {
+  "color": "#9f8a5c",
+  "accent": "#9f8d71",
+  "contrast": 23.16,
+  "metallic": 0.0,
+  "roughness": 0.834
+ },
+ "strata": {
+  "color": "#89503c",
+  "accent": "#8d513a",
+  "contrast": 24.84,
+  "metallic": 0.0,
+  "roughness": 0.749
+ },
+ "stratawallcanyon": {
+  "color": "#965739",
+  "accent": "#a15d33",
+  "contrast": 28.08,
+  "metallic": 0.0,
+  "roughness": 0.716
+ },
+ "stratawallcobalt": {
+  "color": "#50515b",
+  "accent": "#847766",
+  "contrast": 30.92,
+  "metallic": 0.0,
+  "roughness": 0.748
+ },
+ "stratawallglacial": {
+  "color": "#9aabb0",
+  "accent": "#aab5b2",
+  "contrast": 26.57,
+  "metallic": 0.0,
+  "roughness": 0.675
+ },
+ "stratawalllunar": {
+  "color": "#9f9c93",
+  "accent": "#7b7771",
+  "contrast": 21.46,
+  "metallic": 0.0,
+  "roughness": 0.777
+ },
+ "trackedc": {
+  "color": "#848787",
+  "accent": "#9ca0a3",
+  "contrast": 25.9,
+  "metallic": 0.0,
+  "roughness": 0.646
+ },
+ "trackedd": {
+  "color": "#af7b55",
+  "accent": "#9e6a44",
+  "contrast": 22.35,
+  "metallic": 0.0,
+  "roughness": 0.648
+ },
+ "trackedn": {
+  "color": "#90775a",
+  "accent": "#927553",
+  "contrast": 21.96,
+  "metallic": 0.0,
+  "roughness": 0.644
+ },
+ "trackedv": {
+  "color": "#494340",
+  "accent": "#564030",
+  "contrast": 19.51,
+  "metallic": 0.0,
+  "roughness": 0.647
+ },
+ "trailc": {
+  "color": "#6a635d",
+  "accent": "#5b4d42",
+  "contrast": 20.92,
+  "metallic": 0.0,
+  "roughness": 0.738
+ },
+ "traild": {
+  "color": "#a67653",
+  "accent": "#a27451",
+  "contrast": 22.97,
+  "metallic": 0.0,
+  "roughness": 0.737
+ },
+ "trailn": {
+  "color": "#7a654d",
+  "accent": "#735a40",
+  "contrast": 20.72,
+  "metallic": 0.0,
+  "roughness": 0.735
+ },
+ "trailv": {
+  "color": "#4a3b31",
+  "accent": "#5c3c26",
+  "contrast": 18.61,
+  "metallic": 0.0,
+  "roughness": 0.736
+ },
+ "tundra": {
+  "color": "#808a72",
+  "accent": "#aca88b",
+  "contrast": 27.18,
+  "metallic": 0.0,
+  "roughness": 0.733
  },
  "veinsc": {
+  "color": "#8b9ba6",
   "accent": "#41474e",
-  "color": "#4f555b",
-  "contrast": 36.3,
+  "contrast": 30.23,
   "metallic": 0.0,
-  "roughness": 0.35
+  "roughness": 0.237
  },
  "veinsd": {
+  "color": "#91989c",
   "accent": "#93694c",
-  "color": "#514944",
-  "contrast": 22.2,
+  "contrast": 29.65,
   "metallic": 0.0,
-  "roughness": 0.33
+  "roughness": 0.24
  },
  "veinsn": {
+  "color": "#8c989e",
   "accent": "#6e5744",
-  "color": "#575652",
-  "contrast": 27.3,
+  "contrast": 28.51,
   "metallic": 0.0,
-  "roughness": 0.4
+  "roughness": 0.236
  },
  "veinsv": {
+  "color": "#829099",
   "accent": "#37393d",
-  "color": "#3c3a3c",
-  "contrast": 18.9,
+  "contrast": 33.18,
   "metallic": 0.0,
-  "roughness": 0.34
- },
- "ventstackcryo": {
-  "accent": "#a09782",
-  "color": "#857d6d",
-  "contrast": 50.1,
-  "metallic": 0.281,
-  "roughness": 0.412
- },
- "ventstackforge": {
-  "accent": "#b0810b",
-  "color": "#7c5912",
-  "contrast": 29.7,
-  "metallic": 0.107,
-  "roughness": 0.479
- },
- "ventstackwarden": {
-  "accent": "#333318",
-  "color": "#424131",
-  "contrast": 41.3,
-  "metallic": 0.177,
-  "roughness": 0.501
- },
- "warpaintc": {
-  "accent": "#474a34",
-  "color": "#444835",
-  "contrast": 18.9,
-  "metallic": 0.116,
-  "roughness": 0.489
- },
- "warpaintd": {
-  "accent": "#4b4f3b",
-  "color": "#3f4230",
-  "contrast": 9.8,
-  "metallic": 0.09,
-  "roughness": 0.5
- },
- "warpaintn": {
-  "accent": "#736542",
-  "color": "#4b4630",
-  "contrast": 21.1,
-  "metallic": 0.102,
-  "roughness": 0.52
- },
- "warpaintv": {
-  "accent": "#3e3720",
-  "color": "#3a3a27",
-  "contrast": 17.1,
-  "metallic": 0.111,
-  "roughness": 0.49
- },
- "washc": {
-  "accent": "#c5cacf",
-  "color": "#656a6e",
-  "contrast": 77.6,
-  "metallic": 0.563,
-  "roughness": 0.436
- },
- "washd": {
-  "accent": "#0f1314",
-  "color": "#1a1d1e",
-  "contrast": 27.3,
-  "metallic": 0.273,
-  "roughness": 0.439
- },
- "washn": {
-  "accent": "#655942",
-  "color": "#69675f",
-  "contrast": 60.6,
-  "metallic": 0.505,
-  "roughness": 0.461
+  "roughness": 0.238
  },
  "washoutc": {
+  "color": "#787a7a",
   "accent": "#4e5a61",
-  "color": "#767776",
-  "contrast": 22.6,
+  "contrast": 22.33,
   "metallic": 0.0,
-  "roughness": 0.67
+  "roughness": 0.737
  },
  "washoutd": {
+  "color": "#a87752",
   "accent": "#9f6f4c",
-  "color": "#9f7250",
-  "contrast": 9.8,
+  "contrast": 22.92,
   "metallic": 0.0,
-  "roughness": 0.7
+  "roughness": 0.736
  },
  "washoutn": {
+  "color": "#8b7556",
   "accent": "#886a47",
-  "color": "#806d51",
-  "contrast": 18.5,
+  "contrast": 21.42,
   "metallic": 0.0,
-  "roughness": 0.7
+  "roughness": 0.737
  },
  "washoutv": {
+  "color": "#504741",
   "accent": "#57483c",
-  "color": "#4d4540",
-  "contrast": 12.3,
+  "contrast": 19.86,
   "metallic": 0.0,
-  "roughness": 0.65
- },
- "washv": {
-  "accent": "#2a2621",
-  "color": "#212220",
-  "contrast": 35.4,
-  "metallic": 0.262,
-  "roughness": 0.444
- },
- "weavecrimson": {
-  "accent": "#a45c45",
-  "color": "#4f332b",
-  "contrast": 26.2,
-  "metallic": 0.05,
-  "roughness": 0.29
- },
- "weavemarine": {
-  "accent": "#0a5055",
-  "color": "#254a51",
-  "contrast": 37.9,
-  "metallic": 0.05,
-  "roughness": 0.3
- },
- "weavesolar": {
-  "accent": "#927f4d",
-  "color": "#5b5034",
-  "contrast": 42.3,
-  "metallic": 0.04,
-  "roughness": 0.36
- },
- "weavestealth": {
-  "accent": "#756f65",
-  "color": "#656057",
-  "contrast": 21.7,
-  "metallic": 0.03,
-  "roughness": 0.34
- },
- "weldcopper": {
-  "accent": "#fcad74",
-  "color": "#a38262",
-  "contrast": 70.7,
-  "metallic": 0.633,
-  "roughness": 0.527
- },
- "weldgunmetal": {
-  "accent": "#8e9faf",
-  "color": "#4d555c",
-  "contrast": 41.7,
-  "metallic": 0.561,
-  "roughness": 0.471
- },
- "weldnickel": {
-  "accent": "#e0e4e7",
-  "color": "#c1c4c5",
-  "contrast": 39.1,
-  "metallic": 0.921,
-  "roughness": 0.433
- },
- "weldsteel": {
-  "accent": "#5b3a18",
-  "color": "#8b8174",
-  "contrast": 68.8,
-  "metallic": 0.534,
-  "roughness": 0.499
+  "roughness": 0.737
  },
  "wick": {
+  "color": "#353332",
   "accent": "#3b3835",
-  "color": "#302e2d",
-  "contrast": 12.2,
+  "contrast": 17.4,
   "metallic": 0.0,
-  "roughness": 0.6
+  "roughness": 0.758
  },
- "wreckfield": {
-  "accent": "#863f04",
-  "color": "#684522",
-  "contrast": 14.6,
-  "metallic": 0.044,
-  "roughness": 0.67
+ "chalkcrosstie": {
+  "color": "#87837b",
+  "accent": "#847c72",
+  "contrast": 22.82,
+  "metallic": 0.0,
+  "roughness": 0.753
  },
- "wreckmarine": {
-  "accent": "#813c0a",
-  "color": "#5b4631",
-  "contrast": 14.2,
-  "metallic": 0.063,
-  "roughness": 0.63
+ "chalkfibreboard": {
+  "color": "#8e887e",
+  "accent": "#9f988b",
+  "contrast": 24.59,
+  "metallic": 0.0,
+  "roughness": 0.822
  },
- "wreckrail": {
-  "accent": "#c17100",
-  "color": "#8d470c",
-  "contrast": 24.3,
-  "metallic": 0.03,
-  "roughness": 0.71
+ "chalktimbermill": {
+  "color": "#959086",
+  "accent": "#aaa498",
+  "contrast": 18.82,
+  "metallic": 0.0,
+  "roughness": 0.78
  },
- "wreckstorm": {
-  "accent": "#652c0f",
-  "color": "#483227",
-  "contrast": 13.9,
-  "metallic": 0.06,
-  "roughness": 0.69
+ "cindercrosstie": {
+  "color": "#443a29",
+  "accent": "#5d5136",
+  "contrast": 24.31,
+  "metallic": 0.0,
+  "roughness": 0.762
  },
- "zincwash": {
-  "accent": "#d0d7dc",
-  "color": "#c5cbcf",
-  "contrast": 19.4,
-  "metallic": 0.972,
-  "roughness": 0.427
+ "cinderfibreboard": {
+  "color": "#443c2c",
+  "accent": "#67593d",
+  "contrast": 24.23,
+  "metallic": 0.0,
+  "roughness": 0.819
+ },
+ "cindertimbermill": {
+  "color": "#4a412f",
+  "accent": "#806e4d",
+  "contrast": 24.0,
+  "metallic": 0.0,
+  "roughness": 0.766
+ },
+ "freight": {
+  "color": "#817f7c",
+  "accent": "#82817d",
+  "contrast": 23.15,
+  "metallic": 0.0,
+  "roughness": 0.68
+ },
+ "oiled": {
+  "color": "#7c482d",
+  "accent": "#6f4927",
+  "contrast": 19.67,
+  "metallic": 0.0,
+  "roughness": 0.447
+ },
+ "palletash": {
+  "color": "#83807b",
+  "accent": "#7a756e",
+  "contrast": 21.34,
+  "metallic": 0.0,
+  "roughness": 0.689
+ },
+ "palletcedar": {
+  "color": "#995935",
+  "accent": "#9e5d36",
+  "contrast": 21.32,
+  "metallic": 0.0,
+  "roughness": 0.721
+ },
+ "palletpitch": {
+  "color": "#291c16",
+  "accent": "#3c322a",
+  "contrast": 19.34,
+  "metallic": 0.0,
+  "roughness": 0.647
+ },
+ "palletwalnut": {
+  "color": "#5a331c",
+  "accent": "#614128",
+  "contrast": 22.11,
+  "metallic": 0.0,
+  "roughness": 0.752
+ },
+ "rafters": {
+  "color": "#1b1a1a",
+  "accent": "#2a2725",
+  "contrast": 19.63,
+  "metallic": 0.0,
+  "roughness": 0.753
+ },
+ "slagcrosstie": {
+  "color": "#4f321a",
+  "accent": "#824f1c",
+  "contrast": 22.71,
+  "metallic": 0.0,
+  "roughness": 0.766
+ },
+ "slagfibreboard": {
+  "color": "#583d23",
+  "accent": "#926b3c",
+  "contrast": 24.93,
+  "metallic": 0.0,
+  "roughness": 0.823
+ },
+ "slagtimbermill": {
+  "color": "#4a2c16",
+  "accent": "#915a22",
+  "contrast": 20.02,
+  "metallic": 0.0,
+  "roughness": 0.779
  }
 }

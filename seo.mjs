@@ -26,7 +26,7 @@ function meta(title,description,path,schema){
 }
 export function buildPages(items){
  const title=items.length+' Free PBR Materials for Unreal Engine & Blender'
- const desc='Preview tileable textures in 3D, adjust roughness and displacement, and export PBR maps for Unreal Engine, Blender and glTF. Free under the MIT license.'
+ const desc='Preview 1K, 2K and 4K procedural textures in 3D, adjust roughness and displacement, and export PBR maps for Unreal Engine, Blender and glTF. Free under the MIT license.'
  const markup=meta(title,desc,'/',{'@type':'Dataset',creator:{'@type':'Person',name:'Cory Simmons',url:'https://corysimmons.com/'},license:base+'/LICENSE.txt',isAccessibleForFree:true,distribution:{'@type':'DataDownload',contentUrl:base+'/api/v1/catalog.json',encodingFormat:'application/json'}})
  writeFileSync('public/index.html',readFileSync('index.html','utf8').replace('<!--metadata-->',markup))
  const urls=['/']
@@ -38,7 +38,7 @@ export function buildPages(items){
   const title=group.length+' Free '+label+' PBR Materials'
   const tags=meta(title,info,path,{'@type':'CollectionPage',isAccessibleForFree:true})
   const nav=Object.entries(categories).map(([id,[name]])=>'<a href="'+link(id)+'"'+(k===id?' aria-current="page"':'')+'>'+name+'</a>').join('')
-  const cards=group.map(m=>'<a href="/?m='+m.id+'"><img loading="lazy" width="240" height="240" src="/maps/'+m.id+'/tile.webp" alt="'+html(m.name)+' material on a 3D cube"><b>'+html(m.name)+'</b><small>'+m.size+' m per tile &middot; '+m.res+' px</small></a>').join('')
+  const cards=group.map(m=>'<a href="/?m='+m.id+'"><img loading="lazy" width="240" height="240" src="/maps/'+m.id+'/tile.webp" alt="'+html(m.name)+' material swatch"><b>'+html(m.name)+'</b><small>'+m.size+' m per tile &middot; 1K / 2K / 4K</small></a>').join('')
   mkdirSync('public'+path,{recursive:true})
   writeFileSync('public'+path+'index.html','<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'+tags+
    '<link rel="stylesheet" href="/catalog.css"><link rel="icon" href="/mark.svg"></head><body><header><a href="/"><img width="32" height="32" src="/mark.svg" alt=""> PBR Surface Library</a><a href="'+repo+'/releases/latest">Bulk downloads ↗</a></header><main><h1>'+title+'</h1><p>'+info+

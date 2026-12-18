@@ -1,6 +1,6 @@
 import {installHelp} from './help.js'
 import {dimensions} from './dimensions.js'
-import {asset,mapPath} from './request.js'
+import {asset,mapPath,previewPath} from './request.js'
 import {createStage} from './stage.js'
 const $=id=>document.getElementById(id)
 const ico={
@@ -47,6 +47,9 @@ for(let shape of shapes){
 const hdrs={"studio_small_09":"Photo studio","industrial_sunset_02":"Factory yard","abandoned_factory_canteen_01":"Abandoned factory","kloofendal_48d_partly_cloudy_puresky":"Open sky","venice_sunset":"Canal sunset","moonlit_golf":"Moonlight","empty_workshop":"Machine shop","brown_photostudio_02":"Warm studio"}
 for(const [name,lbl] of Object.entries(hdrs))$('hdri').add(new Option(lbl,name))
 const q=new URLSearchParams(location.search)
+const sizes=[1024,2048,4096]
+let resolution=sizes.includes(+q.get('size'))?+q.get('size'):2048
+const sizeLabel=n=>n/1024+'K'
 let s={...defaults},current,seq=0,stage,request,compare=false
 // Keep edits only for the lifetime of this page. A shared URL seeds the
 // same per-material memory as a slider edit, including after a round trip.
@@ -81,7 +84,7 @@ try{stage=createStage($('viewport'))}catch(err){console.error(err);toast('3D nee
 function refresh(save=true){
  if(save&&current){
   remember()
-  if(location.search.includes('&'))history.replaceState(null,'','?m='+current.id)
+  if(location.search.includes('&'))history.replaceState(null,'','?m='+current.id+(resolution===2048?'':'&size='+resolution))
  }
  $('hdri').value=s.hdri;$('sky').checked=s.sky;$('sky').disabled=!s.hdri
  $('hdrcredit').hidden=!s.hdri;$('hdrcredit').href='https://polyhaven.com/a/'+s.hdri
@@ -109,6 +112,7 @@ const link=()=>{
  const u=new URL(location.origin+location.pathname)
  u.searchParams.set('m',current.id)
  u.searchParams.set('preset','1')
+ if(resolution!==2048)u.searchParams.set('size',resolution)
  for(let k of Object.keys(defaults))if(s[k]!== (current.defaults[k]??defaults[k]))u.searchParams.set(k,s[k])
  return u.href
 }
@@ -277,59 +281,106 @@ function showTiles(){
  updateNavigation()
  paintTiles()
 }
-async function select(m){
+function markSize(group,size){
+ for(const el of group.children)el.setAttribute('aria-pressed',+el.dataset.size===size)
+}
+for(const el of $('sizes').children){
+ const size=+el.dataset.size
+ el.onclick=()=>{
+   if(!current||resolution===size)return
+   resolution=size
+   select(current,true)
+ }
+ const option=el.cloneNode(true)
+ option.innerHTML='<b>'+sizeLabel(size)+'</b><small>'+size+' × '+size+'</small>'
+ option.onclick=()=>{$('resolution').value=size;format()}
+ $('exportSizes').append(option)
+}
+async function select(m,resizing=false){
  let index=++seq
  request?.abort();request=new AbortController()
  const initial=!current
- current=m;restore(m,initial);refresh(false)
+ current=m
+ if(!resizing)restore(m,initial)
+ const size=resolution
+ markSize($('sizes'),size)
+ refresh(false)
  $('title').textContent=$('short').textContent=m.name
  $('category').textContent=label(m.kind)
  chips('tags',m.tags)
- $('spec').innerHTML='<span>'+m.res+' px</span><span>'+m.size.toFixed(2)+' m</span><span>16-bit height</span>'
+ $('spec').innerHTML='<span>'+size+' px</span><span>'+m.size.toFixed(2)+' m</span><span>16-bit height</span>'
  if(!initial||new URLSearchParams(location.search).has('m'))document.title=m.name+' · Free '+label(m.kind)+' PBR Material'
  updateNavigation()
  revealSelection()
  $('loading').textContent='Loading '+m.name+'…';$('loading').hidden=false
  $('export').disabled=false
- if(!initial)history.replaceState(null,'','?m='+m.id)
+ if(!initial)history.replaceState(null,'',resizing?link():'?m='+m.id+(size===2048?'':'&size='+size))
  closeDrawers()
  try{
    if(!stage){$('loading').textContent='WebGL 2 unavailable. Open Export to download maps.';return}
    const signal=request.signal
-   const lite=matchMedia('(max-width: 810px), (pointer: coarse)').matches||navigator.connection?.saveData
-   const bits=await Promise.all(['albedo','normal','arm','height'].map(async channel=>{
-      let r=await asset(mapPath(m.id,channel,lite),signal)
-      if(!r.ok&&lite)r=await asset(mapPath(m.id,channel),signal)
-      if(!r.ok)throw Error('Missing '+channel)
-      return createImageBitmap(await r.blob(),{imageOrientation:'flipY',colorSpaceConversion:'none',premultiplyAlpha:'none'})
-   }))
-   if(index!==seq){bits.forEach(x=>x.close());return}
-   stage.install(bits);refresh(false);$('loading').hidden=true
+   async function show(level){
+     const bits=[]
+     let disposed=false
+     try{
+       await Promise.all(['albedo','normal','arm','height'].map(async (channel,i)=>{
+         const path=level===512||level===2048?previewPath(m.id,channel,level):mapPath(m.id,channel,level)
+         const r=await asset(path,signal)
+         if(!r.ok)throw Error('Missing '+channel)
+         const bit=await createImageBitmap(await r.blob(),{imageOrientation:'flipY',colorSpaceConversion:'none',premultiplyAlpha:'none'})
+         if(disposed||signal.aborted||bit.width!==level||bit.height!==level){bit.close();throw Error('Invalid texture size')}
+         bits[i]=bit
+       }))
+       if(index!==seq)return
+       stage.install(bits)
+       bits.length=0
+       refresh(false)
+     }finally{disposed=true;bits.forEach(bit=>bit.close())}
+   }
+   $('loading').classList.remove('progress')
+   if(!resizing)await show(512).catch(()=>{})
+   if(index!==seq)return
+   $('loading').classList.add('progress')
+   $('loading').textContent='Loading '+sizeLabel(size)+'…'
+   await show(size)
+   if(index===seq)$('loading').hidden=true
  }catch(error){
-   if(index===seq){$('loading').textContent='Could not load maps. Select the material again to retry.';console.error(error)}
+   if(index===seq){$('loading').classList.remove('progress');$('loading').textContent='Could not load maps. Select the material again to retry.';console.error(error)}
  }
 }
 function format(){
  let type=$('kind').value,raw=type==='original'
- $('resolution').disabled=raw
- if(raw)$('resolution').selectedIndex=0
- $('includes').textContent=raw?'Five original Tatami maps, including 16-bit height. No edits or metallic estimate.':
+ const size=+$('resolution').value
+ markSize($('exportSizes'),size)
+ $('what').textContent=current.name
+ $('sourceSize').textContent=current.inputMB[sizes.indexOf(size)]+' MB of source maps · '+sizeLabel(size)
+ $('includes').textContent=raw?'Unedited base color, OpenGL normal, packed ARM and 16-bit height. All four maps are lossless PNGs.':
  'Base color, '+(type==='gl'?'OpenGL':'DirectX')+' normal, 16-bit height and '+(type==='unreal'?'packed occlusion, roughness and metallic (ARM)':'separate occlusion, roughness and metallic maps')+'. Surface edits are baked into PNGs. Scale, tiling and preview settings are saved in settings.json.'
 }
-$('kind').onchange=format
+$('kind').onchange=$('resolution').onchange=format
 $('export').onclick=()=>{
- $('what').textContent=current.name+' · '+current.res+' × '+current.res
- $('resolution').replaceChildren(...[current.res,current.res/2,current.res/4].map(x=>new Option(x+' × '+x,x)))
+ $('resolution').value=resolution
  format();$('save').showModal()
 }
 $('download').onclick=()=>{
  const btn=$('download'), kind=$('kind').value,size=Number($('resolution').value),m=current
- btn.disabled=true;btn.textContent='Packing maps…'
+ btn.disabled=true;btn.textContent='Loading '+sizeLabel(size)+' maps…'
+ $('kind').disabled=true
+ for(const el of $('exportSizes').children)el.disabled=true
  const job=new Worker('/export.js',{type:'module'})
- function finish(msg){job.terminate();btn.disabled=false;btn.textContent='Download ZIP';if(msg)toast(msg)}
- job.onerror=e=>{finish('Export failed. Retry at a smaller size.');console.error(e)}
+ function finish(msg){
+   job.terminate()
+   btn.disabled=$('kind').disabled=false
+   for(const el of $('exportSizes').children)el.disabled=false
+   btn.textContent='Download ZIP'
+   $('save').onclose=null
+   if(msg)toast(msg)
+ }
+ $('save').onclose=()=>finish()
+ job.onerror=e=>{finish();$('sourceSize').textContent='Export failed. Retry or choose a smaller size.';console.error(e)}
  job.onmessage=({data})=>{
-   if(data.error)return finish(data.error)
+   if(data.packing){btn.textContent='Packing '+sizeLabel(size)+' maps…';return}
+   if(data.error){finish();$('sourceSize').textContent='Export failed. Retry or choose a smaller size.';return}
    const a=document.createElement('a')
    a.download=m.id+'-'+kind+'-'+size+'.zip'
    a.href=URL.createObjectURL(new Blob([data.bytes],{type:'application/zip'}))

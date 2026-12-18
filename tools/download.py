@@ -37,7 +37,7 @@ def install(archive,dest,viewer=False):
     with zipfile.ZipFile(archive) as z:
         for f in z.infolist():
             path=PurePosixPath(f.filename)
-            if path.parts[0]!='maps' and not viewer and f.filename not in ('LICENSE','NOTICE.md','MATERIALS.txt'): raise ValueError(f.filename)
+            if path.parts[0]!='maps' and not viewer and f.filename not in ('LICENSE','NOTICE.md','MATERIALS.txt','README.txt'): raise ValueError(f.filename)
             target=root.joinpath(*path.parts)
             if (path.is_absolute() or '..' in path.parts or '\\' in f.filename or ':' in f.filename or root not in target.resolve().parents):
                 raise ValueError(f.filename)

@@ -1,13 +1,13 @@
 {
   "name": "pbr-surface-library",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "Interactive surface library with editable PBR textures and browser exports",
   "scripts": {
     "test": "node test.mjs http://127.0.0.1:5341/ full",
     "build": "node build.mjs",
     "thumbnails": "node render-thumbnails.mjs",
-    "deploy": "npm run build && wrangler deploy",
-    "preview": "python3 -m http.server 5341 --bind 127.0.0.1 -d public"
+    "deploy": "PBR_REMOTE=1 npm run build && wrangler deploy",
+    "preview": "node tools/preview.mjs"
   },
   "keywords": [],
   "author": "",

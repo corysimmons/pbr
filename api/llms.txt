@@ -4,7 +4,7 @@ A free library of 667 tileable PBR materials. MIT license for original materials
 
 ## Find materials for a scene
 
-- Start with https://pbr.corysimmons.com/api/v1/index.json for all endpoints. All routes are public static GETs. No login or API key. No server-side search.
+- Start with https://pbr.corysimmons.com/api/v1/index.json for all endpoints. All routes support public GET requests. No login or API key. No server-side search.
 - Pick a collection key from armor, weapons, vehicles, bunkers, walls, floors, machinery, spacecraft, fabric, arctic, desert, temperate, volcanic.
 - Inspect a labeled contact sheet, e.g. https://pbr.corysimmons.com/api/v1/sheets/armor.jpg and get its ordered shortlist at https://pbr.corysimmons.com/api/v1/collections/armor.json
 - Fetch https://pbr.corysimmons.com/api/v1/catalog.json once and filter materials locally. Use id as the stable key. Replace REPLACE in templates with the id. Names are display labels. Colors, contrast, mean metallic and roughness are estimates, uses and keywords are suggestions. tileMeters is the estimated physical width of one repeat.
@@ -13,7 +13,7 @@ A free library of 667 tileable PBR materials. MIT license for original materials
 
 ## Rendering
 
-Base color is sRGB. Read the other maps as linear data. ARM packs ambient occlusion in red, roughness in green and metallic in blue. Read input.normal and input.flipX before using the normal. The 16-bit height map and other source maps do not include slider adjustments. Use the viewer's edited export for engine-specific maps. The cube's displacement depth depends on preview geometry. Treat it as a starting point. Do not overwrite game assets or change tiling automatically.
+The default maps object contains 2048 × 2048 PNGs. Choose mapsBySize["1024"], mapsBySize["2048"] or mapsBySize["4096"] for an explicit resolution. Base color is sRGB. Read the other maps as linear data. ARM packs ambient occlusion in red, roughness in green and metallic in blue. Read input.normal and input.flipX before using the normal. The 16-bit height map and other source maps do not include slider adjustments. Use the viewer's edited export for engine-specific maps. The cube's displacement depth depends on preview geometry. Treat it as a starting point. Do not overwrite game assets or change tiling automatically.
 
 ## Bulk downloads and self-hosting
 

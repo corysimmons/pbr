@@ -24,7 +24,7 @@ const samples={
  sky:['refinery',{hdri:'venice_sunset',env:1.1},false,true]
 }
 const bundle=await build({
- stdin:{contents:"export {createStage} from './stage.js';export {mapPath} from './request.js'",resolveDir:process.cwd()},
+ stdin:{contents:"export {createStage} from './stage.js';export {previewPath} from './request.js'",resolveDir:process.cwd()},
  bundle:true,write:false,format:'iife',globalName:'Preview'
 })
 const browser=await chromium.launch({args:['--enable-unsafe-swiftshader']})
@@ -33,7 +33,7 @@ try{
  const page=await browser.newPage({viewport:{width:960,height:600}})
  page.on('pageerror',error=>console.error(error.message))
  await page.route('**/sample.html',r=>r.fulfill({contentType:'text/html',body:'<canvas width="240" height="160" style="width:240px;height:160px"></canvas><div id="figure"></div><div id="scaleLabel"></div><div id="hdprogress"></div>'}))
- await page.goto('http://127.0.0.1:5341/sample.html')
+ await page.goto((process.env.SITE || 'http://127.0.0.1:5341/')+'sample.html')
  await page.addScriptTag({content:bundle.outputFiles[0].text})
  await page.evaluate(()=>{
    const canvas=document.querySelector('canvas')
@@ -53,7 +53,7 @@ try{
     rough:0,metal:0,ao:1,bump:1,depthScale:.024,relief:1,base:.5,tiles:1,scale:1,tint:'#ffffff',
     power:2.45,env:.72,ev:0,azimuth:-48,elevation:32,...overrides}
    const bits=await Promise.all(['albedo','normal','arm','height'].map(async channel=>{
-    const r=await fetch(Preview.mapPath(id,channel,true))
+    const r=await fetch(Preview.previewPath(id,channel,2048))
     if(!r.ok)throw Error(r.url)
     return createImageBitmap(await r.blob(),{imageOrientation:'flipY',colorSpaceConversion:'none',premultiplyAlpha:'none'})
    }))

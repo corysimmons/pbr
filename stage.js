@@ -1,5 +1,5 @@
 import {createReference} from './reference.js'
-import {asset,mapOptions} from './request.js'
+import {asset} from './request.js'
 import {HDRLoader} from 'three/addons/loaders/HDRLoader.js'
 import * as T from 'three'
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js'
@@ -175,8 +175,7 @@ export function createStage(canvas) {
     u.heights.value=height;u.packed.value=arm;u.details.value=normal;mat.needsUpdate=true;mesh.visible=true
  }
  function update(s,size,compare,id){
-    const maps=mapOptions[id]
-    shape(s.shape,!!maps?.fineCube)
+    shape(s.shape,true)
     reference.set(compare,s.shape,size)
     if(compare!==comparing){comparing=compare;center(true)}
     const repeat=s.tiles/s.scale
@@ -189,7 +188,7 @@ export function createStage(canvas) {
     const closedU=['Sphere','Cylinder','Torus'].includes(s.shape)
     u.seam.value.set(closedU&&Math.abs(across-Math.round(across))>1e-5?.018:1e-8,
       s.shape==='Torus'&&Math.abs(repeat-Math.round(repeat))>1e-5?.024:1e-8)
-    mat.color.set(s.tint);mat.aoMapIntensity=s.ao;mat.normalScale.set(maps?.flipX?-s.bump:s.bump,maps?.normalGL?s.bump:-s.bump)
+    mat.color.set(s.tint);mat.aoMapIntensity=s.ao;mat.normalScale.set(s.bump,s.bump)
     for(let k of ['base','rough','metal','bump','relief'])u[k].value=s[k]
     u.view.value=['render','albedo','normal','rough','metal','ao','height'].indexOf(s.channel)
     mat.displacementScale=s.depthScale

@@ -1,6 +1,5 @@
 import {buildPages} from './seo.mjs'
 import {buildApi} from './api/build.mjs'
-import {buildPaint} from './paint.mjs'
 import {existsSync as present, linkSync,unlinkSync,statSync} from 'node:fs'
 import {build} from 'esbuild'
 import {cpSync,copyFileSync,mkdirSync,existsSync,readFileSync,writeFileSync} from 'node:fs'
@@ -20,11 +19,26 @@ writeFileSync('public/licenses.txt',lic)
 cpSync('help','public/help',{recursive:true})
 cpSync('lighting','public/lighting',{recursive:true})
 const index=JSON.parse(readFileSync('maps/index.json','utf8'))
+const ranges=JSON.parse(readFileSync('ranges.json','utf8'))
 mkdirSync('public/maps',{recursive:true})
+const local=process.env.PBR_REMOTE!=='1'&&index.every(({id})=>present('maps/'+id+'/4k/height.png'))
+if(!local)console.log('Building with GitHub-hosted PNGs. Run npm run preview to serve the Worker locally.')
+
 for(const {id} of index){
  if(!/^[a-z0-9]+$/.test(id)) throw new Error('Invalid id')
  mkdirSync('public/maps/'+id,{recursive:true})
- for(let item of ['small_albedo.webp','small_arm.webp','small_height.webp','small_normal.webp','tile.webp','albedo.png','normal.png','height.png','arm.png','raw_roughness.png','raw_basecolor.png','raw_ao.png']){
+ const folder='maps/'+id+'/'
+ const names=['albedo','normal','arm','height']
+ const levels=['1k','2k','4k']
+ const previews=['tile.webp',...['small','view'].flatMap(p=>names.map(n=>p+'_'+n+'.webp'))]
+ const pngs=levels.flatMap(level=>names.map(n=>level+'/'+n+'.png'))
+ if(local)for(const level of levels)mkdirSync('public/'+folder+level,{recursive:true})
+ else for(const item of pngs){
+   // Drop generated hard links if switching an existing static build to Worker mode.
+   const dest='public/'+folder+item
+   if(present(dest))unlinkSync(dest)
+ }
+ for(const item of local?[...previews,...pngs]:previews){
   let base='maps/'+id+'/'+item
   let dest='public/'+base
   if(!present(base))throw Error('Missing '+base+'. Install the release packs with python3 tools/download.py first.')
@@ -35,7 +49,6 @@ for(const {id} of index){
   try{linkSync(base,dest)}catch{copyFileSync(base,dest)}
  }
 }
-buildPaint()
 const tags=JSON.parse(readFileSync('tags.json','utf8'))
 const presets=JSON.parse(readFileSync('presets.json','utf8'))
 const tileSizes=JSON.parse(readFileSync('tile-sizes.json','utf8'))
@@ -43,6 +56,11 @@ for(const material of index){
  material.size=Object.hasOwn(tileSizes,material.id)?tileSizes[material.id]:material.size
  if(!Number.isFinite(material.size)||material.size<=0)throw Error('Invalid tile width for '+material.id)
  material.tags=tags[material.id]??[material.kind]
+ const row=ranges[material.id]
+ material.inputMB=material.resolutions.map((_,i)=>{
+   const start=2+8*i
+   return +(row.slice(start,start+8).reduce((sum,n,j)=>j%2?sum:sum+n,0)/1e6).toFixed(1)
+ })
  if(presets[material.id]){
   material.defaults={...material.defaults,...presets[material.id]}
  }

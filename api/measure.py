@@ -5,7 +5,7 @@ import json,colorsys,hashlib
 from PIL import Image,ImageStat
 
 def measure(m):
-    folder=Path('public/maps')/m['id']
+    folder=Path('public/maps')/m['id']/'2k'
     opt=m['defaults']
     with Image.open(folder/'albedo.png') as img:
         rgb=img.convert('RGB')
@@ -20,7 +20,7 @@ def measure(m):
             return (max(c)-min(c))*min(count/400,1)
         _,accent=max(palette.getcolors(),key=strength)
         other=colors[3*accent:3*accent+3]
-    arm=folder/('paint_arm.png' if (folder/'paint_arm.png').exists() else 'arm.png')
+    arm=folder/'arm.png'
     with Image.open(arm) as im:
         def average(c,offset):
             hist=im.getchannel(c).histogram()

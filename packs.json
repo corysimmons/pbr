@@ -1,53 +1,93 @@
 {
-  "release": "v1.0.0",
+  "release": "v2.0.0",
   "packs": [
     {
-      "file": "pbr-carbon-01.zip",
       "kind": "carbon",
-      "bytes": 93893525,
-      "sha256": "55faa12224dea9d315c49d428bad5083aeb0ded4dae39b4c5bbfcb5926bcd4c2",
+      "file": "pbr-carbon-01.zip",
+      "bytes": 776806111,
+      "sha256": "93eb6d5b5c82d33a253959600b6678d82d4eaab36c0e7f307564f1f8e3ed81e4",
       "ids": [
         "brake",
         "chalkaeroshell",
         "cinderaeroshell",
         "core",
         "slagaeroshell",
-        "weavecrimson",
+        "weavecrimson"
+      ]
+    },
+    {
+      "kind": "carbon",
+      "file": "pbr-carbon-02.zip",
+      "bytes": 387656552,
+      "sha256": "89e4b76a4081e5ea37434d0e51e9cc8137eb636fd00b6e511386e11be9786f0f",
+      "ids": [
         "weavemarine",
         "weavesolar",
         "weavestealth"
       ]
     },
     {
-      "file": "pbr-cloth-01.zip",
       "kind": "cloth",
-      "bytes": 324963909,
-      "sha256": "db6ea4a91478b65e1db66efa7dc4fe57265e43fadb102fcf82d1da11319a75d3",
+      "file": "pbr-cloth-01.zip",
+      "bytes": 773249092,
+      "sha256": "f3313e71b11b823fef12369ac01cde79e4a73b9da334e79ead8e78f7b7f12d66",
       "ids": [
         "baffleflame",
         "bafflenight",
         "baffleolive",
         "bafflesand",
         "canvasflame",
-        "canvasnight",
+        "canvasnight"
+      ]
+    },
+    {
+      "kind": "cloth",
+      "file": "pbr-cloth-02.zip",
+      "bytes": 786356764,
+      "sha256": "da194cd418ee4924600186ea552f9ef5bb8f3bbd62659eb44deca80d3cca6ec0",
+      "ids": [
         "canvasolive",
         "canvassand",
         "chalkfieldpack",
         "chalkfiltersock",
         "chalkropeway",
-        "cinderfieldpack",
+        "cinderfieldpack"
+      ]
+    },
+    {
+      "kind": "cloth",
+      "file": "pbr-cloth-03.zip",
+      "bytes": 789973637,
+      "sha256": "64e211aec62563c70ad34113e75d4f56639cff586f116b115534c87832dcfab9",
+      "ids": [
         "cinderfiltersock",
         "cinderropeway",
         "corsair",
         "fireline",
         "kevlar",
-        "mantle",
+        "mantle"
+      ]
+    },
+    {
+      "kind": "cloth",
+      "file": "pbr-cloth-04.zip",
+      "bytes": 772473433,
+      "sha256": "f1bab2a475d661a8a408b8b4dc75e7b2dc71d2e8afd249a6a244c8cfabbe7700",
+      "ids": [
         "nylon",
         "nylonsflame",
         "nylonsnight",
         "nylonsolive",
         "nylonssand",
-        "oilskin",
+        "oilskin"
+      ]
+    },
+    {
+      "kind": "cloth",
+      "file": "pbr-cloth-05.zip",
+      "bytes": 538286169,
+      "sha256": "cc640e56abdae9becab28ef255f258ff6b8ddcc599a6f27ac53dd2e0be2d44cd",
+      "ids": [
         "quilt",
         "slagfieldpack",
         "slagfiltersock",
@@ -55,41 +95,81 @@
       ]
     },
     {
-      "file": "pbr-concrete-01.zip",
       "kind": "concrete",
-      "bytes": 380509324,
-      "sha256": "730d3b1f4c9dd20342bd1622d36db81385a136c1de0ba18d70b0156ecf6d6284",
+      "file": "pbr-concrete-01.zip",
+      "bytes": 843483561,
+      "sha256": "77156f8a26bbba3fc0704cad1d760f6644634810d02b4d3e7b22479b9e01af1c",
       "ids": [
         "abutment",
         "ashcrete",
         "blastcoal",
         "blastpolar",
         "blastquarry",
-        "blastrust",
+        "blastrust"
+      ]
+    },
+    {
+      "kind": "concrete",
+      "file": "pbr-concrete-02.zip",
+      "bytes": 839698970,
+      "sha256": "eb02223491c013e190f05a04cd53f88906ee59e2a2c6fa6ad06fa24adcc9d12d",
+      "ids": [
         "breach",
         "chalkoilpit",
         "chalkpylon",
         "chalkshelling",
         "chalksluicebay",
-        "cinder",
+        "cinder"
+      ]
+    },
+    {
+      "kind": "concrete",
+      "file": "pbr-concrete-03.zip",
+      "bytes": 835420452,
+      "sha256": "879cdbec3de0c3569a2cf3733301a8652bff7ddb97b8edfa1df0d497b504fbeb",
+      "ids": [
         "cinderoilpit",
         "cinderpylon",
         "cindershelling",
         "cindersluicebay",
         "cleatc",
-        "cleatd",
+        "cleatd"
+      ]
+    },
+    {
+      "kind": "concrete",
+      "file": "pbr-concrete-04.zip",
+      "bytes": 846800631,
+      "sha256": "597e918470b2ad52a11f479d77c20819d53ec1010cfcbfee4f4b71046f7044e6",
+      "ids": [
         "cleatn",
         "cleatv",
         "coredust",
         "embers",
         "slabcoal",
-        "slabquarry",
+        "slabquarry"
+      ]
+    },
+    {
+      "kind": "concrete",
+      "file": "pbr-concrete-05.zip",
+      "bytes": 860679640,
+      "sha256": "e528c259af045c37005e3934499d630b30dc7fa7c2873c32cd3bf74fbee6b505",
+      "ids": [
         "slabrust",
         "slagoilpit",
         "slagpylon",
         "slagshelling",
         "slagsluicebay",
-        "slipway",
+        "slipway"
+      ]
+    },
+    {
+      "kind": "concrete",
+      "file": "pbr-concrete-06.zip",
+      "bytes": 860517205,
+      "sha256": "ec2e9f9f1c29fae4c082eeb919048a2508e0e60534e8632895f5db0f416afa35",
+      "ids": [
         "tarmaccoal",
         "tarmacpolar",
         "tarmacquarry",
@@ -99,27 +179,35 @@
       ]
     },
     {
-      "file": "pbr-concrete-02.zip",
       "kind": "concrete",
-      "bytes": 13276963,
-      "sha256": "efdb1787ed39c12b77861ed9a445ce42637a72f2ec6b8a67a3b7a2c8cd682acd",
+      "file": "pbr-concrete-07.zip",
+      "bytes": 284602267,
+      "sha256": "4a5a2eec5f1e99041003f3df26588049c1137dfd6d8a6d9f4848fcf04d59886b",
       "ids": [
         "terrazzoquarry",
         "terrazzorust"
       ]
     },
     {
-      "file": "pbr-leather-01.zip",
       "kind": "leather",
-      "bytes": 93792106,
-      "sha256": "2e7c7a89d81e19be9d3eb9a19627b77288edfebb30f0c692febad4b0827eec4c",
+      "file": "pbr-leather-01.zip",
+      "bytes": 831390845,
+      "sha256": "ba5f972b3555c967be8da9e12c043b7779ca3a12bc07cbd317e94d0441e32d80",
       "ids": [
         "chalkforeman",
         "cinderforeman",
         "scout",
         "shred",
         "skinarmy",
-        "skincargo",
+        "skincargo"
+      ]
+    },
+    {
+      "kind": "leather",
+      "file": "pbr-leather-02.zip",
+      "bytes": 564261556,
+      "sha256": "91093d9ac76b2745576043d2b17415cfb7ac8bd99df1d68d93d7796088d4e40c",
+      "ids": [
         "skingraphite",
         "skinport",
         "slagforeman",
@@ -127,41 +215,81 @@
       ]
     },
     {
-      "file": "pbr-metal-01.zip",
       "kind": "metal",
-      "bytes": 496371587,
-      "sha256": "324ac9cae906e22d7dbfb9da7010adc64fe11ff0674ee1a7f86b3e8abe4352d9",
+      "file": "pbr-metal-01.zip",
+      "bytes": 885956533,
+      "sha256": "a4760f95944f51509277239f842509b81f7d5e519f9dd22c370e04a716e71f6c",
       "ids": [
         "ablativecarbon",
         "ablativediver",
         "bore",
         "brass",
         "breakerboxcarbon",
-        "breakerboxdiver",
+        "breakerboxdiver"
+      ]
+    },
+    {
+      "kind": "metal",
+      "file": "pbr-metal-02.zip",
+      "bytes": 903518510,
+      "sha256": "c9a046f978e6e26e013b1ea5d673822903dac4b9c90261493b1ffd2b8a8239de",
+      "ids": [
         "carbide",
         "carbonbathc",
         "carbonbathd",
         "carbonbathn",
         "carbonbathv",
-        "cast",
+        "cast"
+      ]
+    },
+    {
+      "kind": "metal",
+      "file": "pbr-metal-03.zip",
+      "bytes": 888232430,
+      "sha256": "98cafd41df20e2422f171e89d6a9007e7946415535d17e7e3474ab4611f8d42a",
+      "ids": [
         "catwalk",
         "chainc",
         "chaind",
         "chainn",
         "chainv",
-        "chalkbabbitt",
+        "chalkbabbitt"
+      ]
+    },
+    {
+      "kind": "metal",
+      "file": "pbr-metal-04.zip",
+      "bytes": 866603456,
+      "sha256": "1503022ae91f6d3192d8ca54c346bc5490b1e5d1d0c9a3c1a4c0f2029dddb732",
+      "ids": [
         "chalkcoldroll",
         "chalkferrule",
         "chalkgravdock",
         "chalklamina",
         "chalklattice",
-        "chalkmagdeck",
+        "chalkmagdeck"
+      ]
+    },
+    {
+      "kind": "metal",
+      "file": "pbr-metal-05.zip",
+      "bytes": 879382871,
+      "sha256": "42d3363a589ecc8285dea2e354749ecc2b339739694ebcacd052e25e5ec34bb5",
+      "ids": [
         "chalkmilled",
         "chalkplume",
         "chalkprowl",
         "chalkscavenge",
         "chalkspline",
-        "chalkthroat",
+        "chalkthroat"
+      ]
+    },
+    {
+      "kind": "metal",
+      "file": "pbr-metal-06.zip",
+      "bytes": 872766917,
+      "sha256": "6bf7ca1d48ceffba0fbd4236be09f524f86a899b46a9639d28b4c8b685b221d0",
+      "ids": [
         "chalkwireloom",
         "cinderbabbitt",
         "cindercoldroll",
@@ -171,41 +299,81 @@
       ]
     },
     {
-      "file": "pbr-metal-02.zip",
       "kind": "metal",
-      "bytes": 411068575,
-      "sha256": "2a4b56c744700e1ae90d41da0185389c9819a99889e817b0876c560a2490b89b",
+      "file": "pbr-metal-07.zip",
+      "bytes": 876798962,
+      "sha256": "7775a3f15b8df56f7188119ae3331b05f32b942ae55bbe58055e1b71d8f3fa19",
       "ids": [
         "cinderlattice",
         "cindermagdeck",
         "cindermilled",
         "cinderplume",
         "cinderprowl",
-        "cinderscavenge",
+        "cinderscavenge"
+      ]
+    },
+    {
+      "kind": "metal",
+      "file": "pbr-metal-08.zip",
+      "bytes": 882387390,
+      "sha256": "8ea50dd50b9ca8e40cd02b9187fa0d786cba2c54ea86b4bb98f68c13f218f704",
+      "ids": [
         "cinderspline",
         "cinderthroat",
         "cinderwireloom",
         "colliderbronze",
         "collidercopper",
-        "collidergunmetal",
+        "collidergunmetal"
+      ]
+    },
+    {
+      "kind": "metal",
+      "file": "pbr-metal-09.zip",
+      "bytes": 879580504,
+      "sha256": "ca94cb5016ee46e7170d9d2601d9017d1af438855554a85e1e14b51436cbd949",
+      "ids": [
         "collidernickel",
         "comb",
         "cowlcarbon",
         "cowldiver",
         "cruisercarbon",
-        "cruiserdiver",
+        "cruiserdiver"
+      ]
+    },
+    {
+      "kind": "metal",
+      "file": "pbr-metal-10.zip",
+      "bytes": 881085484,
+      "sha256": "881d72a5b51d8494c00e596474bc384b0bcf82faafade360f1710087d56c8ba5",
+      "ids": [
         "crushcopper",
         "crushgunmetal",
         "crushsteel",
         "crushtitanium",
         "curtain",
-        "deepdeckcarbon",
+        "deepdeckcarbon"
+      ]
+    },
+    {
+      "kind": "metal",
+      "file": "pbr-metal-11.zip",
+      "bytes": 879954618,
+      "sha256": "e0e291d45c3cd63367af9064d0927e250a726ae9445a0e4989265e3cd320d088",
+      "ids": [
         "deepdeckdiver",
         "diecastcarbon",
         "diecastdiver",
         "distill",
         "extrusioncopper",
-        "extrusiongunmetal",
+        "extrusiongunmetal"
+      ]
+    },
+    {
+      "kind": "metal",
+      "file": "pbr-metal-12.zip",
+      "bytes": 883045888,
+      "sha256": "77f480c1d723eb68960ff437db4757b95d175346f049f42393e884b51da6bcdd",
+      "ids": [
         "extrusionnickel",
         "extrusionsteel",
         "feeder",
@@ -215,41 +383,81 @@
       ]
     },
     {
-      "file": "pbr-metal-03.zip",
       "kind": "metal",
-      "bytes": 311782419,
-      "sha256": "fc91496d3df4c1c51eec9f2d0dd2f13350de6f2cc47aeb1fd2f0ae762557aaa1",
+      "file": "pbr-metal-13.zip",
+      "bytes": 908096229,
+      "sha256": "bc79a733de0ab345007957fc308d0aab1514301e806115a49231c14a0ad845c2",
       "ids": [
         "gunwellcarbon",
         "gunwelldiver",
         "hammerbronze",
         "hammernickel",
         "hammersteel",
-        "hammertitanium",
+        "hammertitanium"
+      ]
+    },
+    {
+      "kind": "metal",
+      "file": "pbr-metal-14.zip",
+      "bytes": 880620001,
+      "sha256": "61e51435567a0187f17584310d892459ea71a8a322c2c45383fa2cf0468f774b",
+      "ids": [
         "hull",
         "igloocarbon",
         "igloodiver",
         "instrumentcarbon",
         "instrumentdiver",
-        "isotope",
+        "isotope"
+      ]
+    },
+    {
+      "kind": "metal",
+      "file": "pbr-metal-15.zip",
+      "bytes": 885421480,
+      "sha256": "447e0dfe8e9fdce4f5e39b71e0dc450068e9de01dd118bf75912b499f53a34b7",
+      "ids": [
         "kiln",
         "magnesium",
         "milspeccarbon",
         "milspecdiver",
         "minercarbon",
-        "minerdiver",
+        "minerdiver"
+      ]
+    },
+    {
+      "kind": "metal",
+      "file": "pbr-metal-16.zip",
+      "bytes": 916908898,
+      "sha256": "c7d5da8fc6d65de13e9d3deac3570376d6b9592633d02e1d01a91cfec4307a68",
+      "ids": [
         "oxidant",
         "oxideveil",
         "patchbay",
         "patinabronze",
         "patinacopper",
-        "patinasteel",
+        "patinasteel"
+      ]
+    },
+    {
+      "kind": "metal",
+      "file": "pbr-metal-17.zip",
+      "bytes": 884341651,
+      "sha256": "94867bdcedb9ffca1e5e65d8e6aa2d41e9db74156be5a40ab14e4eaafdf805ec",
+      "ids": [
         "patinatitanium",
         "pipeworkcarbon",
         "pipeworkdiver",
         "plateletcarbon",
         "plateletdiver",
-        "pottingcarbon",
+        "pottingcarbon"
+      ]
+    },
+    {
+      "kind": "metal",
+      "file": "pbr-metal-18.zip",
+      "bytes": 878645955,
+      "sha256": "7ca8f3e1333981d154051502470ece9096be53f9ba93b9eadc61cd076918b55e",
+      "ids": [
         "pottingdiver",
         "propellantbronze",
         "propellantgunmetal",
@@ -259,41 +467,81 @@
       ]
     },
     {
-      "file": "pbr-metal-04.zip",
       "kind": "metal",
-      "bytes": 447960866,
-      "sha256": "f2bf67f44276eb6c6647a4832622ca71fa831a200ac85a5c419af018ad3393c8",
+      "file": "pbr-metal-19.zip",
+      "bytes": 880909737,
+      "sha256": "8e96ca33a9cf314c22327a414f92b2de51417511fe5640d04b141f3346d30962",
       "ids": [
         "quenchgunmetal",
         "quenchsteel",
         "quenchtitanium",
         "rivetbronze",
         "rivetcopper",
-        "riveter",
+        "riveter"
+      ]
+    },
+    {
+      "kind": "metal",
+      "file": "pbr-metal-20.zip",
+      "bytes": 876583287,
+      "sha256": "899c3bce1c3189fa3fdd147a7f8d1f22140065e813db5e64356a808a8be7cc96",
+      "ids": [
         "rivetsteel",
         "rivettitanium",
         "rollupcarbon",
         "rollupdiver",
         "rosettecarbon",
-        "rosettediver",
+        "rosettediver"
+      ]
+    },
+    {
+      "kind": "metal",
+      "file": "pbr-metal-21.zip",
+      "bytes": 885136114,
+      "sha256": "c0ab11cacc949d829de46115f477f53c156f0fab31044888975c1008459102f5",
+      "ids": [
         "scrapperc",
         "scrapperd",
         "scrappern",
         "scrapperv",
         "screenbronze",
-        "screengunmetal",
+        "screengunmetal"
+      ]
+    },
+    {
+      "kind": "metal",
+      "file": "pbr-metal-22.zip",
+      "bytes": 879431108,
+      "sha256": "f38e2959e9150b0f5f7eb4d7179ad8421999e9a8a498490600174cbc19c086e3",
+      "ids": [
         "screennickel",
         "scrub",
         "severancecarbon",
         "severancediver",
         "slagbabbitt",
-        "slagcoldroll",
+        "slagcoldroll"
+      ]
+    },
+    {
+      "kind": "metal",
+      "file": "pbr-metal-23.zip",
+      "bytes": 873106026,
+      "sha256": "929db27ba416bdc28c44862be414db20daa58ad89653b338250191c597548b2b",
+      "ids": [
         "slagferrule",
         "slaggravdock",
         "slaglamina",
         "slaglattice",
         "slagmagdeck",
-        "slagmilled",
+        "slagmilled"
+      ]
+    },
+    {
+      "kind": "metal",
+      "file": "pbr-metal-24.zip",
+      "bytes": 873379921,
+      "sha256": "c15c83918f065761227d219928cddd655d0656d413b0b3e3c2b33e30f73a7222",
+      "ids": [
         "slagplume",
         "slagprowl",
         "slagscavenge",
@@ -303,168 +551,328 @@
       ]
     },
     {
-      "file": "pbr-metal-05.zip",
       "kind": "metal",
-      "bytes": 292870680,
-      "sha256": "80084d1e29dc1a084d9ca01fc77464f28fa09765becddaf6e4f24a8149b86279",
+      "file": "pbr-metal-25.zip",
+      "bytes": 889137260,
+      "sha256": "25ef11665cbe76ef72f71d5c5fb659d2f716d86e49246d5a1f9c4772003ac704",
       "ids": [
         "sluicecarbon",
         "sluicediver",
         "smelter",
         "spent",
         "spikecarbon",
-        "spikediver",
+        "spikediver"
+      ]
+    },
+    {
+      "kind": "metal",
+      "file": "pbr-metal-26.zip",
+      "bytes": 874288491,
+      "sha256": "6bae216b258b078f8bcbb54b209953321bbbfb4ebd9c96e8ced941d78846077d",
+      "ids": [
         "stairwaycarbon",
         "stairwaydiver",
         "striation",
         "strutbronze",
         "strutcopper",
-        "strutgunmetal",
+        "strutgunmetal"
+      ]
+    },
+    {
+      "kind": "metal",
+      "file": "pbr-metal-27.zip",
+      "bytes": 882591076,
+      "sha256": "c34ae8b7292881582f9503e45ef554393d18980234022a43e7c8788bfeb94f40",
+      "ids": [
         "strutnickel",
         "supplycarbon",
         "supplydiver",
         "terminalcarbon",
         "terminaldiver",
-        "thermal",
+        "thermal"
+      ]
+    },
+    {
+      "kind": "metal",
+      "file": "pbr-metal-28.zip",
+      "bytes": 886073767,
+      "sha256": "b6a5b49d9f6c49c17affbd1232c74f8c5ca0cc9fab2c3bbdcec5dc48cd65266e",
+      "ids": [
         "transitcarbon",
         "transitdiver",
         "turbinecarbon",
         "turbinediver",
         "washc",
-        "washd",
+        "washd"
+      ]
+    },
+    {
+      "kind": "metal",
+      "file": "pbr-metal-29.zip",
+      "bytes": 893108277,
+      "sha256": "99ff265bbcf7a177ae70eb373b828301e190e2320f7edd656e6491f9b027db1c",
+      "ids": [
         "washn",
         "washv",
         "weldcopper",
         "weldgunmetal",
         "weldnickel",
-        "weldsteel",
+        "weldsteel"
+      ]
+    },
+    {
+      "kind": "metal",
+      "file": "pbr-metal-30.zip",
+      "bytes": 148261653,
+      "sha256": "fc639553f568e6d394ea12d29e474ce08809133021e7c00550a0cfe7cf0b364d",
+      "ids": [
         "zincwash"
       ]
     },
     {
-      "file": "pbr-paint-01.zip",
       "kind": "paint",
-      "bytes": 259509536,
-      "sha256": "9f63a78df8a957bbcd3ac08884ee2e5000d291ff1751166e6032ba59bb860ff3",
+      "file": "pbr-paint-01.zip",
+      "bytes": 847012906,
+      "sha256": "c8ae4030cfdcf825a0073519917481a90f9b4e53d722ca97c5ad5730a3c4405b",
       "ids": [
+        "cryogen",
         "ablativesiren",
         "airlockcryo",
         "airlockforge",
         "airlockwarden",
-        "armaturebeacon",
+        "armaturebeacon"
+      ]
+    },
+    {
+      "kind": "paint",
+      "file": "pbr-paint-02.zip",
+      "bytes": 845113664,
+      "sha256": "6fc5323edab2ec9f6b28f02cce850b56c823a2acc9585ca55cb5362d32021e14",
+      "ids": [
         "armaturefield",
         "armaturelunar",
         "armaturerail",
         "armorhidec",
         "armorhided",
-        "armorhiden",
+        "armorhiden"
+      ]
+    },
+    {
+      "kind": "paint",
+      "file": "pbr-paint-03.zip",
+      "bytes": 859282577,
+      "sha256": "b3d89fa814ce7dd191347896408719cbe5b926b9a459554f1defcf82b3b9889f",
+      "ids": [
         "armorhidev",
         "armorybeacon",
         "armorymarine",
         "armoryrail",
         "armorystorm",
-        "bastioncryo",
+        "bastioncryo"
+      ]
+    },
+    {
+      "kind": "paint",
+      "file": "pbr-paint-04.zip",
+      "bytes": 854605525,
+      "sha256": "35ac8705ea660eeda11c09f802eab2f3a4b7268d494311553d30d37373c7123f",
+      "ids": [
         "bastionforge",
         "bastionwarden",
         "blackout",
         "blockadecryo",
         "blockadeforge",
-        "blockadewarden",
+        "blockadewarden"
+      ]
+    },
+    {
+      "kind": "paint",
+      "file": "pbr-paint-05.zip",
+      "bytes": 852632317,
+      "sha256": "0c4522c042ec3fa249c51d6415d0710a6efce15c5feb3c5e4868210f9c0bb63a",
+      "ids": [
         "bone",
         "breakerbeacon",
         "breakerboxsiren",
         "breakerfield",
         "breakerlunar",
-        "breakerstorm",
+        "breakerstorm"
+      ]
+    },
+    {
+      "kind": "paint",
+      "file": "pbr-paint-06.zip",
+      "bytes": 868845300,
+      "sha256": "3ff5f9b2eca147b97b8befc39a1936bfb87b9ecf7c0bdab0b45934691415e9dd",
+      "ids": [
         "bulkhead",
         "burnt",
         "canopybeacon",
         "canopymarine",
         "canopyrail",
-        "canopystorm",
-        "capstancryo"
+        "canopystorm"
       ]
     },
     {
-      "file": "pbr-paint-02.zip",
       "kind": "paint",
-      "bytes": 348869592,
-      "sha256": "94b5610e5f57e44096a9cce1790d3990a4b8c098aec75be1d695ddc0d0212aa0",
+      "file": "pbr-paint-07.zip",
+      "bytes": 840126110,
+      "sha256": "16afcfdbc39ca14aab7974561ee50fff6165ab8cf65743d3898bc72c1d274c89",
       "ids": [
+        "capstancryo",
         "capstanforge",
         "capstanwarden",
         "carrierbeacon",
         "carrierfield",
-        "carrierlunar",
+        "carrierlunar"
+      ]
+    },
+    {
+      "kind": "paint",
+      "file": "pbr-paint-08.zip",
+      "bytes": 844861250,
+      "sha256": "355d9fd0bebd3692cd56ce3c22653f97db7e0718fd34774d0b25736c7de69a38",
+      "ids": [
         "carrierrail",
         "cellfield",
         "celllunar",
         "cellmarine",
         "cellrail",
-        "chalk",
+        "chalk"
+      ]
+    },
+    {
+      "kind": "paint",
+      "file": "pbr-paint-09.zip",
+      "bytes": 834653493,
+      "sha256": "b9b3086f6035df7993f1382604348b88ace5bae84972fbcf808598ba4554f1a3",
+      "ids": [
         "chalkcoburn",
         "chalkderelict",
         "chalkdocklift",
         "chalkjack",
         "chalksap",
-        "charringc",
+        "charringc"
+      ]
+    },
+    {
+      "kind": "paint",
+      "file": "pbr-paint-10.zip",
+      "bytes": 862436743,
+      "sha256": "4e85ee36c240f224ea0f9d0cbf9fb6d4254380fac9cac7f56069de1bf269273b",
+      "ids": [
         "charringd",
         "charringn",
         "charringv",
         "cindercoburn",
         "cinderderelict",
-        "cinderdocklift",
+        "cinderdocklift"
+      ]
+    },
+    {
+      "kind": "paint",
+      "file": "pbr-paint-11.zip",
+      "bytes": 844488260,
+      "sha256": "19ed6b231787b26ac4f4526920556db2dd9620cb21f14fc23a946615ce199b8b",
+      "ids": [
         "cinderjack",
         "cindersap",
         "claddingcryo",
         "claddingforge",
         "claddingwarden",
-        "compressorcryo",
+        "compressorcryo"
+      ]
+    },
+    {
+      "kind": "paint",
+      "file": "pbr-paint-12.zip",
+      "bytes": 835526499,
+      "sha256": "aa21b4849175b99fc54c9a93601e53dcfeb3459340678e42de8073fb3e605d20",
+      "ids": [
         "compressorforge",
         "compressorwarden",
         "convectorcryo",
         "convectorforge",
         "convectorwarden",
-        "cowlsiren",
-        "cruisersiren"
+        "cowlsiren"
       ]
     },
     {
-      "file": "pbr-paint-03.zip",
       "kind": "paint",
-      "bytes": 266069574,
-      "sha256": "e88138ec9e01af6ded17a4e2eb9af0de9c2c0697b10bfa22bd3980c932ef1aa6",
+      "file": "pbr-paint-13.zip",
+      "bytes": 836755611,
+      "sha256": "b7869b18c1ad57cb037e30372b50de6f2bf86d5019305ecdd30975bf9d3971b1",
       "ids": [
-        "cryogen",
+        "cruisersiren",
         "deepdecksiren",
         "diecastsiren",
         "dockteal",
         "dockyard",
-        "drumbeacon",
+        "drumbeacon"
+      ]
+    },
+    {
+      "kind": "paint",
+      "file": "pbr-paint-14.zip",
+      "bytes": 848861059,
+      "sha256": "6f507d308f87561b5f50678ddf9bbb08d7208fcd7fc9a2fc4955526f20f78fad",
+      "ids": [
         "drumlunar",
         "drummarine",
         "drumstorm",
         "drydock",
         "fissurecryo",
-        "fissureforge",
+        "fissureforge"
+      ]
+    },
+    {
+      "kind": "paint",
+      "file": "pbr-paint-15.zip",
+      "bytes": 856145000,
+      "sha256": "6af007740e57d3676b3171b1c1ed49461f616583592a7fd0c0820ef984248678",
+      "ids": [
         "fissurewarden",
         "flare",
         "forgewallcryo",
         "forgewallforge",
         "forgewallwarden",
-        "freighterfield",
+        "freighterfield"
+      ]
+    },
+    {
+      "kind": "paint",
+      "file": "pbr-paint-16.zip",
+      "bytes": 840507426,
+      "sha256": "147f74fe09ede612b0adf96ec1eb7404fa916617ab618ead7ea0a1e3ba8760d9",
+      "ids": [
         "freighterlunar",
         "freighterrail",
         "gimbalcryo",
         "gimbalforge",
         "gimbalwarden",
-        "glacierbeacon",
+        "glacierbeacon"
+      ]
+    },
+    {
+      "kind": "paint",
+      "file": "pbr-paint-17.zip",
+      "bytes": 864614058,
+      "sha256": "b3133082a1bb1a0d079b952a8cc52df2990193e48b2fab24f18a078f31c639ab",
+      "ids": [
         "glacierlunar",
         "glaciermarine",
         "glacierstorm",
         "gunwellsiren",
         "hangar",
-        "hatchwaycryo",
+        "hatchwaycryo"
+      ]
+    },
+    {
+      "kind": "paint",
+      "file": "pbr-paint-18.zip",
+      "bytes": 845618426,
+      "sha256": "c53f43dcf3fe8c7483092b846e0e53abebcc29e7170583b5414811e4f9519f85",
+      "ids": [
         "hatchwayforge",
         "hatchwaywarden",
         "icecap",
@@ -474,41 +882,81 @@
       ]
     },
     {
-      "file": "pbr-paint-04.zip",
       "kind": "paint",
-      "bytes": 266751232,
-      "sha256": "09cb2b75eed4fbd7441726f6dcb18a2efbcf4830b4e08ee690e895ca30520f39",
+      "file": "pbr-paint-19.zip",
+      "bytes": 838754430,
+      "sha256": "b79d9fc5701a110b6d7ef0588e75448a2f3dfbb8db630088f816966996f17c39",
       "ids": [
         "lifeboat",
         "milspecsiren",
         "minersiren",
         "modulecryo",
         "moduleforge",
-        "modulewarden",
+        "modulewarden"
+      ]
+    },
+    {
+      "kind": "paint",
+      "file": "pbr-paint-20.zip",
+      "bytes": 876272830,
+      "sha256": "a37d571709b29652f2694a2b714c3d4004ff8666ccf8d058efb86f35a62a1d82",
+      "ids": [
         "mortarbeacon",
         "mortarfield",
         "mortarlunar",
         "mortarstorm",
         "outpostcryo",
-        "outpostforge",
+        "outpostforge"
+      ]
+    },
+    {
+      "kind": "paint",
+      "file": "pbr-paint-21.zip",
+      "bytes": 856452456,
+      "sha256": "50b289b813eaf0b7124c931ae1b7e733b718e1b1ac438b310109ade9682d08fb",
+      "ids": [
         "outpostwarden",
         "patchcryo",
         "patchforge",
         "patchwarden",
         "pipeworksiren",
-        "plateletsiren",
+        "plateletsiren"
+      ]
+    },
+    {
+      "kind": "paint",
+      "file": "pbr-paint-22.zip",
+      "bytes": 844859792,
+      "sha256": "8d3af4cfb61f0eb64f435e8946f409d4f979811c1178ab1daa9d2fdb5fdfd6f7",
+      "ids": [
         "pottingsiren",
         "presscryo",
         "pressforge",
         "presswarden",
         "primrose",
-        "reactorcryo",
+        "reactorcryo"
+      ]
+    },
+    {
+      "kind": "paint",
+      "file": "pbr-paint-23.zip",
+      "bytes": 856299201,
+      "sha256": "8111816177967044513fc072aad2e38a8375c054327498df98da2ec3d54bd8e8",
+      "ids": [
         "reactorforge",
         "reactorwarden",
         "refinery",
         "relay",
         "relaycoilcryo",
-        "relaycoilforge",
+        "relaycoilforge"
+      ]
+    },
+    {
+      "kind": "paint",
+      "file": "pbr-paint-24.zip",
+      "bytes": 845075637,
+      "sha256": "55db41d9d5ef443c26a30b42f569b1785b9b2225083f13ec726c40b32decee35",
+      "ids": [
         "relaycoilwarden",
         "rescue",
         "resinfield",
@@ -518,41 +966,81 @@
       ]
     },
     {
-      "file": "pbr-paint-05.zip",
       "kind": "paint",
-      "bytes": 345018972,
-      "sha256": "a5b51189f199f2fc0d6b2ab9e49fc3b48bb1440be219d2d3ca7ac72db7b73483",
+      "file": "pbr-paint-25.zip",
+      "bytes": 854236406,
+      "sha256": "f31cbbb7cb6ecf31bbd7eb2e4dc15afb489be0d7d99fe6918fb0eab9963f2063",
       "ids": [
         "rollupsiren",
         "rosettesiren",
         "sandplatec",
         "sandplated",
         "sandplaten",
-        "sandplatev",
+        "sandplatev"
+      ]
+    },
+    {
+      "kind": "paint",
+      "file": "pbr-paint-26.zip",
+      "bytes": 844633925,
+      "sha256": "7117be268f8b42bd24289974b8e35f6edf285bc63c065b6dfaa2740326afbf4e",
+      "ids": [
         "separatorcryo",
         "separatorforge",
         "separatorwarden",
         "service",
         "servicebay",
-        "severancesiren",
+        "severancesiren"
+      ]
+    },
+    {
+      "kind": "paint",
+      "file": "pbr-paint-27.zip",
+      "bytes": 844172961,
+      "sha256": "0ed943151ab43c9b4e073b98bfe4c339bba1e8cfc6f09a7931d41e70eafe9c64",
+      "ids": [
         "shockcryo",
         "shockforge",
         "shockwarden",
         "slagcoburn",
         "slagderelict",
-        "slagdocklift",
+        "slagdocklift"
+      ]
+    },
+    {
+      "kind": "paint",
+      "file": "pbr-paint-28.zip",
+      "bytes": 835312266,
+      "sha256": "8950f64399fbbc7c0a5c55c9fe8207ddd6185b51028469b582da2e23ecc36f8b",
+      "ids": [
         "slagjack",
         "slagsap",
         "sledcryo",
         "sledforge",
         "sledwarden",
-        "sluicesiren",
+        "sluicesiren"
+      ]
+    },
+    {
+      "kind": "paint",
+      "file": "pbr-paint-29.zip",
+      "bytes": 844654168,
+      "sha256": "7e7dbbcb6216698c42cb4a25eac85c28ab8fc2609e5ca2b7446ac314c123e39d",
+      "ids": [
         "spikesiren",
         "stairwaysiren",
         "storm",
         "sulfur",
         "supplysiren",
-        "surplus",
+        "surplus"
+      ]
+    },
+    {
+      "kind": "paint",
+      "file": "pbr-paint-30.zip",
+      "bytes": 842075620,
+      "sha256": "2a0c757067f15dd2b41d548b1efdf48e930f9dba24b4a81ea23afe2caab838f5",
+      "ids": [
         "tensioncryo",
         "tensionforge",
         "tensionwarden",
@@ -562,23 +1050,39 @@
       ]
     },
     {
-      "file": "pbr-paint-06.zip",
       "kind": "paint",
-      "bytes": 155330447,
-      "sha256": "9ab2b1f10174d2bdc0d5d998b43fe534cf3f75cc461048ef67cc1d6be2fb73c0",
+      "file": "pbr-paint-31.zip",
+      "bytes": 843921073,
+      "sha256": "c56330a70c4c267199fc638e49d9c0451c6ae63cff3e767ed4a93afba6893539",
       "ids": [
         "towerswarden",
         "transitsiren",
         "turbinesiren",
         "undercroftcryo",
         "undercroftforge",
-        "undercroftwarden",
+        "undercroftwarden"
+      ]
+    },
+    {
+      "kind": "paint",
+      "file": "pbr-paint-32.zip",
+      "bytes": 838853529,
+      "sha256": "725327879a764e5de30b5d38cdc3da4a19938227c015216ddba7ccf77ded5f0e",
+      "ids": [
         "ventstackcryo",
         "ventstackforge",
         "ventstackwarden",
         "warpaintc",
         "warpaintd",
-        "warpaintn",
+        "warpaintn"
+      ]
+    },
+    {
+      "kind": "paint",
+      "file": "pbr-paint-33.zip",
+      "bytes": 723910801,
+      "sha256": "95b086133f94a82c20500bdbf32388f8b6a938a8ebb8cc5487bc0ac875bfd26b",
+      "ids": [
         "warpaintv",
         "wreckfield",
         "wreckmarine",
@@ -587,62 +1091,118 @@
       ]
     },
     {
-      "file": "pbr-polymer-01.zip",
       "kind": "polymer",
-      "bytes": 163813514,
-      "sha256": "2027aa7a62588f6b56cc5579496fcadfc3ea336bec69d782a390399ddf26d894",
+      "file": "pbr-polymer-01.zip",
+      "bytes": 721831524,
+      "sha256": "accc3aa52d2300514bf570d8f7ea645505158d4417251c395c00449804435946",
       "ids": [
         "caulk",
         "ceramiccarbon",
         "ceramicflight",
         "ceramichazmat",
         "ceramicsignal",
-        "chalkquartzmesh",
+        "chalkquartzmesh"
+      ]
+    },
+    {
+      "kind": "polymer",
+      "file": "pbr-polymer-02.zip",
+      "bytes": 742687458,
+      "sha256": "fd8ac7da2e643b0981afb575bd75a1bf034f3fa2a9584f4acc5981c9cdd6bf88",
+      "ids": [
         "chipsetcarbon",
         "chipsetflight",
         "chipsethazmat",
         "chipsetsignal",
         "cinderquartzmesh",
-        "flint",
+        "flint"
+      ]
+    },
+    {
+      "kind": "polymer",
+      "file": "pbr-polymer-03.zip",
+      "bytes": 700057714,
+      "sha256": "44472e675b37be18b65c29c44c0b6463b04173ea60430255a97d0664021253b3",
+      "ids": [
         "mains",
         "obsidian",
         "railcarbon",
         "railflight",
         "railhazmat",
-        "railsignal",
+        "railsignal"
+      ]
+    },
+    {
+      "kind": "polymer",
+      "file": "pbr-polymer-04.zip",
+      "bytes": 134645932,
+      "sha256": "0a380c5033f233b606296bcc16e7099f2bd3d38f52ad672b7161241b27b12f44",
+      "ids": [
         "slagquartzmesh"
       ]
     },
     {
-      "file": "pbr-rubber-01.zip",
       "kind": "rubber",
-      "bytes": 303747181,
-      "sha256": "39a2289c39d1abfa7d839ec01f077000182848e51036d688e049143f495c5849",
+      "file": "pbr-rubber-01.zip",
+      "bytes": 697416479,
+      "sha256": "113dd5133fbfd6ae4fd12af99a2304cb7b4ba4a8bb01975e7ef57d3fbd507204",
       "ids": [
         "bulkmat",
         "cablerib",
         "chalkhoist",
         "chalkpressure",
         "cinderhoist",
-        "cinderpressure",
+        "cinderpressure"
+      ]
+    },
+    {
+      "kind": "rubber",
+      "file": "pbr-rubber-02.zip",
+      "bytes": 809279841,
+      "sha256": "cd226d54addcfb6e5ceba1e927211a144b58e4c503369cb4647776ef64152504",
+      "ids": [
         "clutch",
         "graphite",
         "grip",
         "linerash",
         "linerdune",
-        "linerfrost",
+        "linerfrost"
+      ]
+    },
+    {
+      "kind": "rubber",
+      "file": "pbr-rubber-03.zip",
+      "bytes": 698823906,
+      "sha256": "32de3b9e9bfb0ca101dc90d0ba5a78136f331d27a1656e4df4f773bd248e4aa4",
+      "ids": [
         "linersoot",
         "matash",
         "matdune",
         "matfrost",
         "matsoot",
-        "ribbedash",
+        "ribbedash"
+      ]
+    },
+    {
+      "kind": "rubber",
+      "file": "pbr-rubber-04.zip",
+      "bytes": 679952330,
+      "sha256": "444317f6be7eaf777a57885a660dc6e7a0434cc6106c49a900ff7556c63d4131",
+      "ids": [
         "ribbeddune",
         "ribbedfrost",
         "ribbedsoot",
         "ridge",
         "roadhog",
-        "sealash",
+        "sealash"
+      ]
+    },
+    {
+      "kind": "rubber",
+      "file": "pbr-rubber-05.zip",
+      "bytes": 671832192,
+      "sha256": "c772a7aeb8ca03425b4e29180239daa7cd36c5490414048d2eff2de65ccf8ef0",
+      "ids": [
         "sealdune",
         "sealfrost",
         "sealsoot",
@@ -652,41 +1212,81 @@
       ]
     },
     {
-      "file": "pbr-stone-01.zip",
       "kind": "stone",
-      "bytes": 579743598,
-      "sha256": "835923c48faa0eea2abb5c9e60a368de72147fd191139b761f5570e3d47e57ed",
+      "file": "pbr-stone-01.zip",
+      "bytes": 877885998,
+      "sha256": "3ae67c5bacb9f4d031fd0900c1bf9d22f4fe9fcc0fcf8debcaac205061a26138",
       "ids": [
         "alluviumc",
         "alluviumd",
         "alluviumn",
         "alluviumv",
         "aquifercanyon",
-        "aquiferlunar",
+        "aquiferlunar"
+      ]
+    },
+    {
+      "kind": "stone",
+      "file": "pbr-stone-02.zip",
+      "bytes": 893892563,
+      "sha256": "291fc97ec5743e22f50b5900c0e672c93c43847bad7181a7187c42124ecd86a3",
+      "ids": [
         "aquiferobsidian",
         "aquifersulfur",
         "basin",
         "chalkburnline",
         "chalkcrevasse",
-        "chalkcrusher",
+        "chalkcrusher"
+      ]
+    },
+    {
+      "kind": "stone",
+      "file": "pbr-stone-03.zip",
+      "bytes": 883861365,
+      "sha256": "13c7d5302c4c6b15cb3d56e9437fbaa43e78dc6f7e271af8f2393c65e753ec19",
+      "ids": [
         "chalkfissures",
         "chalkgranitewall",
         "chalkgully",
         "chalkhummock",
         "chalkmorainebed",
-        "chalkpeatland",
+        "chalkpeatland"
+      ]
+    },
+    {
+      "kind": "stone",
+      "file": "pbr-stone-04.zip",
+      "bytes": 879442218,
+      "sha256": "ee7127dce1669fb88c66fb200a17191a23fc3ce75409068b3ddbe210b3aca5f3",
+      "ids": [
         "chalkripples",
         "chalksaltpan",
         "chalkslope",
         "chalksylvan",
         "chalktolbachik",
-        "chipsc",
+        "chipsc"
+      ]
+    },
+    {
+      "kind": "stone",
+      "file": "pbr-stone-05.zip",
+      "bytes": 879938573,
+      "sha256": "a99227459ea9c2ad9d7525562a0acc0c6dffaddf30014c75b4507e3bc2892ed5",
+      "ids": [
         "chipsd",
         "chipsn",
         "chipsv",
         "cinderburnline",
         "cindercrevasse",
-        "cindercrusher",
+        "cindercrusher"
+      ]
+    },
+    {
+      "kind": "stone",
+      "file": "pbr-stone-06.zip",
+      "bytes": 893684159,
+      "sha256": "b2bd96dd6b92a0c67856113325636a5c05f4c07f736e0514ade13b32273f8e14",
+      "ids": [
         "cinderfissures",
         "cindergranitewall",
         "cindergully",
@@ -696,41 +1296,81 @@
       ]
     },
     {
-      "file": "pbr-stone-02.zip",
       "kind": "stone",
-      "bytes": 567787609,
-      "sha256": "ea3c0ded2b574762702b1209674eb60ba15269d91f75c4688bd3415e556e41de",
+      "file": "pbr-stone-07.zip",
+      "bytes": 896544830,
+      "sha256": "6e3e21ae5cd230c109e6deacb4c1c29a507f4beb80da82de62c33130b9f61b47",
       "ids": [
         "cinderripples",
         "cindersaltpan",
         "cinderslope",
         "cindersylvan",
         "cindertolbachik",
-        "driftc",
+        "driftc"
+      ]
+    },
+    {
+      "kind": "stone",
+      "file": "pbr-stone-08.zip",
+      "bytes": 891080205,
+      "sha256": "a09ef8df9358e973d3e196f1a94c1f7a3f5f0f20cb8bae1a6137327416cd77e9",
+      "ids": [
         "driftn",
         "driftv",
         "drymud",
         "ember",
         "fellc",
-        "felld",
+        "felld"
+      ]
+    },
+    {
+      "kind": "stone",
+      "file": "pbr-stone-09.zip",
+      "bytes": 886537636,
+      "sha256": "515cf09a3bbd42d769341c7632ae98e4b9f99598eaadff9e310b7a7d3103f7f6",
+      "ids": [
         "felln",
         "fellv",
         "forgewalk",
         "furnace",
         "gabbroc",
-        "gabbrod",
+        "gabbrod"
+      ]
+    },
+    {
+      "kind": "stone",
+      "file": "pbr-stone-10.zip",
+      "bytes": 839385198,
+      "sha256": "c4f4a9d0ee47931d84f0c0d759f59aa8a62c2e7ba80ea8d0113f23816e6a9cb5",
+      "ids": [
         "gabbron",
         "gabbrov",
         "impactcanyon",
         "impactcobalt",
         "impactlunar",
-        "impactobsidian",
+        "impactobsidian"
+      ]
+    },
+    {
+      "kind": "stone",
+      "file": "pbr-stone-11.zip",
+      "bytes": 918594230,
+      "sha256": "ae7d55bb1fd164f30cc761cca30d07e5d903fafdeeeb494afa40222fef38100d",
+      "ids": [
         "litterc",
         "litterd",
         "littern",
         "litterv",
         "lodec",
-        "loded",
+        "loded"
+      ]
+    },
+    {
+      "kind": "stone",
+      "file": "pbr-stone-12.zip",
+      "bytes": 882423082,
+      "sha256": "0334bb7e116c06d6c566f6fd5ada17b4ebd8d639150fe46e7844d12daff90bcc",
+      "ids": [
         "loden",
         "lodev",
         "mirec",
@@ -740,41 +1380,81 @@
       ]
     },
     {
-      "file": "pbr-stone-03.zip",
       "kind": "stone",
-      "bytes": 455642610,
-      "sha256": "823de9d815ecf9303548d6bb4ce77cc421db69762fee42a8dec8b5ea4942d0f4",
+      "file": "pbr-stone-13.zip",
+      "bytes": 853452399,
+      "sha256": "1c30a7bf14a64cb5f2171b99484c99eece48b4b0218cc0289f9f1ff76d750556",
       "ids": [
         "moon",
         "moraine",
         "mudflatc",
         "mudflatd",
         "mudflatn",
-        "mudflatv",
+        "mudflatv"
+      ]
+    },
+    {
+      "kind": "stone",
+      "file": "pbr-stone-14.zip",
+      "bytes": 901644022,
+      "sha256": "ad7691294a14829c4fd713f715ed289d0213ffb24ff7ba8859fb9ca3357b946d",
+      "ids": [
         "parkc",
         "parkd",
         "parkn",
         "parkv",
         "plasma",
-        "riftcanyon",
+        "riftcanyon"
+      ]
+    },
+    {
+      "kind": "stone",
+      "file": "pbr-stone-15.zip",
+      "bytes": 857008909,
+      "sha256": "7b5d4dd02a0cbb29d444104798565129764716a717e5c75e39ee3f1403100c79",
+      "ids": [
         "riftcobalt",
         "riftglacial",
         "riftsulfur",
         "schistcanyon",
         "schistcobalt",
-        "schistglacial",
+        "schistglacial"
+      ]
+    },
+    {
+      "kind": "stone",
+      "file": "pbr-stone-16.zip",
+      "bytes": 855677458,
+      "sha256": "8090c7205f0b54d66d59ba8ad0d6b649a1054b0e12ca3af39e42465ff6074e51",
+      "ids": [
         "schistlunar",
         "screecobalt",
         "screeglacial",
         "screeobsidian",
         "screesulfur",
-        "shale",
+        "shale"
+      ]
+    },
+    {
+      "kind": "stone",
+      "file": "pbr-stone-17.zip",
+      "bytes": 910703404,
+      "sha256": "c6facb3209e71f36edf78808ce604b69713c00596b01e8188a0872cdd7995c8f",
+      "ids": [
         "shelfc",
         "shelfd",
         "shelfn",
         "shelfv",
         "slagburnline",
-        "slagcanyon",
+        "slagcanyon"
+      ]
+    },
+    {
+      "kind": "stone",
+      "file": "pbr-stone-18.zip",
+      "bytes": 892854548,
+      "sha256": "3ba30e4ec197ad6c74635fac9e0a66d8ff5e6dbef55da4ba3e2f7c0ec17bf972",
+      "ids": [
         "slagcobalt",
         "slagcrevasse",
         "slagcrusher",
@@ -784,41 +1464,81 @@
       ]
     },
     {
-      "file": "pbr-stone-04.zip",
       "kind": "stone",
-      "bytes": 519709645,
-      "sha256": "8c7fdfac5cb255fbeff55a0171f30d5a22fd765962663f471b5b258e4f67162a",
+      "file": "pbr-stone-19.zip",
+      "bytes": 865864329,
+      "sha256": "881c057255a1bb8bee2d556831e3ec38c6d80ddeb41a0d364ba43eb4c2e41090",
       "ids": [
         "slaggully",
         "slaghummock",
         "slagmorainebed",
         "slagpeatland",
         "slagripples",
-        "slagsaltpan",
+        "slagsaltpan"
+      ]
+    },
+    {
+      "kind": "stone",
+      "file": "pbr-stone-20.zip",
+      "bytes": 898009041,
+      "sha256": "3608ee5661817d5b39f7c4e7e4f7f963038e29ff08e736f9d9d5d7a611d54486",
+      "ids": [
         "slagslope",
         "slagsulfur",
         "slagsylvan",
         "slagtolbachik",
         "soilglacial",
-        "soillunar",
+        "soillunar"
+      ]
+    },
+    {
+      "kind": "stone",
+      "file": "pbr-stone-21.zip",
+      "bytes": 865832787,
+      "sha256": "2b7d1e28e883ad03c6797107f77d5899ab99584eb59b21a8cdf2eb443f24e381",
+      "ids": [
         "soilobsidian",
         "soilsulfur",
         "strata",
         "stratawallcanyon",
         "stratawallcobalt",
-        "stratawallglacial",
+        "stratawallglacial"
+      ]
+    },
+    {
+      "kind": "stone",
+      "file": "pbr-stone-22.zip",
+      "bytes": 862895535,
+      "sha256": "0819c49559708c77757d24b2e23567720b38e3508e44aa3dd350a72988d1ac6b",
+      "ids": [
         "stratawalllunar",
         "trackedc",
         "trackedd",
         "trackedn",
         "trackedv",
-        "trailc",
+        "trailc"
+      ]
+    },
+    {
+      "kind": "stone",
+      "file": "pbr-stone-23.zip",
+      "bytes": 884905928,
+      "sha256": "a01dd4e0b129f77d2e546fea3f458679b8d64ad4adb41ff4358650f2b4d8b5e2",
+      "ids": [
         "traild",
         "trailn",
         "trailv",
         "tundra",
         "veinsc",
-        "veinsd",
+        "veinsd"
+      ]
+    },
+    {
+      "kind": "stone",
+      "file": "pbr-stone-24.zip",
+      "bytes": 870590047,
+      "sha256": "387ac78f9a12c9e6eb35f279ee6c570693a227d8b34eae6cf263bebc5126d04b",
+      "ids": [
         "veinsn",
         "veinsv",
         "washoutc",
@@ -828,32 +1548,48 @@
       ]
     },
     {
-      "file": "pbr-stone-05.zip",
       "kind": "stone",
-      "bytes": 13627947,
-      "sha256": "a60c621ed04d103299335d5a219fe91711a72975caf3f13375970a4d9ed3dd20",
+      "file": "pbr-stone-25.zip",
+      "bytes": 140491209,
+      "sha256": "87335dcac9447511b7f2e371639f4d6a5fffcb61c4dbb4fd8ba467730768da29",
       "ids": [
         "wick"
       ]
     },
     {
-      "file": "pbr-wood-01.zip",
       "kind": "wood",
-      "bytes": 166707004,
-      "sha256": "eaeaba97a8e3380d7d4598a3286405b3a6fa4fe25ffedb831d7dd08249cf4e14",
+      "file": "pbr-wood-01.zip",
+      "bytes": 818547389,
+      "sha256": "c82785084b3dfca1ed306dc7f6afd78f3a3bf38cfac8a007b644f56adef6475c",
       "ids": [
         "chalkcrosstie",
         "chalkfibreboard",
         "chalktimbermill",
         "cindercrosstie",
         "cinderfibreboard",
-        "cindertimbermill",
+        "cindertimbermill"
+      ]
+    },
+    {
+      "kind": "wood",
+      "file": "pbr-wood-02.zip",
+      "bytes": 824459292,
+      "sha256": "b811093bf38ae1b9a753c72b1bf089315a728400bdeddbf34b647447bd14985e",
+      "ids": [
         "freight",
         "oiled",
         "palletash",
         "palletcedar",
         "palletpitch",
-        "palletwalnut",
+        "palletwalnut"
+      ]
+    },
+    {
+      "kind": "wood",
+      "file": "pbr-wood-03.zip",
+      "bytes": 555069633,
+      "sha256": "b55cb7d39c01c6468f2b0414ee43d096c00c4d0897dbc065635ed2a4a54c3ebb",
+      "ids": [
         "rafters",
         "slagcrosstie",
         "slagfibreboard",

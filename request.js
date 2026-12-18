@@ -1,6 +1,5 @@
-// The viewport and export worker use the same source orientation for each material.
-import mapOptions from './surface-options.json' with { type: 'json' }
-export {mapOptions}
+export const channels=['albedo','normal','arm','height']
+export const levels=[1024,2048,4096]
 
 // The same bounded retry policy is used in the viewport and in the download worker.
 export async function asset(url, signal) {
@@ -17,8 +16,10 @@ export async function asset(url, signal) {
  }
 }
 
-// Previews and edited exports use the same coating. Raw exports bypass it.
-export function mapPath(id,channel,small=false){
- const coat=mapOptions[id]?.paint&&channel!=='albedo'
- return '/maps/'+id+'/'+(small?'small_':'')+(coat?'paint_':'')+channel+(small&&!coat?'.webp':'.png')
+export function mapPath(id,channel,size=2048){
+ if(!levels.includes(size)||!channels.includes(channel))throw Error('Invalid map request')
+ return '/maps/'+id+'/'+size/1024+'k/'+channel+'.png'
+}
+export function previewPath(id,channel,size){
+ return '/maps/'+id+'/'+(size===512?'small_':'view_')+channel+'.webp'
 }

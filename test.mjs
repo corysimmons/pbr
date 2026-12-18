@@ -25,8 +25,8 @@ if(process.argv[3]) {
  for(let kind of ['unreal','gl','original','dx']){
   await page.locator('#export').click()
   await page.selectOption('#kind',kind)
-  if(kind==='dx')await page.selectOption('#resolution',{index:1})
-  let wait=page.waitForEvent('download',{timeout:35000})
+  if(kind==='dx')await page.locator('#exportSizes [data-size="1024"]').click()
+  let wait=page.waitForEvent('download',{timeout:120000})
   await page.locator('#download').click()
   let dl=await wait
   await dl.saveAs(out+'/'+kind+'.zip')
