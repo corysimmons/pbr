@@ -30,7 +30,8 @@ export function createReference(canvas,camera,controls){
    controls.panSpeed=units*h/(2*distance*Math.tan(camera.fov*Math.PI/360))
    const midX=-(gap+width)/2,midY=Math.max(0,person/2-bottom)
    view.left=midX-w*units/2;view.right=midX+w*units/2
-   view.top=midY+h*units*.52;view.bottom=midY-h*units*.48
+   // Keep the figure's feet above the measurement when it fills the frame.
+   view.top=midY+(h/2-8)*units;view.bottom=midY-(h/2+8)*units
    view.position.copy(camera.position);view.quaternion.copy(camera.quaternion)
    view.translateZ(10)
    view.updateProjectionMatrix();view.updateMatrixWorld()

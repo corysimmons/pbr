@@ -37,7 +37,7 @@ def sheet(items, path, site=None):
             label=items[i]["name"]
             draw.text((x,y+238),label,fill="white",font=title if draw.textlength(label,font=title)<232 else font(13))
             draw.text((x,y+260),items[i]["id"]+"   /   "+str(items[i]["tileMeters"])+" m",font=sub,fill="#ffb45e")
-    out.save(path,quality=91)
+    out.save(path,format="JPEG" if isinstance(path,BytesIO) else None,quality=91)
 
 synonyms=dict(armour="armor",gun="weapons",weapon="weapons",wall="walls",floor="floors",vehicle="vehicles",
     ship="spacecraft",spaceship="spacecraft",bunker="bunkers",scifi="sci-fi",grey="gray",shiny="glossy",

@@ -160,7 +160,7 @@ for(let [id,pane] of [['browse','left'],['tweak','right']])$(id).onclick=()=>{
 for(let b of document.querySelectorAll('.close'))b.onclick=()=>{b.closest('dialog')?.close();closeDrawers()}
 document.onkeydown=e=>{if(e.key==='Escape'){closeDrawers();document.body.classList.remove('full');revealSelection()}}
 $('about').onclick=()=>$('info').showModal()
-const label=k=>k.charAt(0).toUpperCase()+k.slice(1)
+const label=k=>k==='sci-fi'?'Sci-fi':k.charAt(0).toUpperCase()+k.slice(1)
 const viewport=$('library')
 let subset=[],redraw=0,pendingReveal=false
 // Use the same filtered order as the virtual grid, including when its drawer is closed.
@@ -254,7 +254,7 @@ viewport.onkeydown=e=>{
 function terms(value){
  return value.toLowerCase().replace(/sci[ -]?fi/g,'scifi').replace(/[^a-z0-9]+/g,' ').trim().split(/ +/).filter(Boolean)
 }
-const aliases={wooden:'wood',boards:'planks',plank:'planks',rusty:'rust',rusted:'rust',grungy:'grunge',
+const aliases={grey:'gray',flaked:'peeling',flaking:'peeling',hex:'hexagonal',grating:'grille',weave:'woven',riveted:'rivets',wooden:'wood',boards:'planks',plank:'planks',rusty:'rust',rusted:'rust',grungy:'grunge',
  aluminium:'aluminum',weathered:'worn',rocks:'rock',futuristic:'scifi',fabrics:'fabric',metals:'metal',plastics:'polymer',plastic:'polymer'}
 function chips(id,tags){
  $(id).replaceChildren(...tags.map(tag=>{
@@ -276,7 +276,7 @@ function chips(id,tags){
 function showTiles(){
  const search=terms($('filter').value).map(k=>aliases[k]??k),filter=$('family').value,tag=$('tag').value
  for(const b of document.querySelectorAll('[data-tag]'))b.setAttribute('aria-pressed',String(b.dataset.tag===tag))
- subset=list.filter(m=>(!filter||m.kind===filter)&&(!tag||m.tags.includes(tag))&&search.every(k=>m.search.includes(k)))
+ subset=list.filter(m=>(!filter||m.kind===filter)&&(!tag||m.tags.includes(tag))&&search.every(k=>m.search.some(word=>word.startsWith(k))))
  $('empty').hidden=subset.length>0;$('count').textContent=subset.length
  viewport.scrollTop=0
  updateNavigation()
@@ -397,7 +397,7 @@ async function init(){
  list=await r.json()
  for(const m of list){
    m.tags??=[m.kind]
-   m.search=terms([m.name,m.kind,m.id,...m.tags].join(' ')).join(' ')
+   m.search=terms([m.name,m.kind,m.id,...m.tags].join(' ')).map(k=>aliases[k]??k)
  }
  const tags=[...new Set(list.flatMap(m=>m.tags))].sort()
  for(const k of tags)$('tag').add(new Option(label(k),k))

@@ -1,3 +1,4 @@
+import pkg from './package.json' with {type:'json'}
 import {dimensions} from './dimensions.js'
 import {asset,mapPath,channels} from './request.js'
 import {decode,encode} from 'fast-png'
@@ -22,7 +23,7 @@ export async function build({m,s,kind,size},load=asset,license=__PBR_LICENSE__){
  const inputs=await Promise.all(maps.map(get))
  if(typeof WorkerGlobalScope!=='undefined'&&self instanceof WorkerGlobalScope)postMessage({packing:true})
  files['settings.json']=strToU8(JSON.stringify({
-   material:m.name,tags:m.tags,source:'https://pbr.corysimmons.com/?m='+id,format:kind,
+   release:'v'+pkg.version,material:m.name,tags:m.tags,source:'https://pbr.corysimmons.com/?m='+id,format:kind,
    resolution:size,normal:gl?'OpenGL +Y':'DirectX -Y',height:'16-bit linear, midpoint 0.5',
    ...(raw?{}:{surface:{tint:s.tint,roughnessOffset:s.rough,metallicOffset:s.metal,normalStrength:s.bump,
    occlusionStrength:s.ao,displacement:s.relief,heightMidpoint:s.base},mapping:{repeat:s.tiles/s.scale,tiles:s.tiles,scale:s.scale,tileWidthMeters:m.size,
@@ -39,7 +40,7 @@ export async function build({m,s,kind,size},load=asset,license=__PBR_LICENSE__){
    kind==='unreal'?'ARM is red ambient occlusion, green roughness and blue metallic. Import as Masks.':'',
    raw?'Original maps. ARM packs ambient occlusion, roughness and metallic in RGB.':
    'Surface changes are baked. Set height midpoint to 0.5. Tile count, mesh, lighting and scale are preview settings in settings.json. Do not apply the surface changes twice.',
-   'Procedural PBR library v2.0.0.',
+   'Procedural PBR library v'+pkg.version+'.',
    'https://pbr.corysimmons.com/?m='+id
  ].filter(Boolean).join('\n'))
  if(raw)maps.forEach((k,i)=>files[id+'_'+k+'.png']=inputs[i])

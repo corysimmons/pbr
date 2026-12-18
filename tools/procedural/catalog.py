@@ -43,7 +43,7 @@ if set(files)!=set(recipes):
     sys.exit(0 if '--partial' in sys.argv else 1)
 def save(path,data,indent=None):
     Path(path).write_text(json.dumps(data,indent=indent,ensure_ascii=False,separators=(',',':') if indent is None else None)+'\n')
-save('packs.json',dict(release='v2.0.0',packs=packs),2)
+save('packs.json',dict(release='v2.0.1',packs=packs),2)
 save('ranges.json',files)
 save('api/appearance.json',appearance,1)
 print(len(files),'materials,',len(packs),'packs,',sum(p['bytes'] for p in packs),'bytes')

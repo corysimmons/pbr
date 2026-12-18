@@ -12,22 +12,24 @@
 | --- | --- |
 | One material | Select **Export** in the viewer. Pick Unreal Engine, Blender / glTF, DirectX or the original maps. |
 | One category | Download the matching ZIPs from [Releases](https://github.com/corysimmons/pbr/releases/latest). Some categories span several parts. Each part works independently. |
-| All 667 | Save [download.py](https://github.com/corysimmons/pbr/releases/download/v2.0.0/download.py) and run `python3 download.py` in the same directory. It downloads 116 packs, verifies SHA-256 and extracts them to `pbr/maps/`. |
+| All 667 | Save [download.py](https://github.com/corysimmons/pbr/releases/download/v2.0.1/download.py) and run `python3 download.py` in the same directory. It downloads 116 packs, verifies SHA-256 and extracts them to `pbr/maps/`. |
 | A local mirror | Use `python3 download.py --site` in an empty directory, then `python3 -m http.server 8080 --bind 127.0.0.1 -d pbr`. Visit [localhost](http://127.0.0.1:8080/). |
 
 Use Python 3.9+ with the standard library. On Windows use `py` in place of `python3`. The full set transfers about 94.58 GB. Allow 100 GB of free disk space, or 195 GB if you keep the ZIPs with `--cache archives`. Use `--list` to preview the files, `--out textures` to choose a directory, or `--kind wood --kind paint` to pick categories. The downloader skips identical files and stops if a local file differs.
 
-The Git repository contains the viewer, metadata, lighting, tools and tests. The large texture files live in **Releases**. For a manual mirror, extract [viewer.zip](https://github.com/corysimmons/pbr/releases/download/v2.0.0/viewer.zip) and all 116 material ZIPs into the same folder. Each pack includes the same license and readme. Keep the [original v1 library](https://github.com/corysimmons/pbr/releases/tag/v1.0.0) in a separate folder. Check [SHA256SUMS](https://github.com/corysimmons/pbr/releases/download/v2.0.0/SHA256SUMS) or look up a material ID in [packs.json](packs.json).
+**Upgrading a v2.0.0 mirror?** The images are unchanged. Back up any local edits and extract the new [viewer.zip](https://github.com/corysimmons/pbr/releases/download/v2.0.1/viewer.zip) over the mirror, replacing the old viewer and JSON files. It includes all 667 updated `material.json` files. Keep the existing PNG and WebP files.
+
+The Git repository contains the viewer, metadata, lighting, tools and tests. The large texture files live in **Releases**. For a manual mirror, extract [viewer.zip](https://github.com/corysimmons/pbr/releases/download/v2.0.1/viewer.zip) and all 116 material ZIPs into the same folder. Each pack includes the same license and readme. Keep the [original v1 library](https://github.com/corysimmons/pbr/releases/tag/v1.0.0) in a separate folder. Check [SHA256SUMS](https://github.com/corysimmons/pbr/releases/download/v2.0.1/SHA256SUMS) or look up a material ID in [packs.json](packs.json).
 
 ## Find a finish with the API
 
-The read-only [JSON API](https://pbr.corysimmons.com/api/v1/index.json) works without keys. Give a coding assistant [llms.txt](https://pbr.corysimmons.com/llms.txt) or point it at one of the 13 curated collections. Try [armor](https://pbr.corysimmons.com/api/v1/sheets/armor.jpg), [floors](https://pbr.corysimmons.com/api/v1/sheets/floors.jpg) and [arctic terrain](https://pbr.corysimmons.com/api/v1/sheets/arctic.jpg).
+The read-only [JSON API](https://pbr.corysimmons.com/api/v1/index.json) works without keys. The `release` field identifies the library release. API version 1 describes the JSON schema. Give a coding assistant [llms.txt](https://pbr.corysimmons.com/llms.txt) or point it at one of the 13 curated collections. Try [armor](https://pbr.corysimmons.com/api/v1/sheets/armor.jpg), [floors](https://pbr.corysimmons.com/api/v1/sheets/floors.jpg) and [arctic terrain](https://pbr.corysimmons.com/api/v1/sheets/arctic.jpg).
 
 - [Complete catalog](https://pbr.corysimmons.com/api/v1/catalog.json) for local search. Substitute the material ID in the URL templates.
 - [Painted metal](https://pbr.corysimmons.com/api/v1/kinds/paint.json) lists all finishes of a type. [Armor](https://pbr.corysimmons.com/api/v1/collections/armor.json) is an ordered shortlist with an image sheet.
 - [Cryo Blue](https://pbr.corysimmons.com/api/v1/materials/cryogen.json) shows the full record, map URLs, channel conventions, physical scale, viewer defaults and pack checksum.
 
-Download [pbr.py](https://pbr.corysimmons.com/api/v1/pbr.py) or use `api/pbr.py` from a clone. The CLI ranks keywords locally. Add `--sheet picks.jpg` for a labeled contact sheet with Pillow 9.1+.
+Download [pbr.py](https://pbr.corysimmons.com/api/v1/pbr.py) or use `api/pbr.py` from a clone. The CLI ranks keywords locally. Use `--tag` to match a reviewed tag exactly, for example `--tag "diamond plate"`, and `--color` to filter by visible finish color. Add `--sheet picks.jpg` for a labeled contact sheet with Pillow 9.1+.
 
 ```sh
 python3 pbr.py "worn blue painted armor" --limit 5 --json
@@ -37,7 +39,7 @@ python3 pbr.py --use walls --min-m 1 --limit 6
 
 ## Maps and presets
 
-Each `maps/<id>/` folder includes `material.json` with tile width in meters, recipe, tags and surface measurements. Each of the `1k/`, `2k/` and `4k/` subfolders contains four PNGs. The API returns 2K URLs in `maps`, with all three sets in `mapsBySize` keyed by pixel width. The packs contain the inputs. Edited ZIPs from the viewer or batch exporter bake the surface adjustments.
+Each `maps/<id>/` folder includes `material.json` with tile width in meters, recipe, reviewed tags, viewer presets and surface measurements. Each of the `1k/`, `2k/` and `4k/` subfolders contains four PNGs. The API returns 2K URLs in `maps`, with all three sets in `mapsBySize` keyed by pixel width. The packs contain the inputs. Edited ZIPs from the viewer or batch exporter bake the surface adjustments.
 
 | File | Interpretation |
 | --- | --- |
@@ -76,7 +78,7 @@ Visit [the local viewer](http://127.0.0.1:5341/). Serve `public/` at the domain 
 Drag to orbit, right-drag or use two fingers to pan, and Shift-drag to change the lighting. Toggle the six-foot reference for scale. To open a direct comparison, add `&person=1` to a material link, as in [Strata](https://pbr.corysimmons.com/?m=strata&person=1). Share includes the reference when it is visible. The per-material presets include tile width, repeat count, surface adjustments and studio lighting. The mesh depth is the full black-to-white range. The visible height span depends on the material’s height distribution, strength and midpoint. Changes persist while switching materials on the same page. Reload for current defaults or use **Share** to save a URL with overrides.
 
 - Run `node qa-api.mjs` after a build. With Playwright Chromium installed via `npx playwright install chromium` and the preview server running, use `npm test` and `node qa-saved.mjs` in a second terminal.
-- Edit `presets.json`, `tile-sizes.json` or `tags.json` and rebuild. Refresh the measured catalog with `python3 api/measure.py` and rebuild. Use `python3 api/sheets.py` after rebuilding thumbnails and run the build again to publish the sheets. The analysis tools use Pillow.
+- Edit `presets.json`, `tile-sizes.json` or `tags.json`, run `node tools/sync-metadata.mjs` and rebuild. Refresh the measured catalog with `python3 api/measure.py` and rebuild. Use `python3 api/sheets.py` after changing thumbnails or physical widths and run the build again to publish the sheets. Run `node tools/sync-metadata.mjs --check` and `python3 api/sheets.py --check` to verify the published labels against the build. The analysis tools use Pillow.
 - Run `node qa-sizes.mjs` to exercise the three resolutions and check exported PNG sizes and depth.
 
 ## Generate textures and releases

@@ -1,7 +1,8 @@
 // The v2 release uses ZIP_STORED. A range identifies one uncompressed PNG entry.
 import ranges from './ranges.json' with {type:'json'}
 import {channels,levels} from './request.js'
-const release='v2.0.0'
+import manifest from './packs.json' with {type:'json'}
+const release=manifest.release
 const source='https://github.com/corysimmons/pbr/releases/download/'+release+'/'
 const redirects=new Map()
 const headers={'User-Agent':'PBR-Surface-Library/2','Accept-Encoding':'identity'}

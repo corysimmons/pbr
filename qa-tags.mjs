@@ -4,6 +4,7 @@ import {unzipSync,strFromU8} from 'fflate'
 import {readFileSync} from 'node:fs'
 const url=process.argv[2]||'http://127.0.0.1:5341/'
 const out=process.env.S||'.'
+const version='v'+JSON.parse(readFileSync(new URL('./package.json',import.meta.url))).version
 const browser=await chromium.launch({args:['--enable-unsafe-swiftshader','--disable-quic']})
 try{
 for(const small of [false,true]){
@@ -12,13 +13,21 @@ for(const small of [false,true]){
  page.on('pageerror',e=>errs.push(e.message))
  page.on('console',m=>{if(m.type()==='error'&&/shader|WebGL/i.test(m.text()))errs.push(m.text())})
  page.setDefaultTimeout(45000)
- const ready=()=>page.waitForFunction(()=>document.querySelector('#loading')?.hidden)
+ const ready=()=>page.locator('#loading[hidden]').waitFor({state:'attached'})
  const tap=async s=>small?page.tap(s):page.click(s)
  const shot=async name=>page.screenshot({path:out+'/'+name+'.png'})
  await page.goto(url+'?m=cryogen',{waitUntil:'domcontentloaded'})
  await ready()
  await tap('#Cube')
  if(small)await tap('#browse')
+ for(const [tag,count] of [['electronics',21],['diamond plate',25],['hexagonal',28],['mesh',27],['ice',11]]){
+  await page.selectOption('#tag',tag)
+  assert.equal(await page.textContent('#count'),String(count))
+ }
+ await page.selectOption('#tag','')
+ await page.fill('#filter','peeling blue paint')
+ await page.locator('#card_cryogen').waitFor({state:'attached'})
+ await page.fill('#filter','')
  await tap('#popular [data-tag=wood]')
  assert.equal(await page.textContent('#count'),'16')
  if(small)await shot('tag-phone')
@@ -57,16 +66,19 @@ for(const small of [false,true]){
  assert.equal(await page.inputValue('#scale'),'0.65')
  if(!small){
   const tiles=Number(await page.inputValue('#tiles'))
+  page.on('dialog',d=>d.dismiss())
   await tap('#share')
   assert.equal(new URL(page.url()).searchParams.get('scale'),'0.65')
   await tap('#export')
   await page.selectOption('#kind','unreal')
-  await page.locator('#resolution').selectOption({index:2})
+  await tap('#exportSizes [data-size="1024"]')
   const [dl]=await Promise.all([page.waitForEvent('download'),tap('#download')])
   const zip=unzipSync(readFileSync(await dl.path()))
   const data=JSON.parse(strFromU8(zip['settings.json']))
   assert.equal(data.mapping.scale,.65)
   assert(data.tags.includes('wood'))
+  assert.equal(data.resolution,1024)
+  assert.equal(data.release,version)
   assert.equal(data.mapping.tiles,tiles)
   assert.deepEqual(data.mapping.uvRepeat,[tiles/.65,tiles/.65])
  }

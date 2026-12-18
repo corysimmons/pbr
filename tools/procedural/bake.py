@@ -66,7 +66,7 @@ def package(name,items):
     thumb=pickup/(name+'.partial')
     with zipfile.ZipFile(temp,'w') as z,zipfile.ZipFile(thumb,'w') as v:
         z.write('LICENSE','LICENSE')
-        z.writestr('README.txt','Procedural PBR library v2.0.0 | pbr.corysimmons.com\nAlbedo is sRGB. Other maps are linear. Normal is tangent-space OpenGL (+Y). ARM stores occlusion, roughness and metallic in RGB. Height is unsigned 16-bit. Sizes are in meters per tile.\n')
+        z.writestr('README.txt','Procedural PBR library v2.0.1 | pbr.corysimmons.com\nAlbedo is sRGB. Other maps are linear. Normal is tangent-space OpenGL (+Y). ARM stores occlusion, roughness and metallic in RGB. Height is unsigned 16-bit. Sizes are in meters per tile.\n')
         for r,images,views,appearance,stats in items:
             key=r['id']
             prefix=f'maps/{key}/'

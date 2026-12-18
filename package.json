@@ -1,6 +1,6 @@
 {
   "name": "pbr-surface-library",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Interactive surface library with editable PBR textures and browser exports",
   "scripts": {
     "test": "node test.mjs http://127.0.0.1:5341/ full",
