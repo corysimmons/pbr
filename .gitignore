@@ -10,3 +10,4 @@ __pycache__/
 *.zip
 *.log
 .wrangler*
+wrangler.jsonc

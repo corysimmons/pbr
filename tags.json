@@ -1,0 +1,4770 @@
+{
+ "ablativecarbon": [
+  "metal",
+  "burnt",
+  "sci-fi",
+  "pattern"
+ ],
+ "ablativediver": [
+  "metal",
+  "sci-fi",
+  "pattern"
+ ],
+ "ablativesiren": [
+  "paint",
+  "sci-fi",
+  "pattern"
+ ],
+ "abutment": [
+  "concrete",
+  "grunge",
+  "industrial",
+  "wall",
+  "worn"
+ ],
+ "airlockcryo": [
+  "paint",
+  "sci-fi"
+ ],
+ "airlockforge": [
+  "paint",
+  "sci-fi"
+ ],
+ "airlockwarden": [
+  "paint",
+  "sci-fi"
+ ],
+ "alluviumc": [
+  "stone",
+  "terrain",
+  "soil"
+ ],
+ "alluviumd": [
+  "stone",
+  "terrain",
+  "soil"
+ ],
+ "alluviumn": [
+  "stone",
+  "terrain",
+  "soil"
+ ],
+ "alluviumv": [
+  "stone",
+  "terrain",
+  "soil"
+ ],
+ "aquifercanyon": [
+  "stone",
+  "terrain",
+  "pattern"
+ ],
+ "aquiferlunar": [
+  "stone",
+  "terrain",
+  "sci-fi",
+  "pattern"
+ ],
+ "aquiferobsidian": [
+  "stone",
+  "terrain",
+  "rock",
+  "volcanic",
+  "pattern"
+ ],
+ "aquifersulfur": [
+  "stone",
+  "terrain",
+  "pattern"
+ ],
+ "armaturebeacon": [
+  "paint",
+  "brushed",
+  "rivets",
+  "metal",
+  "scratched",
+  "industrial",
+  "panel"
+ ],
+ "armaturefield": [
+  "paint",
+  "brushed",
+  "rivets",
+  "metal",
+  "scratched",
+  "industrial",
+  "panel"
+ ],
+ "armaturelunar": [
+  "paint",
+  "brushed",
+  "rivets",
+  "metal",
+  "scratched",
+  "industrial",
+  "sci-fi",
+  "panel"
+ ],
+ "armaturerail": [
+  "paint",
+  "brushed",
+  "rivets",
+  "metal",
+  "scratched",
+  "industrial",
+  "panel",
+  "worn"
+ ],
+ "armorhidec": [
+  "paint",
+  "rust",
+  "steel",
+  "metal",
+  "worn",
+  "sci-fi",
+  "military",
+  "grunge",
+  "scratched"
+ ],
+ "armorhided": [
+  "paint",
+  "rust",
+  "steel",
+  "metal",
+  "worn",
+  "sci-fi",
+  "military",
+  "grunge",
+  "scratched"
+ ],
+ "armorhiden": [
+  "paint",
+  "rust",
+  "steel",
+  "metal",
+  "worn",
+  "sci-fi",
+  "military",
+  "grunge",
+  "scratched"
+ ],
+ "armorhidev": [
+  "paint",
+  "rust",
+  "steel",
+  "metal",
+  "worn",
+  "burnt",
+  "sci-fi",
+  "military",
+  "grunge",
+  "scratched"
+ ],
+ "armorybeacon": [
+  "paint",
+  "steel",
+  "metal",
+  "grunge",
+  "worn",
+  "sci-fi",
+  "military",
+  "pattern"
+ ],
+ "armorymarine": [
+  "paint",
+  "steel",
+  "metal",
+  "grunge",
+  "worn",
+  "sci-fi",
+  "military",
+  "pattern"
+ ],
+ "armoryrail": [
+  "paint",
+  "steel",
+  "metal",
+  "grunge",
+  "worn",
+  "sci-fi",
+  "military",
+  "pattern"
+ ],
+ "armorystorm": [
+  "paint",
+  "steel",
+  "metal",
+  "grunge",
+  "worn",
+  "sci-fi",
+  "military",
+  "pattern"
+ ],
+ "ashcrete": [
+  "concrete",
+  "wall"
+ ],
+ "baffleflame": [
+  "cloth",
+  "fabric",
+  "textile",
+  "grunge",
+  "worn",
+  "military",
+  "burnt"
+ ],
+ "bafflenight": [
+  "cloth",
+  "fabric",
+  "textile",
+  "grunge",
+  "worn",
+  "military"
+ ],
+ "baffleolive": [
+  "cloth",
+  "fabric",
+  "textile",
+  "grunge",
+  "worn",
+  "military"
+ ],
+ "bafflesand": [
+  "cloth",
+  "fabric",
+  "textile",
+  "grunge",
+  "worn",
+  "military"
+ ],
+ "basin": [
+  "stone",
+  "terrain",
+  "rock",
+  "volcanic",
+  "cracked"
+ ],
+ "bastioncryo": [
+  "paint",
+  "steel",
+  "rivets",
+  "metal",
+  "sci-fi"
+ ],
+ "bastionforge": [
+  "paint",
+  "steel",
+  "rivets",
+  "metal",
+  "sci-fi"
+ ],
+ "bastionwarden": [
+  "paint",
+  "steel",
+  "rivets",
+  "metal",
+  "sci-fi"
+ ],
+ "blackout": [
+  "paint",
+  "metal",
+  "grunge",
+  "worn",
+  "industrial",
+  "scratched"
+ ],
+ "blastcoal": [
+  "concrete",
+  "grunge",
+  "worn",
+  "cracked",
+  "burnt",
+  "wall"
+ ],
+ "blastpolar": [
+  "concrete",
+  "grunge",
+  "worn",
+  "cracked",
+  "burnt",
+  "wall"
+ ],
+ "blastquarry": [
+  "concrete",
+  "grunge",
+  "worn",
+  "cracked",
+  "burnt",
+  "wall"
+ ],
+ "blastrust": [
+  "concrete",
+  "grunge",
+  "worn",
+  "cracked",
+  "burnt",
+  "wall"
+ ],
+ "blockadecryo": [
+  "paint",
+  "steel",
+  "rivets",
+  "metal",
+  "sci-fi"
+ ],
+ "blockadeforge": [
+  "paint",
+  "steel",
+  "rivets",
+  "metal",
+  "sci-fi"
+ ],
+ "blockadewarden": [
+  "paint",
+  "steel",
+  "rivets",
+  "metal",
+  "sci-fi"
+ ],
+ "bone": [
+  "paint",
+  "rust",
+  "grunge",
+  "cracked",
+  "military"
+ ],
+ "bore": [
+  "metal",
+  "steel",
+  "brushed",
+  "scratched",
+  "burnt",
+  "grunge"
+ ],
+ "brake": [
+  "carbon",
+  "paint",
+  "composite",
+  "woven",
+  "scratched"
+ ],
+ "brass": [
+  "metal",
+  "brass",
+  "brushed",
+  "worn",
+  "industrial",
+  "scratched"
+ ],
+ "breach": [
+  "concrete",
+  "worn",
+  "cracked",
+  "wall"
+ ],
+ "breakerbeacon": [
+  "paint",
+  "steel",
+  "metal",
+  "grunge",
+  "worn",
+  "scratched",
+  "industrial"
+ ],
+ "breakerboxcarbon": [
+  "metal",
+  "brushed",
+  "sci-fi"
+ ],
+ "breakerboxdiver": [
+  "metal",
+  "brushed",
+  "sci-fi"
+ ],
+ "breakerboxsiren": [
+  "paint",
+  "brushed",
+  "metal",
+  "sci-fi"
+ ],
+ "breakerfield": [
+  "paint",
+  "steel",
+  "metal",
+  "grunge",
+  "worn",
+  "scratched",
+  "industrial"
+ ],
+ "breakerlunar": [
+  "paint",
+  "steel",
+  "metal",
+  "grunge",
+  "worn",
+  "scratched",
+  "industrial",
+  "sci-fi"
+ ],
+ "breakerstorm": [
+  "paint",
+  "steel",
+  "metal",
+  "grunge",
+  "worn",
+  "scratched",
+  "industrial"
+ ],
+ "bulkhead": [
+  "paint",
+  "steel",
+  "metal",
+  "sci-fi",
+  "military",
+  "floor",
+  "grunge",
+  "worn",
+  "scratched"
+ ],
+ "bulkmat": [
+  "rubber",
+  "worn",
+  "pattern"
+ ],
+ "burnt": [
+  "paint",
+  "rust",
+  "steel",
+  "metal",
+  "industrial",
+  "worn",
+  "burnt"
+ ],
+ "cablerib": [
+  "rubber",
+  "worn",
+  "industrial",
+  "floor",
+  "pattern"
+ ],
+ "canopybeacon": [
+  "paint",
+  "sci-fi",
+  "military",
+  "panel",
+  "ceramic",
+  "grunge",
+  "worn",
+  "scratched"
+ ],
+ "canopymarine": [
+  "paint",
+  "sci-fi",
+  "military",
+  "panel",
+  "ceramic",
+  "grunge",
+  "worn",
+  "scratched"
+ ],
+ "canopyrail": [
+  "paint",
+  "sci-fi",
+  "military",
+  "panel",
+  "ceramic",
+  "grunge",
+  "worn",
+  "scratched"
+ ],
+ "canopystorm": [
+  "paint",
+  "sci-fi",
+  "military",
+  "panel",
+  "ceramic",
+  "grunge",
+  "worn",
+  "scratched"
+ ],
+ "canvasflame": [
+  "cloth",
+  "fabric",
+  "textile",
+  "grunge",
+  "worn",
+  "military",
+  "burnt"
+ ],
+ "canvasnight": [
+  "cloth",
+  "fabric",
+  "textile",
+  "grunge",
+  "worn",
+  "military"
+ ],
+ "canvasolive": [
+  "cloth",
+  "fabric",
+  "textile",
+  "grunge",
+  "worn",
+  "military"
+ ],
+ "canvassand": [
+  "cloth",
+  "fabric",
+  "textile",
+  "grunge",
+  "worn",
+  "military"
+ ],
+ "capstancryo": [
+  "paint",
+  "steel",
+  "metal",
+  "sci-fi",
+  "worn"
+ ],
+ "capstanforge": [
+  "paint",
+  "steel",
+  "metal",
+  "sci-fi",
+  "worn"
+ ],
+ "capstanwarden": [
+  "paint",
+  "steel",
+  "metal",
+  "sci-fi",
+  "worn"
+ ],
+ "carbide": [
+  "metal",
+  "steel",
+  "sci-fi",
+  "worn",
+  "scratched"
+ ],
+ "carbonbathc": [
+  "metal",
+  "steel",
+  "grunge",
+  "cracked",
+  "burnt",
+  "sci-fi",
+  "panel",
+  "pattern",
+  "worn"
+ ],
+ "carbonbathd": [
+  "metal",
+  "steel",
+  "grunge",
+  "cracked",
+  "burnt",
+  "sci-fi",
+  "panel",
+  "pattern",
+  "worn"
+ ],
+ "carbonbathn": [
+  "metal",
+  "rust",
+  "steel",
+  "grunge",
+  "cracked",
+  "burnt",
+  "sci-fi",
+  "panel",
+  "pattern",
+  "worn"
+ ],
+ "carbonbathv": [
+  "metal",
+  "steel",
+  "grunge",
+  "cracked",
+  "burnt",
+  "sci-fi",
+  "panel",
+  "pattern",
+  "worn"
+ ],
+ "carrierbeacon": [
+  "paint",
+  "grunge",
+  "worn",
+  "scratched",
+  "floor"
+ ],
+ "carrierfield": [
+  "paint",
+  "grunge",
+  "worn",
+  "scratched",
+  "floor"
+ ],
+ "carrierlunar": [
+  "paint",
+  "grunge",
+  "worn",
+  "scratched",
+  "sci-fi",
+  "floor"
+ ],
+ "carrierrail": [
+  "paint",
+  "grunge",
+  "worn",
+  "scratched",
+  "floor"
+ ],
+ "cast": [
+  "metal",
+  "rust",
+  "iron",
+  "grunge"
+ ],
+ "catwalk": [
+  "metal",
+  "rust",
+  "steel",
+  "scratched",
+  "industrial"
+ ],
+ "caulk": [
+  "polymer",
+  "composite",
+  "scratched"
+ ],
+ "cellfield": [
+  "paint",
+  "worn",
+  "sci-fi",
+  "military",
+  "wall",
+  "pattern",
+  "ceramic"
+ ],
+ "celllunar": [
+  "paint",
+  "worn",
+  "sci-fi",
+  "military",
+  "wall",
+  "pattern",
+  "ceramic"
+ ],
+ "cellmarine": [
+  "paint",
+  "worn",
+  "sci-fi",
+  "military",
+  "wall",
+  "pattern",
+  "ceramic"
+ ],
+ "cellrail": [
+  "paint",
+  "worn",
+  "sci-fi",
+  "military",
+  "wall",
+  "pattern",
+  "ceramic"
+ ],
+ "ceramiccarbon": [
+  "polymer",
+  "composite",
+  "grunge",
+  "worn",
+  "scratched",
+  "industrial",
+  "military",
+  "ceramic"
+ ],
+ "ceramicflight": [
+  "polymer",
+  "composite",
+  "grunge",
+  "worn",
+  "scratched",
+  "industrial",
+  "military",
+  "ceramic"
+ ],
+ "ceramichazmat": [
+  "polymer",
+  "composite",
+  "grunge",
+  "worn",
+  "scratched",
+  "industrial",
+  "military",
+  "ceramic"
+ ],
+ "ceramicsignal": [
+  "polymer",
+  "composite",
+  "grunge",
+  "worn",
+  "scratched",
+  "industrial",
+  "military",
+  "ceramic"
+ ],
+ "chainc": [
+  "metal",
+  "steel",
+  "grunge"
+ ],
+ "chaind": [
+  "metal",
+  "steel",
+  "grunge"
+ ],
+ "chainn": [
+  "metal",
+  "steel",
+  "grunge"
+ ],
+ "chainv": [
+  "metal",
+  "steel",
+  "grunge",
+  "burnt"
+ ],
+ "chalk": [
+  "paint",
+  "rust",
+  "iron",
+  "metal",
+  "worn",
+  "wall",
+  "grunge"
+ ],
+ "chalkaeroshell": [
+  "carbon",
+  "composite",
+  "grunge",
+  "scratched",
+  "cracked",
+  "military",
+  "pattern",
+  "woven",
+  "worn"
+ ],
+ "chalkbabbitt": [
+  "metal",
+  "scratched",
+  "burnt",
+  "pattern",
+  "worn"
+ ],
+ "chalkburnline": [
+  "stone",
+  "terrain",
+  "soil",
+  "gravel",
+  "burnt"
+ ],
+ "chalkcoburn": [
+  "paint",
+  "metal",
+  "cracked",
+  "burnt",
+  "sci-fi",
+  "tile",
+  "ceramic"
+ ],
+ "chalkcoldroll": [
+  "metal",
+  "steel",
+  "burnt",
+  "industrial",
+  "worn"
+ ],
+ "chalkcrevasse": [
+  "stone",
+  "terrain",
+  "ice",
+  "cracked"
+ ],
+ "chalkcrosstie": [
+  "wood",
+  "timber",
+  "lumber",
+  "planks",
+  "cracked",
+  "industrial",
+  "worn"
+ ],
+ "chalkcrusher": [
+  "stone",
+  "terrain",
+  "sand",
+  "gravel",
+  "grunge",
+  "floor"
+ ],
+ "chalkderelict": [
+  "paint",
+  "rust",
+  "metal",
+  "grunge",
+  "worn"
+ ],
+ "chalkdocklift": [
+  "paint",
+  "metal",
+  "grunge",
+  "worn",
+  "tread"
+ ],
+ "chalkferrule": [
+  "metal",
+  "steel",
+  "worn",
+  "pattern",
+  "woven"
+ ],
+ "chalkfibreboard": [
+  "wood",
+  "timber",
+  "lumber",
+  "strand board",
+  "grunge",
+  "worn",
+  "scratched"
+ ],
+ "chalkfieldpack": [
+  "cloth",
+  "fabric",
+  "textile",
+  "worn",
+  "military",
+  "pattern",
+  "woven"
+ ],
+ "chalkfiltersock": [
+  "cloth",
+  "fabric",
+  "textile",
+  "grunge",
+  "worn",
+  "burnt",
+  "industrial"
+ ],
+ "chalkfissures": [
+  "stone",
+  "terrain",
+  "volcanic",
+  "cracked"
+ ],
+ "chalkforeman": [
+  "leather",
+  "grunge",
+  "worn",
+  "cracked",
+  "industrial"
+ ],
+ "chalkgranitewall": [
+  "stone",
+  "terrain",
+  "rock",
+  "worn",
+  "cracked"
+ ],
+ "chalkgravdock": [
+  "metal",
+  "steel",
+  "grunge",
+  "floor",
+  "worn"
+ ],
+ "chalkgully": [
+  "stone",
+  "terrain",
+  "soil"
+ ],
+ "chalkhoist": [
+  "rubber",
+  "grunge",
+  "scratched",
+  "pattern",
+  "worn"
+ ],
+ "chalkhummock": [
+  "stone",
+  "terrain",
+  "soil",
+  "moss"
+ ],
+ "chalkjack": [
+  "paint",
+  "metal",
+  "grunge",
+  "worn",
+  "industrial"
+ ],
+ "chalklamina": [
+  "metal",
+  "sci-fi",
+  "pattern",
+  "worn"
+ ],
+ "chalklattice": [
+  "metal",
+  "steel",
+  "grunge",
+  "industrial",
+  "mesh",
+  "pattern",
+  "worn"
+ ],
+ "chalkmagdeck": [
+  "metal",
+  "sci-fi",
+  "military",
+  "floor",
+  "pattern",
+  "worn"
+ ],
+ "chalkmilled": [
+  "metal",
+  "aluminum",
+  "industrial",
+  "worn"
+ ],
+ "chalkmorainebed": [
+  "stone",
+  "terrain",
+  "rock",
+  "moss"
+ ],
+ "chalkoilpit": [
+  "concrete",
+  "grunge",
+  "worn",
+  "scratched",
+  "industrial",
+  "floor"
+ ],
+ "chalkpeatland": [
+  "stone",
+  "terrain",
+  "soil",
+  "moss",
+  "worn"
+ ],
+ "chalkplume": [
+  "metal",
+  "grunge",
+  "burnt",
+  "industrial",
+  "sci-fi",
+  "worn"
+ ],
+ "chalkpressure": [
+  "rubber",
+  "worn",
+  "cracked"
+ ],
+ "chalkprowl": [
+  "metal",
+  "industrial",
+  "sci-fi",
+  "panel",
+  "worn"
+ ],
+ "chalkpylon": [
+  "concrete",
+  "grunge",
+  "cracked",
+  "worn"
+ ],
+ "chalkquartzmesh": [
+  "polymer",
+  "composite",
+  "grunge",
+  "worn",
+  "sci-fi",
+  "ceramic"
+ ],
+ "chalkripples": [
+  "stone",
+  "terrain",
+  "sand",
+  "gravel"
+ ],
+ "chalkropeway": [
+  "cloth",
+  "fabric",
+  "textile",
+  "worn",
+  "woven"
+ ],
+ "chalksaltpan": [
+  "stone",
+  "terrain",
+  "gravel"
+ ],
+ "chalksap": [
+  "paint",
+  "metal",
+  "grunge",
+  "industrial",
+  "military",
+  "worn"
+ ],
+ "chalkscavenge": [
+  "metal",
+  "worn",
+  "scratched",
+  "cracked",
+  "panel"
+ ],
+ "chalkshelling": [
+  "concrete",
+  "worn",
+  "cracked",
+  "wall"
+ ],
+ "chalkslope": [
+  "stone",
+  "terrain",
+  "moss"
+ ],
+ "chalksluicebay": [
+  "concrete",
+  "grunge",
+  "military",
+  "worn"
+ ],
+ "chalkspline": [
+  "metal",
+  "grunge",
+  "worn",
+  "scratched",
+  "pattern"
+ ],
+ "chalksylvan": [
+  "stone",
+  "terrain",
+  "soil",
+  "moss"
+ ],
+ "chalkthroat": [
+  "metal",
+  "rust",
+  "mesh",
+  "pattern",
+  "worn"
+ ],
+ "chalktimbermill": [
+  "wood",
+  "timber",
+  "lumber",
+  "end grain",
+  "scratched",
+  "cracked",
+  "burnt",
+  "worn"
+ ],
+ "chalktolbachik": [
+  "stone",
+  "terrain",
+  "rock",
+  "volcanic"
+ ],
+ "chalkwireloom": [
+  "metal",
+  "worn"
+ ],
+ "charringc": [
+  "paint",
+  "copper",
+  "metal",
+  "grunge",
+  "cracked",
+  "burnt"
+ ],
+ "charringd": [
+  "paint",
+  "copper",
+  "metal",
+  "grunge",
+  "cracked",
+  "burnt",
+  "worn"
+ ],
+ "charringn": [
+  "paint",
+  "copper",
+  "metal",
+  "grunge",
+  "cracked",
+  "burnt"
+ ],
+ "charringv": [
+  "paint",
+  "copper",
+  "metal",
+  "grunge",
+  "cracked",
+  "burnt"
+ ],
+ "chipsc": [
+  "stone",
+  "terrain",
+  "rock",
+  "gravel",
+  "moss"
+ ],
+ "chipsd": [
+  "stone",
+  "terrain",
+  "rock",
+  "gravel",
+  "moss"
+ ],
+ "chipsetcarbon": [
+  "polymer",
+  "composite",
+  "worn",
+  "sci-fi",
+  "electronics",
+  "grunge",
+  "burnt"
+ ],
+ "chipsetflight": [
+  "polymer",
+  "composite",
+  "worn",
+  "sci-fi",
+  "electronics"
+ ],
+ "chipsethazmat": [
+  "polymer",
+  "composite",
+  "worn",
+  "sci-fi",
+  "electronics"
+ ],
+ "chipsetsignal": [
+  "polymer",
+  "composite",
+  "worn",
+  "sci-fi",
+  "electronics"
+ ],
+ "chipsn": [
+  "stone",
+  "terrain",
+  "rock",
+  "gravel",
+  "moss"
+ ],
+ "chipsv": [
+  "stone",
+  "terrain",
+  "rock",
+  "gravel",
+  "moss"
+ ],
+ "cinder": [
+  "concrete",
+  "grunge",
+  "worn",
+  "burnt",
+  "wall"
+ ],
+ "cinderaeroshell": [
+  "carbon",
+  "composite",
+  "grunge",
+  "scratched",
+  "cracked",
+  "military",
+  "pattern",
+  "woven"
+ ],
+ "cinderbabbitt": [
+  "metal",
+  "scratched",
+  "burnt",
+  "pattern"
+ ],
+ "cinderburnline": [
+  "stone",
+  "terrain",
+  "soil",
+  "gravel",
+  "burnt"
+ ],
+ "cindercoburn": [
+  "paint",
+  "cracked",
+  "burnt",
+  "sci-fi",
+  "tile",
+  "ceramic"
+ ],
+ "cindercoldroll": [
+  "metal",
+  "steel",
+  "burnt",
+  "industrial"
+ ],
+ "cindercrevasse": [
+  "stone",
+  "terrain",
+  "ice",
+  "cracked"
+ ],
+ "cindercrosstie": [
+  "wood",
+  "timber",
+  "lumber",
+  "planks",
+  "cracked",
+  "industrial"
+ ],
+ "cindercrusher": [
+  "stone",
+  "terrain",
+  "sand",
+  "gravel",
+  "grunge",
+  "floor"
+ ],
+ "cinderderelict": [
+  "paint",
+  "rust",
+  "grunge"
+ ],
+ "cinderdocklift": [
+  "paint",
+  "metal",
+  "grunge",
+  "worn",
+  "tread"
+ ],
+ "cinderferrule": [
+  "metal",
+  "steel",
+  "worn",
+  "pattern",
+  "woven"
+ ],
+ "cinderfibreboard": [
+  "wood",
+  "timber",
+  "lumber",
+  "strand board",
+  "grunge",
+  "worn",
+  "scratched"
+ ],
+ "cinderfieldpack": [
+  "cloth",
+  "fabric",
+  "textile",
+  "worn",
+  "military",
+  "pattern",
+  "woven"
+ ],
+ "cinderfiltersock": [
+  "cloth",
+  "fabric",
+  "textile",
+  "grunge",
+  "worn",
+  "burnt",
+  "industrial"
+ ],
+ "cinderfissures": [
+  "stone",
+  "terrain",
+  "volcanic",
+  "cracked"
+ ],
+ "cinderforeman": [
+  "leather",
+  "grunge",
+  "worn",
+  "cracked",
+  "industrial"
+ ],
+ "cindergranitewall": [
+  "stone",
+  "terrain",
+  "rock",
+  "worn",
+  "cracked"
+ ],
+ "cindergravdock": [
+  "metal",
+  "steel",
+  "grunge",
+  "floor"
+ ],
+ "cindergully": [
+  "stone",
+  "terrain",
+  "soil"
+ ],
+ "cinderhoist": [
+  "rubber",
+  "grunge",
+  "scratched",
+  "pattern"
+ ],
+ "cinderhummock": [
+  "stone",
+  "terrain",
+  "soil",
+  "moss"
+ ],
+ "cinderjack": [
+  "paint",
+  "metal",
+  "grunge",
+  "worn",
+  "industrial"
+ ],
+ "cinderlamina": [
+  "metal",
+  "sci-fi",
+  "pattern"
+ ],
+ "cinderlattice": [
+  "metal",
+  "steel",
+  "grunge",
+  "industrial",
+  "mesh",
+  "pattern"
+ ],
+ "cindermagdeck": [
+  "metal",
+  "sci-fi",
+  "military",
+  "floor",
+  "pattern"
+ ],
+ "cindermilled": [
+  "metal",
+  "aluminum",
+  "industrial"
+ ],
+ "cindermorainebed": [
+  "stone",
+  "terrain",
+  "rock",
+  "moss"
+ ],
+ "cinderoilpit": [
+  "concrete",
+  "grunge",
+  "worn",
+  "scratched",
+  "industrial",
+  "floor"
+ ],
+ "cinderpeatland": [
+  "stone",
+  "terrain",
+  "soil",
+  "moss",
+  "worn"
+ ],
+ "cinderplume": [
+  "metal",
+  "grunge",
+  "burnt",
+  "industrial",
+  "sci-fi"
+ ],
+ "cinderpressure": [
+  "rubber",
+  "worn",
+  "cracked"
+ ],
+ "cinderprowl": [
+  "metal",
+  "industrial",
+  "sci-fi",
+  "panel"
+ ],
+ "cinderpylon": [
+  "concrete",
+  "grunge",
+  "cracked"
+ ],
+ "cinderquartzmesh": [
+  "polymer",
+  "composite",
+  "grunge",
+  "worn",
+  "sci-fi",
+  "ceramic"
+ ],
+ "cinderripples": [
+  "stone",
+  "terrain",
+  "sand",
+  "gravel"
+ ],
+ "cinderropeway": [
+  "cloth",
+  "fabric",
+  "textile",
+  "worn",
+  "woven"
+ ],
+ "cindersaltpan": [
+  "stone",
+  "terrain",
+  "gravel"
+ ],
+ "cindersap": [
+  "paint",
+  "grunge",
+  "industrial",
+  "military"
+ ],
+ "cinderscavenge": [
+  "metal",
+  "worn",
+  "scratched",
+  "cracked",
+  "panel"
+ ],
+ "cindershelling": [
+  "concrete",
+  "worn",
+  "cracked",
+  "wall"
+ ],
+ "cinderslope": [
+  "stone",
+  "terrain",
+  "moss"
+ ],
+ "cindersluicebay": [
+  "concrete",
+  "grunge",
+  "military"
+ ],
+ "cinderspline": [
+  "metal",
+  "grunge",
+  "worn",
+  "scratched",
+  "pattern"
+ ],
+ "cindersylvan": [
+  "stone",
+  "terrain",
+  "soil",
+  "moss"
+ ],
+ "cinderthroat": [
+  "metal",
+  "rust",
+  "mesh",
+  "pattern"
+ ],
+ "cindertimbermill": [
+  "wood",
+  "timber",
+  "lumber",
+  "end grain",
+  "scratched",
+  "cracked",
+  "burnt"
+ ],
+ "cindertolbachik": [
+  "stone",
+  "terrain",
+  "rock",
+  "volcanic"
+ ],
+ "cinderwireloom": [
+  "metal"
+ ],
+ "claddingcryo": [
+  "paint",
+  "sci-fi",
+  "wall",
+  "panel"
+ ],
+ "claddingforge": [
+  "paint",
+  "sci-fi",
+  "wall",
+  "panel"
+ ],
+ "claddingwarden": [
+  "paint",
+  "sci-fi",
+  "wall",
+  "panel"
+ ],
+ "cleatc": [
+  "concrete",
+  "worn",
+  "scratched",
+  "industrial",
+  "floor"
+ ],
+ "cleatd": [
+  "concrete",
+  "worn",
+  "scratched",
+  "industrial",
+  "floor"
+ ],
+ "cleatn": [
+  "concrete",
+  "worn",
+  "scratched",
+  "industrial",
+  "floor"
+ ],
+ "cleatv": [
+  "concrete",
+  "worn",
+  "scratched",
+  "industrial",
+  "floor"
+ ],
+ "clutch": [
+  "rubber",
+  "floor"
+ ],
+ "colliderbronze": [
+  "metal",
+  "brass",
+  "brushed",
+  "rivets",
+  "grunge",
+  "worn",
+  "industrial",
+  "sci-fi",
+  "panel"
+ ],
+ "collidercopper": [
+  "metal",
+  "copper",
+  "brushed",
+  "rivets",
+  "grunge",
+  "worn",
+  "industrial",
+  "sci-fi",
+  "panel"
+ ],
+ "collidergunmetal": [
+  "metal",
+  "brushed",
+  "rivets",
+  "grunge",
+  "worn",
+  "industrial",
+  "sci-fi",
+  "panel"
+ ],
+ "collidernickel": [
+  "metal",
+  "brushed",
+  "rivets",
+  "grunge",
+  "worn",
+  "industrial",
+  "sci-fi",
+  "panel"
+ ],
+ "comb": [
+  "metal",
+  "steel",
+  "worn",
+  "sci-fi",
+  "mesh",
+  "pattern",
+  "scratched"
+ ],
+ "compressorcryo": [
+  "paint",
+  "metal",
+  "sci-fi"
+ ],
+ "compressorforge": [
+  "paint",
+  "metal",
+  "sci-fi"
+ ],
+ "compressorwarden": [
+  "paint",
+  "metal",
+  "sci-fi"
+ ],
+ "convectorcryo": [
+  "paint",
+  "aluminum",
+  "metal",
+  "sci-fi"
+ ],
+ "convectorforge": [
+  "paint",
+  "aluminum",
+  "metal",
+  "sci-fi"
+ ],
+ "convectorwarden": [
+  "paint",
+  "aluminum",
+  "metal",
+  "sci-fi"
+ ],
+ "core": [
+  "carbon",
+  "composite",
+  "sci-fi",
+  "grunge"
+ ],
+ "coredust": [
+  "concrete",
+  "grunge",
+  "worn",
+  "cracked",
+  "burnt"
+ ],
+ "corsair": [
+  "cloth",
+  "fabric",
+  "textile",
+  "military",
+  "pattern",
+  "woven",
+  "worn"
+ ],
+ "cowlcarbon": [
+  "metal",
+  "rivets",
+  "sci-fi",
+  "scratched"
+ ],
+ "cowldiver": [
+  "metal",
+  "rivets",
+  "sci-fi",
+  "scratched"
+ ],
+ "cowlsiren": [
+  "paint",
+  "rivets",
+  "sci-fi",
+  "scratched"
+ ],
+ "cruisercarbon": [
+  "metal",
+  "sci-fi"
+ ],
+ "cruiserdiver": [
+  "metal",
+  "sci-fi"
+ ],
+ "cruisersiren": [
+  "paint",
+  "metal",
+  "sci-fi"
+ ],
+ "crushcopper": [
+  "metal",
+  "copper",
+  "brushed",
+  "grunge",
+  "worn",
+  "burnt"
+ ],
+ "crushgunmetal": [
+  "metal",
+  "grunge",
+  "worn",
+  "burnt"
+ ],
+ "crushsteel": [
+  "metal",
+  "steel",
+  "brushed",
+  "grunge",
+  "worn",
+  "burnt"
+ ],
+ "crushtitanium": [
+  "metal",
+  "grunge",
+  "worn",
+  "burnt",
+  "sci-fi"
+ ],
+ "cryogen": [
+  "paint",
+  "rust",
+  "steel",
+  "aluminum",
+  "metal",
+  "grunge",
+  "cracked"
+ ],
+ "curtain": [
+  "metal",
+  "steel",
+  "grunge",
+  "mesh",
+  "worn"
+ ],
+ "deepdeckcarbon": [
+  "metal",
+  "sci-fi",
+  "floor",
+  "grunge"
+ ],
+ "deepdeckdiver": [
+  "metal",
+  "sci-fi",
+  "floor",
+  "grunge"
+ ],
+ "deepdecksiren": [
+  "paint",
+  "sci-fi",
+  "floor",
+  "grunge"
+ ],
+ "diecastcarbon": [
+  "metal",
+  "iron",
+  "sci-fi"
+ ],
+ "diecastdiver": [
+  "metal",
+  "iron",
+  "sci-fi"
+ ],
+ "diecastsiren": [
+  "paint",
+  "iron",
+  "metal",
+  "sci-fi"
+ ],
+ "distill": [
+  "metal",
+  "steel",
+  "brushed",
+  "grunge",
+  "worn",
+  "industrial",
+  "military",
+  "panel"
+ ],
+ "dockteal": [
+  "paint",
+  "rust",
+  "grunge",
+  "worn",
+  "scratched"
+ ],
+ "dockyard": [
+  "paint",
+  "rust",
+  "grunge",
+  "worn",
+  "industrial"
+ ],
+ "driftc": [
+  "stone",
+  "terrain",
+  "ice",
+  "cracked"
+ ],
+ "driftn": [
+  "stone",
+  "terrain",
+  "ice",
+  "cracked"
+ ],
+ "driftv": [
+  "stone",
+  "terrain",
+  "ice",
+  "cracked"
+ ],
+ "drumbeacon": [
+  "paint",
+  "iron",
+  "metal",
+  "grunge",
+  "worn",
+  "scratched"
+ ],
+ "drumlunar": [
+  "paint",
+  "iron",
+  "metal",
+  "grunge",
+  "worn",
+  "scratched",
+  "sci-fi"
+ ],
+ "drummarine": [
+  "paint",
+  "iron",
+  "metal",
+  "grunge",
+  "worn",
+  "scratched"
+ ],
+ "drumstorm": [
+  "paint",
+  "iron",
+  "metal",
+  "grunge",
+  "worn",
+  "scratched"
+ ],
+ "drydock": [
+  "paint",
+  "steel",
+  "metal",
+  "grunge",
+  "worn",
+  "industrial",
+  "military"
+ ],
+ "drymud": [
+  "stone",
+  "terrain",
+  "soil",
+  "rock",
+  "gravel",
+  "grunge",
+  "cracked",
+  "military",
+  "floor"
+ ],
+ "ember": [
+  "stone",
+  "terrain",
+  "rock",
+  "volcanic",
+  "cracked",
+  "burnt"
+ ],
+ "embers": [
+  "concrete",
+  "worn",
+  "burnt",
+  "floor",
+  "grunge",
+  "cracked"
+ ],
+ "extrusioncopper": [
+  "metal",
+  "copper",
+  "brushed",
+  "worn",
+  "industrial"
+ ],
+ "extrusiongunmetal": [
+  "metal",
+  "worn",
+  "industrial"
+ ],
+ "extrusionnickel": [
+  "metal",
+  "brushed",
+  "worn",
+  "industrial"
+ ],
+ "extrusionsteel": [
+  "metal",
+  "steel",
+  "brushed",
+  "worn",
+  "industrial"
+ ],
+ "feeder": [
+  "metal",
+  "steel",
+  "scratched"
+ ],
+ "fellc": [
+  "stone",
+  "terrain",
+  "rock",
+  "moss"
+ ],
+ "felld": [
+  "stone",
+  "terrain",
+  "rock",
+  "moss"
+ ],
+ "felln": [
+  "stone",
+  "terrain",
+  "rock",
+  "moss"
+ ],
+ "fellv": [
+  "stone",
+  "terrain",
+  "rock",
+  "moss"
+ ],
+ "fireline": [
+  "cloth",
+  "fabric",
+  "textile",
+  "grunge",
+  "worn",
+  "burnt",
+  "pattern",
+  "woven"
+ ],
+ "fissurecryo": [
+  "paint",
+  "cracked",
+  "sci-fi",
+  "military"
+ ],
+ "fissureforge": [
+  "paint",
+  "cracked",
+  "sci-fi",
+  "military"
+ ],
+ "fissurewarden": [
+  "paint",
+  "cracked",
+  "sci-fi",
+  "military"
+ ],
+ "flare": [
+  "paint",
+  "rust",
+  "iron",
+  "metal",
+  "grunge",
+  "military",
+  "worn"
+ ],
+ "flint": [
+  "polymer",
+  "composite",
+  "industrial",
+  "tread",
+  "scratched"
+ ],
+ "forgewalk": [
+  "stone",
+  "terrain",
+  "rock",
+  "volcanic",
+  "worn",
+  "industrial",
+  "floor",
+  "grunge",
+  "cracked"
+ ],
+ "forgewallcryo": [
+  "paint",
+  "steel",
+  "rivets",
+  "metal",
+  "sci-fi",
+  "wall",
+  "worn"
+ ],
+ "forgewallforge": [
+  "paint",
+  "steel",
+  "rivets",
+  "metal",
+  "sci-fi",
+  "wall",
+  "worn"
+ ],
+ "forgewallwarden": [
+  "paint",
+  "steel",
+  "rivets",
+  "metal",
+  "sci-fi",
+  "wall",
+  "worn"
+ ],
+ "foundry": [
+  "metal",
+  "rust",
+  "aluminum",
+  "pattern",
+  "grunge",
+  "worn",
+  "scratched"
+ ],
+ "foundryfloor": [
+  "metal",
+  "rust",
+  "steel",
+  "iron",
+  "worn",
+  "scratched",
+  "industrial",
+  "floor",
+  "tread",
+  "pattern"
+ ],
+ "foundryhose": [
+  "metal",
+  "steel",
+  "brushed",
+  "scratched",
+  "pattern",
+  "woven"
+ ],
+ "freight": [
+  "wood",
+  "timber",
+  "lumber",
+  "planks",
+  "pine",
+  "worn",
+  "grunge",
+  "scratched",
+  "cracked"
+ ],
+ "freighterfield": [
+  "paint",
+  "rust",
+  "worn",
+  "scratched",
+  "industrial",
+  "wall",
+  "pattern"
+ ],
+ "freighterlunar": [
+  "paint",
+  "rust",
+  "worn",
+  "scratched",
+  "industrial",
+  "sci-fi",
+  "wall",
+  "pattern"
+ ],
+ "freighterrail": [
+  "paint",
+  "rust",
+  "worn",
+  "scratched",
+  "industrial",
+  "wall",
+  "pattern"
+ ],
+ "furnace": [
+  "stone",
+  "terrain",
+  "rock",
+  "volcanic",
+  "cracked"
+ ],
+ "gabbroc": [
+  "stone",
+  "terrain",
+  "rock",
+  "worn",
+  "cracked"
+ ],
+ "gabbrod": [
+  "stone",
+  "terrain",
+  "rock",
+  "worn",
+  "cracked"
+ ],
+ "gabbron": [
+  "stone",
+  "terrain",
+  "rock",
+  "worn",
+  "cracked"
+ ],
+ "gabbrov": [
+  "stone",
+  "terrain",
+  "rock",
+  "worn",
+  "cracked"
+ ],
+ "gimbalcryo": [
+  "paint",
+  "rivets",
+  "sci-fi"
+ ],
+ "gimbalforge": [
+  "paint",
+  "rivets",
+  "sci-fi"
+ ],
+ "gimbalwarden": [
+  "paint",
+  "rivets",
+  "sci-fi"
+ ],
+ "glacierbeacon": [
+  "paint",
+  "aluminum",
+  "metal",
+  "scratched",
+  "cracked",
+  "sci-fi",
+  "tile"
+ ],
+ "glacierlunar": [
+  "paint",
+  "aluminum",
+  "metal",
+  "scratched",
+  "cracked",
+  "sci-fi",
+  "tile"
+ ],
+ "glaciermarine": [
+  "paint",
+  "aluminum",
+  "metal",
+  "scratched",
+  "cracked",
+  "sci-fi",
+  "tile"
+ ],
+ "glacierstorm": [
+  "paint",
+  "aluminum",
+  "metal",
+  "scratched",
+  "cracked",
+  "sci-fi",
+  "tile"
+ ],
+ "graphite": [
+  "rubber",
+  "pattern",
+  "grunge",
+  "worn",
+  "scratched"
+ ],
+ "grip": [
+  "rubber",
+  "industrial",
+  "floor",
+  "tread",
+  "pattern",
+  "worn"
+ ],
+ "gunwellcarbon": [
+  "metal",
+  "sci-fi",
+  "scratched"
+ ],
+ "gunwelldiver": [
+  "metal",
+  "sci-fi",
+  "scratched"
+ ],
+ "gunwellsiren": [
+  "paint",
+  "sci-fi",
+  "scratched"
+ ],
+ "hammerbronze": [
+  "metal",
+  "brass",
+  "worn"
+ ],
+ "hammernickel": [
+  "metal",
+  "steel",
+  "brushed"
+ ],
+ "hammersteel": [
+  "metal",
+  "rust",
+  "steel",
+  "brushed",
+  "grunge"
+ ],
+ "hammertitanium": [
+  "metal",
+  "sci-fi",
+  "worn"
+ ],
+ "hangar": [
+  "paint",
+  "steel",
+  "metal",
+  "grunge",
+  "scratched",
+  "industrial"
+ ],
+ "hatchwaycryo": [
+  "paint",
+  "rivets",
+  "sci-fi",
+  "panel"
+ ],
+ "hatchwayforge": [
+  "paint",
+  "rivets",
+  "sci-fi",
+  "panel"
+ ],
+ "hatchwaywarden": [
+  "paint",
+  "rivets",
+  "sci-fi",
+  "panel"
+ ],
+ "hull": [
+  "metal",
+  "rust",
+  "iron",
+  "grunge",
+  "worn",
+  "scratched"
+ ],
+ "icecap": [
+  "paint",
+  "steel",
+  "metal",
+  "grunge",
+  "scratched"
+ ],
+ "igloocarbon": [
+  "metal",
+  "sci-fi",
+  "worn"
+ ],
+ "igloodiver": [
+  "metal",
+  "sci-fi",
+  "worn"
+ ],
+ "igloosiren": [
+  "paint",
+  "sci-fi",
+  "worn"
+ ],
+ "impactcanyon": [
+  "stone",
+  "terrain",
+  "gravel",
+  "volcanic",
+  "grunge",
+  "worn",
+  "floor"
+ ],
+ "impactcobalt": [
+  "stone",
+  "terrain",
+  "gravel",
+  "volcanic",
+  "grunge",
+  "worn",
+  "floor"
+ ],
+ "impactlunar": [
+  "stone",
+  "terrain",
+  "gravel",
+  "volcanic",
+  "grunge",
+  "worn",
+  "sci-fi",
+  "floor"
+ ],
+ "impactobsidian": [
+  "stone",
+  "terrain",
+  "rock",
+  "gravel",
+  "volcanic",
+  "grunge",
+  "worn",
+  "floor"
+ ],
+ "instrumentcarbon": [
+  "metal",
+  "sci-fi"
+ ],
+ "instrumentdiver": [
+  "metal",
+  "sci-fi"
+ ],
+ "instrumentsiren": [
+  "paint",
+  "sci-fi"
+ ],
+ "ironclad": [
+  "paint",
+  "rust",
+  "steel",
+  "metal",
+  "grunge",
+  "worn",
+  "military",
+  "cracked"
+ ],
+ "isotope": [
+  "metal",
+  "copper",
+  "brushed",
+  "grunge",
+  "burnt",
+  "worn",
+  "scratched"
+ ],
+ "kevlar": [
+  "cloth",
+  "fabric",
+  "textile",
+  "sci-fi",
+  "military",
+  "pattern",
+  "woven",
+  "grunge",
+  "worn"
+ ],
+ "kiln": [
+  "metal",
+  "steel",
+  "brass",
+  "sci-fi"
+ ],
+ "lifeboat": [
+  "paint",
+  "rust",
+  "grunge",
+  "worn",
+  "cracked",
+  "wall"
+ ],
+ "linerash": [
+  "rubber",
+  "grunge",
+  "worn",
+  "scratched"
+ ],
+ "linerdune": [
+  "rubber",
+  "grunge",
+  "worn",
+  "scratched"
+ ],
+ "linerfrost": [
+  "rubber",
+  "grunge",
+  "worn",
+  "scratched"
+ ],
+ "linersoot": [
+  "rubber",
+  "grunge",
+  "worn",
+  "scratched",
+  "burnt"
+ ],
+ "litterc": [
+  "stone",
+  "terrain",
+  "soil",
+  "moss",
+  "floor"
+ ],
+ "litterd": [
+  "stone",
+  "terrain",
+  "soil",
+  "moss",
+  "floor"
+ ],
+ "littern": [
+  "stone",
+  "terrain",
+  "soil",
+  "moss",
+  "floor"
+ ],
+ "litterv": [
+  "stone",
+  "terrain",
+  "soil",
+  "moss",
+  "floor"
+ ],
+ "lodec": [
+  "stone",
+  "terrain",
+  "rock",
+  "cracked"
+ ],
+ "loded": [
+  "stone",
+  "terrain",
+  "rock",
+  "cracked"
+ ],
+ "loden": [
+  "stone",
+  "terrain",
+  "rock",
+  "cracked"
+ ],
+ "lodev": [
+  "stone",
+  "terrain",
+  "rock",
+  "cracked"
+ ],
+ "magnesium": [
+  "metal",
+  "brushed",
+  "grunge",
+  "worn",
+  "burnt"
+ ],
+ "mains": [
+  "polymer",
+  "composite",
+  "sci-fi",
+  "electronics",
+  "grunge"
+ ],
+ "mantle": [
+  "cloth",
+  "fabric",
+  "textile",
+  "mesh",
+  "pattern",
+  "woven",
+  "grunge",
+  "worn"
+ ],
+ "matash": [
+  "rubber",
+  "tile",
+  "pattern",
+  "worn"
+ ],
+ "matdune": [
+  "rubber",
+  "tile",
+  "pattern"
+ ],
+ "matfrost": [
+  "rubber",
+  "tile",
+  "pattern"
+ ],
+ "matsoot": [
+  "rubber",
+  "grunge",
+  "burnt",
+  "tile",
+  "pattern"
+ ],
+ "milspeccarbon": [
+  "metal",
+  "rivets",
+  "sci-fi"
+ ],
+ "milspecdiver": [
+  "metal",
+  "rivets",
+  "sci-fi"
+ ],
+ "milspecsiren": [
+  "paint",
+  "rivets",
+  "sci-fi"
+ ],
+ "minercarbon": [
+  "metal",
+  "steel",
+  "sci-fi",
+  "wall",
+  "worn"
+ ],
+ "minerdiver": [
+  "metal",
+  "steel",
+  "sci-fi",
+  "wall",
+  "worn"
+ ],
+ "minersiren": [
+  "paint",
+  "steel",
+  "metal",
+  "sci-fi",
+  "wall",
+  "worn"
+ ],
+ "mirec": [
+  "stone",
+  "terrain",
+  "soil",
+  "gravel",
+  "moss"
+ ],
+ "mired": [
+  "stone",
+  "terrain",
+  "soil",
+  "gravel",
+  "moss"
+ ],
+ "miren": [
+  "stone",
+  "terrain",
+  "soil",
+  "gravel",
+  "moss"
+ ],
+ "mirev": [
+  "stone",
+  "terrain",
+  "soil",
+  "gravel",
+  "moss"
+ ],
+ "modulecryo": [
+  "paint",
+  "sci-fi",
+  "worn"
+ ],
+ "moduleforge": [
+  "paint",
+  "sci-fi",
+  "worn"
+ ],
+ "modulewarden": [
+  "paint",
+  "sci-fi",
+  "worn"
+ ],
+ "moon": [
+  "stone",
+  "terrain",
+  "soil",
+  "rock",
+  "gravel",
+  "volcanic"
+ ],
+ "moraine": [
+  "stone",
+  "terrain",
+  "ice",
+  "cracked"
+ ],
+ "mortarbeacon": [
+  "paint",
+  "steel",
+  "iron",
+  "metal",
+  "grunge",
+  "worn",
+  "cracked",
+  "industrial",
+  "military"
+ ],
+ "mortarfield": [
+  "paint",
+  "steel",
+  "iron",
+  "metal",
+  "grunge",
+  "worn",
+  "cracked",
+  "industrial",
+  "military"
+ ],
+ "mortarlunar": [
+  "paint",
+  "steel",
+  "iron",
+  "metal",
+  "grunge",
+  "worn",
+  "cracked",
+  "industrial",
+  "sci-fi",
+  "military"
+ ],
+ "mortarstorm": [
+  "paint",
+  "steel",
+  "iron",
+  "metal",
+  "grunge",
+  "worn",
+  "cracked",
+  "industrial",
+  "military"
+ ],
+ "mudflatc": [
+  "stone",
+  "terrain",
+  "sand",
+  "cracked",
+  "pattern"
+ ],
+ "mudflatd": [
+  "stone",
+  "terrain",
+  "sand",
+  "cracked",
+  "pattern"
+ ],
+ "mudflatn": [
+  "stone",
+  "terrain",
+  "sand",
+  "cracked",
+  "pattern"
+ ],
+ "mudflatv": [
+  "stone",
+  "terrain",
+  "sand",
+  "cracked",
+  "pattern"
+ ],
+ "nylon": [
+  "cloth",
+  "fabric",
+  "textile",
+  "burnt",
+  "pattern",
+  "woven",
+  "worn"
+ ],
+ "nylonsflame": [
+  "cloth",
+  "fabric",
+  "textile",
+  "pattern",
+  "woven",
+  "grunge",
+  "burnt"
+ ],
+ "nylonsnight": [
+  "cloth",
+  "fabric",
+  "textile",
+  "pattern",
+  "woven",
+  "grunge"
+ ],
+ "nylonsolive": [
+  "cloth",
+  "fabric",
+  "textile",
+  "pattern",
+  "woven",
+  "grunge"
+ ],
+ "nylonssand": [
+  "cloth",
+  "fabric",
+  "textile",
+  "pattern",
+  "woven",
+  "grunge"
+ ],
+ "obsidian": [
+  "polymer",
+  "composite",
+  "sci-fi",
+  "military",
+  "ceramic",
+  "worn"
+ ],
+ "oiled": [
+  "wood",
+  "timber",
+  "lumber",
+  "walnut",
+  "worn"
+ ],
+ "oilskin": [
+  "cloth",
+  "fabric",
+  "textile",
+  "worn",
+  "military",
+  "woven"
+ ],
+ "outpostcryo": [
+  "paint",
+  "brushed",
+  "sci-fi"
+ ],
+ "outpostforge": [
+  "paint",
+  "brushed",
+  "sci-fi"
+ ],
+ "outpostwarden": [
+  "paint",
+  "brushed",
+  "sci-fi"
+ ],
+ "oxidant": [
+  "metal",
+  "copper"
+ ],
+ "oxideveil": [
+  "metal",
+  "rust",
+  "iron",
+  "worn",
+  "burnt",
+  "scratched"
+ ],
+ "palletash": [
+  "wood",
+  "timber",
+  "lumber",
+  "planks",
+  "grunge",
+  "worn",
+  "scratched",
+  "industrial",
+  "floor"
+ ],
+ "palletcedar": [
+  "wood",
+  "timber",
+  "lumber",
+  "planks",
+  "cedar",
+  "grunge",
+  "worn",
+  "scratched",
+  "industrial",
+  "floor"
+ ],
+ "palletpitch": [
+  "wood",
+  "timber",
+  "lumber",
+  "planks",
+  "grunge",
+  "worn",
+  "scratched",
+  "industrial",
+  "floor",
+  "burnt"
+ ],
+ "palletwalnut": [
+  "wood",
+  "timber",
+  "lumber",
+  "planks",
+  "walnut",
+  "grunge",
+  "worn",
+  "scratched",
+  "industrial",
+  "floor"
+ ],
+ "parkc": [
+  "stone",
+  "terrain",
+  "soil",
+  "moss",
+  "floor"
+ ],
+ "parkd": [
+  "stone",
+  "terrain",
+  "soil",
+  "moss",
+  "floor"
+ ],
+ "parkn": [
+  "stone",
+  "terrain",
+  "soil",
+  "moss",
+  "floor"
+ ],
+ "parkv": [
+  "stone",
+  "terrain",
+  "soil",
+  "moss",
+  "floor"
+ ],
+ "patchbay": [
+  "metal",
+  "steel",
+  "worn",
+  "sci-fi",
+  "wall",
+  "panel"
+ ],
+ "patchcryo": [
+  "paint",
+  "rust",
+  "sci-fi",
+  "grunge"
+ ],
+ "patchforge": [
+  "paint",
+  "rust",
+  "sci-fi",
+  "grunge"
+ ],
+ "patchwarden": [
+  "paint",
+  "rust",
+  "sci-fi",
+  "grunge"
+ ],
+ "patinabronze": [
+  "metal",
+  "rust",
+  "brass",
+  "cracked",
+  "worn"
+ ],
+ "patinacopper": [
+  "metal",
+  "rust",
+  "copper",
+  "brushed",
+  "cracked"
+ ],
+ "patinasteel": [
+  "metal",
+  "rust",
+  "steel",
+  "brushed",
+  "cracked",
+  "grunge"
+ ],
+ "patinatitanium": [
+  "metal",
+  "rust",
+  "cracked",
+  "sci-fi"
+ ],
+ "pipeworkcarbon": [
+  "metal",
+  "sci-fi"
+ ],
+ "pipeworkdiver": [
+  "metal",
+  "sci-fi"
+ ],
+ "pipeworksiren": [
+  "paint",
+  "sci-fi"
+ ],
+ "plasma": [
+  "stone",
+  "terrain",
+  "rock"
+ ],
+ "plateletcarbon": [
+  "metal",
+  "rivets",
+  "sci-fi",
+  "tile",
+  "worn"
+ ],
+ "plateletdiver": [
+  "metal",
+  "rivets",
+  "sci-fi",
+  "tile",
+  "worn"
+ ],
+ "plateletsiren": [
+  "paint",
+  "rivets",
+  "sci-fi",
+  "tile",
+  "worn"
+ ],
+ "pottingcarbon": [
+  "metal",
+  "sci-fi"
+ ],
+ "pottingdiver": [
+  "metal",
+  "sci-fi"
+ ],
+ "pottingsiren": [
+  "paint",
+  "sci-fi"
+ ],
+ "presscryo": [
+  "paint",
+  "industrial",
+  "sci-fi"
+ ],
+ "pressforge": [
+  "paint",
+  "industrial",
+  "sci-fi"
+ ],
+ "presswarden": [
+  "paint",
+  "industrial",
+  "sci-fi"
+ ],
+ "primrose": [
+  "paint",
+  "rust",
+  "iron",
+  "metal",
+  "worn",
+  "scratched"
+ ],
+ "propellantbronze": [
+  "metal",
+  "brass",
+  "worn",
+  "sci-fi",
+  "pattern"
+ ],
+ "propellantgunmetal": [
+  "metal",
+  "worn",
+  "sci-fi",
+  "pattern",
+  "grunge"
+ ],
+ "propellantnickel": [
+  "metal",
+  "brushed",
+  "worn",
+  "sci-fi",
+  "pattern"
+ ],
+ "propellanttitanium": [
+  "metal",
+  "worn",
+  "sci-fi",
+  "pattern"
+ ],
+ "quenchcopper": [
+  "metal",
+  "copper",
+  "brushed",
+  "industrial"
+ ],
+ "quenchgunmetal": [
+  "metal",
+  "industrial",
+  "grunge"
+ ],
+ "quenchsteel": [
+  "metal",
+  "steel",
+  "brushed",
+  "industrial",
+  "grunge"
+ ],
+ "quenchtitanium": [
+  "metal",
+  "industrial",
+  "sci-fi",
+  "worn"
+ ],
+ "quilt": [
+  "cloth",
+  "fabric",
+  "textile",
+  "grunge",
+  "worn",
+  "industrial",
+  "military",
+  "pattern",
+  "woven"
+ ],
+ "rafters": [
+  "wood",
+  "timber",
+  "lumber",
+  "pine",
+  "cracked",
+  "burnt",
+  "wall"
+ ],
+ "railcarbon": [
+  "polymer",
+  "composite",
+  "worn",
+  "scratched",
+  "grunge",
+  "burnt"
+ ],
+ "railflight": [
+  "polymer",
+  "composite",
+  "worn",
+  "scratched"
+ ],
+ "railhazmat": [
+  "polymer",
+  "composite",
+  "worn",
+  "scratched"
+ ],
+ "railsignal": [
+  "polymer",
+  "composite",
+  "worn",
+  "scratched"
+ ],
+ "reactorcryo": [
+  "paint",
+  "brushed",
+  "rivets",
+  "sci-fi"
+ ],
+ "reactorforge": [
+  "paint",
+  "brushed",
+  "rivets",
+  "sci-fi"
+ ],
+ "reactorwarden": [
+  "paint",
+  "brushed",
+  "rivets",
+  "sci-fi"
+ ],
+ "refinery": [
+  "paint",
+  "rust",
+  "steel",
+  "iron",
+  "metal",
+  "grunge",
+  "worn",
+  "cracked",
+  "burnt",
+  "industrial"
+ ],
+ "relay": [
+  "paint"
+ ],
+ "relaycoilcryo": [
+  "paint",
+  "copper",
+  "brushed",
+  "metal",
+  "sci-fi"
+ ],
+ "relaycoilforge": [
+  "paint",
+  "copper",
+  "brushed",
+  "metal",
+  "sci-fi"
+ ],
+ "relaycoilwarden": [
+  "paint",
+  "copper",
+  "brushed",
+  "metal",
+  "sci-fi"
+ ],
+ "rescue": [
+  "paint",
+  "steel",
+  "metal",
+  "worn"
+ ],
+ "resinfield": [
+  "paint",
+  "worn",
+  "cracked",
+  "ceramic"
+ ],
+ "resinmarine": [
+  "paint",
+  "worn",
+  "cracked",
+  "ceramic"
+ ],
+ "resinrail": [
+  "paint",
+  "worn",
+  "cracked",
+  "ceramic"
+ ],
+ "resinstorm": [
+  "paint",
+  "worn",
+  "cracked",
+  "ceramic"
+ ],
+ "ribbedash": [
+  "rubber",
+  "scratched",
+  "industrial",
+  "floor",
+  "tread",
+  "pattern",
+  "worn"
+ ],
+ "ribbeddune": [
+  "rubber",
+  "scratched",
+  "industrial",
+  "floor",
+  "tread",
+  "pattern"
+ ],
+ "ribbedfrost": [
+  "rubber",
+  "scratched",
+  "industrial",
+  "floor",
+  "tread",
+  "pattern"
+ ],
+ "ribbedsoot": [
+  "rubber",
+  "grunge",
+  "scratched",
+  "burnt",
+  "industrial",
+  "floor",
+  "tread",
+  "pattern"
+ ],
+ "ridge": [
+  "rubber",
+  "scratched",
+  "industrial",
+  "floor",
+  "tread"
+ ],
+ "riftcanyon": [
+  "stone",
+  "terrain",
+  "rock",
+  "volcanic",
+  "burnt"
+ ],
+ "riftcobalt": [
+  "stone",
+  "terrain",
+  "rock",
+  "volcanic"
+ ],
+ "riftglacial": [
+  "stone",
+  "terrain",
+  "rock",
+  "ice",
+  "volcanic"
+ ],
+ "riftsulfur": [
+  "stone",
+  "terrain",
+  "rock",
+  "volcanic"
+ ],
+ "rivetbronze": [
+  "metal",
+  "brass",
+  "rivets",
+  "grunge",
+  "industrial",
+  "sci-fi",
+  "panel",
+  "worn"
+ ],
+ "rivetcopper": [
+  "metal",
+  "copper",
+  "brushed",
+  "rivets",
+  "grunge",
+  "industrial",
+  "sci-fi",
+  "panel"
+ ],
+ "riveter": [
+  "metal",
+  "aluminum",
+  "rivets",
+  "worn",
+  "scratched"
+ ],
+ "rivetsteel": [
+  "metal",
+  "rust",
+  "steel",
+  "brushed",
+  "rivets",
+  "grunge",
+  "industrial",
+  "sci-fi",
+  "panel"
+ ],
+ "rivettitanium": [
+  "metal",
+  "rivets",
+  "grunge",
+  "industrial",
+  "sci-fi",
+  "panel",
+  "worn"
+ ],
+ "roadhog": [
+  "rubber",
+  "floor",
+  "tread",
+  "grunge"
+ ],
+ "rollupcarbon": [
+  "metal",
+  "sci-fi"
+ ],
+ "rollupdiver": [
+  "metal",
+  "sci-fi"
+ ],
+ "rollupsiren": [
+  "paint",
+  "sci-fi"
+ ],
+ "rosettecarbon": [
+  "metal",
+  "sci-fi",
+  "ceramic"
+ ],
+ "rosettediver": [
+  "metal",
+  "sci-fi",
+  "ceramic"
+ ],
+ "rosettesiren": [
+  "paint",
+  "sci-fi",
+  "ceramic"
+ ],
+ "sandplatec": [
+  "paint",
+  "rust",
+  "grunge",
+  "worn",
+  "burnt",
+  "military"
+ ],
+ "sandplated": [
+  "paint",
+  "rust",
+  "grunge",
+  "worn",
+  "burnt",
+  "military"
+ ],
+ "sandplaten": [
+  "paint",
+  "rust",
+  "grunge",
+  "worn",
+  "burnt",
+  "military"
+ ],
+ "sandplatev": [
+  "paint",
+  "rust",
+  "grunge",
+  "worn",
+  "burnt",
+  "military"
+ ],
+ "schistcanyon": [
+  "stone",
+  "terrain",
+  "rock",
+  "grunge",
+  "cracked",
+  "military"
+ ],
+ "schistcobalt": [
+  "stone",
+  "terrain",
+  "rock",
+  "grunge",
+  "cracked",
+  "military"
+ ],
+ "schistglacial": [
+  "stone",
+  "terrain",
+  "rock",
+  "ice",
+  "grunge",
+  "cracked",
+  "military"
+ ],
+ "schistlunar": [
+  "stone",
+  "terrain",
+  "rock",
+  "grunge",
+  "cracked",
+  "sci-fi",
+  "military"
+ ],
+ "scout": [
+  "leather",
+  "worn",
+  "cracked"
+ ],
+ "scrapperc": [
+  "metal",
+  "rust",
+  "steel",
+  "iron",
+  "worn",
+  "scratched",
+  "sci-fi",
+  "military",
+  "grunge"
+ ],
+ "scrapperd": [
+  "metal",
+  "rust",
+  "steel",
+  "iron",
+  "worn",
+  "scratched",
+  "sci-fi",
+  "military",
+  "grunge"
+ ],
+ "scrappern": [
+  "metal",
+  "rust",
+  "steel",
+  "iron",
+  "worn",
+  "scratched",
+  "sci-fi",
+  "military",
+  "grunge"
+ ],
+ "scrapperv": [
+  "metal",
+  "rust",
+  "steel",
+  "iron",
+  "worn",
+  "scratched",
+  "burnt",
+  "sci-fi",
+  "military",
+  "grunge"
+ ],
+ "screecobalt": [
+  "stone",
+  "terrain",
+  "rock",
+  "gravel"
+ ],
+ "screeglacial": [
+  "stone",
+  "terrain",
+  "rock",
+  "gravel",
+  "ice"
+ ],
+ "screenbronze": [
+  "metal",
+  "brass",
+  "worn",
+  "industrial",
+  "mesh",
+  "pattern",
+  "woven"
+ ],
+ "screengunmetal": [
+  "metal",
+  "worn",
+  "industrial",
+  "mesh",
+  "pattern",
+  "woven"
+ ],
+ "screennickel": [
+  "metal",
+  "brushed",
+  "worn",
+  "industrial",
+  "mesh",
+  "pattern",
+  "woven"
+ ],
+ "screeobsidian": [
+  "stone",
+  "terrain",
+  "rock",
+  "gravel",
+  "volcanic"
+ ],
+ "screesulfur": [
+  "stone",
+  "terrain",
+  "rock",
+  "gravel"
+ ],
+ "scrub": [
+  "metal",
+  "rust",
+  "steel",
+  "sci-fi",
+  "worn"
+ ],
+ "sealash": [
+  "rubber",
+  "worn",
+  "cracked"
+ ],
+ "sealdune": [
+  "rubber",
+  "worn",
+  "cracked"
+ ],
+ "sealfrost": [
+  "rubber",
+  "worn",
+  "cracked"
+ ],
+ "sealsoot": [
+  "rubber",
+  "grunge",
+  "worn",
+  "cracked",
+  "burnt"
+ ],
+ "separatorcryo": [
+  "paint",
+  "metal",
+  "sci-fi",
+  "worn"
+ ],
+ "separatorforge": [
+  "paint",
+  "metal",
+  "sci-fi",
+  "worn"
+ ],
+ "separatorwarden": [
+  "paint",
+  "metal",
+  "sci-fi",
+  "worn"
+ ],
+ "service": [
+  "paint",
+  "brushed",
+  "grunge",
+  "scratched",
+  "industrial",
+  "military"
+ ],
+ "servicebay": [
+  "paint",
+  "steel",
+  "metal",
+  "grunge",
+  "worn",
+  "scratched",
+  "industrial",
+  "floor",
+  "pattern"
+ ],
+ "severancecarbon": [
+  "metal",
+  "sci-fi"
+ ],
+ "severancediver": [
+  "metal",
+  "sci-fi"
+ ],
+ "severancesiren": [
+  "paint",
+  "sci-fi"
+ ],
+ "shale": [
+  "stone",
+  "terrain",
+  "rock",
+  "volcanic",
+  "grunge",
+  "cracked",
+  "military"
+ ],
+ "shelfc": [
+  "stone",
+  "terrain",
+  "volcanic",
+  "burnt"
+ ],
+ "shelfd": [
+  "stone",
+  "terrain",
+  "volcanic",
+  "burnt"
+ ],
+ "shelfn": [
+  "stone",
+  "terrain",
+  "volcanic",
+  "burnt"
+ ],
+ "shelfv": [
+  "stone",
+  "terrain",
+  "volcanic",
+  "burnt"
+ ],
+ "shockcryo": [
+  "paint",
+  "sci-fi"
+ ],
+ "shockforge": [
+  "paint",
+  "sci-fi"
+ ],
+ "shockwarden": [
+  "paint",
+  "sci-fi"
+ ],
+ "shred": [
+  "leather",
+  "grunge",
+  "worn",
+  "cracked"
+ ],
+ "skid": [
+  "rubber",
+  "pattern",
+  "worn",
+  "scratched"
+ ],
+ "skinarmy": [
+  "leather",
+  "worn",
+  "scratched",
+  "cracked",
+  "military"
+ ],
+ "skincargo": [
+  "leather",
+  "worn",
+  "scratched",
+  "cracked",
+  "industrial"
+ ],
+ "skingraphite": [
+  "leather",
+  "worn",
+  "scratched",
+  "cracked",
+  "grunge"
+ ],
+ "skinport": [
+  "leather",
+  "worn",
+  "scratched",
+  "cracked"
+ ],
+ "slabcoal": [
+  "concrete",
+  "grunge",
+  "burnt",
+  "wall",
+  "panel"
+ ],
+ "slabquarry": [
+  "concrete",
+  "grunge",
+  "burnt",
+  "wall",
+  "panel"
+ ],
+ "slabrust": [
+  "concrete",
+  "grunge",
+  "burnt",
+  "wall",
+  "panel"
+ ],
+ "slagaeroshell": [
+  "carbon",
+  "iron",
+  "composite",
+  "grunge",
+  "scratched",
+  "cracked",
+  "military",
+  "pattern",
+  "woven"
+ ],
+ "slagbabbitt": [
+  "metal",
+  "iron",
+  "scratched",
+  "burnt",
+  "pattern"
+ ],
+ "slagburnline": [
+  "stone",
+  "terrain",
+  "soil",
+  "gravel",
+  "burnt"
+ ],
+ "slagcanyon": [
+  "stone",
+  "terrain",
+  "gravel",
+  "industrial",
+  "burnt"
+ ],
+ "slagcobalt": [
+  "stone",
+  "terrain",
+  "gravel",
+  "industrial"
+ ],
+ "slagcoburn": [
+  "paint",
+  "iron",
+  "metal",
+  "cracked",
+  "burnt",
+  "sci-fi",
+  "tile",
+  "ceramic"
+ ],
+ "slagcoldroll": [
+  "metal",
+  "steel",
+  "iron",
+  "burnt",
+  "industrial",
+  "grunge"
+ ],
+ "slagcrevasse": [
+  "stone",
+  "terrain",
+  "ice",
+  "cracked"
+ ],
+ "slagcrosstie": [
+  "wood",
+  "timber",
+  "lumber",
+  "planks",
+  "cracked",
+  "industrial",
+  "grunge"
+ ],
+ "slagcrusher": [
+  "stone",
+  "terrain",
+  "sand",
+  "gravel",
+  "grunge",
+  "floor"
+ ],
+ "slagderelict": [
+  "paint",
+  "rust",
+  "iron",
+  "metal",
+  "grunge"
+ ],
+ "slagdocklift": [
+  "paint",
+  "iron",
+  "metal",
+  "grunge",
+  "worn",
+  "tread"
+ ],
+ "slagferrule": [
+  "metal",
+  "steel",
+  "iron",
+  "worn",
+  "pattern",
+  "woven",
+  "grunge"
+ ],
+ "slagfibreboard": [
+  "wood",
+  "timber",
+  "lumber",
+  "strand board",
+  "grunge",
+  "worn",
+  "scratched"
+ ],
+ "slagfieldpack": [
+  "cloth",
+  "fabric",
+  "textile",
+  "worn",
+  "military",
+  "pattern",
+  "woven"
+ ],
+ "slagfiltersock": [
+  "cloth",
+  "fabric",
+  "textile",
+  "grunge",
+  "worn",
+  "burnt",
+  "industrial"
+ ],
+ "slagfissures": [
+  "stone",
+  "terrain",
+  "volcanic",
+  "cracked"
+ ],
+ "slagforeman": [
+  "leather",
+  "grunge",
+  "worn",
+  "cracked",
+  "industrial"
+ ],
+ "slagglacial": [
+  "stone",
+  "terrain",
+  "gravel",
+  "ice",
+  "industrial"
+ ],
+ "slaggranitewall": [
+  "stone",
+  "terrain",
+  "rock",
+  "worn",
+  "cracked"
+ ],
+ "slaggravdock": [
+  "metal",
+  "steel",
+  "iron",
+  "grunge",
+  "floor"
+ ],
+ "slaggully": [
+  "stone",
+  "terrain",
+  "soil"
+ ],
+ "slaghoist": [
+  "rubber",
+  "grunge",
+  "scratched",
+  "pattern"
+ ],
+ "slaghummock": [
+  "stone",
+  "terrain",
+  "soil",
+  "moss"
+ ],
+ "slagjack": [
+  "paint",
+  "iron",
+  "metal",
+  "grunge",
+  "worn",
+  "industrial"
+ ],
+ "slaglamina": [
+  "metal",
+  "iron",
+  "sci-fi",
+  "pattern",
+  "grunge"
+ ],
+ "slaglattice": [
+  "metal",
+  "steel",
+  "iron",
+  "grunge",
+  "industrial",
+  "mesh",
+  "pattern"
+ ],
+ "slagmagdeck": [
+  "metal",
+  "iron",
+  "sci-fi",
+  "military",
+  "floor",
+  "pattern"
+ ],
+ "slagmilled": [
+  "metal",
+  "iron",
+  "aluminum",
+  "industrial",
+  "grunge"
+ ],
+ "slagmorainebed": [
+  "stone",
+  "terrain",
+  "rock",
+  "moss"
+ ],
+ "slagoilpit": [
+  "concrete",
+  "grunge",
+  "worn",
+  "scratched",
+  "industrial",
+  "floor"
+ ],
+ "slagpeatland": [
+  "stone",
+  "terrain",
+  "soil",
+  "moss",
+  "worn"
+ ],
+ "slagplume": [
+  "metal",
+  "iron",
+  "grunge",
+  "burnt",
+  "industrial",
+  "sci-fi"
+ ],
+ "slagpressure": [
+  "rubber",
+  "worn",
+  "cracked",
+  "grunge"
+ ],
+ "slagprowl": [
+  "metal",
+  "iron",
+  "industrial",
+  "sci-fi",
+  "panel",
+  "grunge"
+ ],
+ "slagpylon": [
+  "concrete",
+  "grunge",
+  "cracked"
+ ],
+ "slagquartzmesh": [
+  "polymer",
+  "composite",
+  "grunge",
+  "worn",
+  "sci-fi",
+  "ceramic"
+ ],
+ "slagripples": [
+  "stone",
+  "terrain",
+  "sand",
+  "gravel"
+ ],
+ "slagropeway": [
+  "cloth",
+  "fabric",
+  "textile",
+  "worn",
+  "woven",
+  "grunge"
+ ],
+ "slagsaltpan": [
+  "stone",
+  "terrain",
+  "gravel"
+ ],
+ "slagsap": [
+  "paint",
+  "iron",
+  "metal",
+  "grunge",
+  "industrial",
+  "military"
+ ],
+ "slagscavenge": [
+  "metal",
+  "iron",
+  "worn",
+  "scratched",
+  "cracked",
+  "panel"
+ ],
+ "slagshelling": [
+  "concrete",
+  "worn",
+  "cracked",
+  "wall"
+ ],
+ "slagslope": [
+  "stone",
+  "terrain",
+  "moss"
+ ],
+ "slagsluicebay": [
+  "concrete",
+  "grunge",
+  "military"
+ ],
+ "slagspline": [
+  "metal",
+  "iron",
+  "grunge",
+  "worn",
+  "scratched",
+  "pattern"
+ ],
+ "slagsulfur": [
+  "stone",
+  "terrain",
+  "gravel",
+  "industrial"
+ ],
+ "slagsylvan": [
+  "stone",
+  "terrain",
+  "soil",
+  "moss"
+ ],
+ "slagthroat": [
+  "metal",
+  "rust",
+  "iron",
+  "mesh",
+  "pattern",
+  "grunge"
+ ],
+ "slagtimbermill": [
+  "wood",
+  "timber",
+  "lumber",
+  "end grain",
+  "scratched",
+  "cracked",
+  "burnt",
+  "grunge"
+ ],
+ "slagtolbachik": [
+  "stone",
+  "terrain",
+  "rock",
+  "volcanic"
+ ],
+ "slagwireloom": [
+  "metal",
+  "iron"
+ ],
+ "sledcryo": [
+  "paint",
+  "brushed",
+  "rivets",
+  "metal",
+  "sci-fi"
+ ],
+ "sledforge": [
+  "paint",
+  "brushed",
+  "rivets",
+  "metal",
+  "sci-fi"
+ ],
+ "sledwarden": [
+  "paint",
+  "brushed",
+  "rivets",
+  "metal",
+  "sci-fi"
+ ],
+ "slipway": [
+  "concrete",
+  "grunge",
+  "worn",
+  "scratched",
+  "cracked",
+  "burnt",
+  "industrial",
+  "floor"
+ ],
+ "sluicecarbon": [
+  "metal",
+  "sci-fi",
+  "worn"
+ ],
+ "sluicediver": [
+  "metal",
+  "sci-fi",
+  "worn"
+ ],
+ "sluicesiren": [
+  "paint",
+  "sci-fi",
+  "worn"
+ ],
+ "smelter": [
+  "metal",
+  "rust",
+  "steel",
+  "iron",
+  "grunge",
+  "worn",
+  "military"
+ ],
+ "soilglacial": [
+  "stone",
+  "terrain",
+  "soil",
+  "gravel",
+  "ice",
+  "cracked",
+  "floor",
+  "tile"
+ ],
+ "soillunar": [
+  "stone",
+  "terrain",
+  "soil",
+  "gravel",
+  "cracked",
+  "sci-fi",
+  "floor",
+  "tile"
+ ],
+ "soilobsidian": [
+  "stone",
+  "terrain",
+  "soil",
+  "rock",
+  "gravel",
+  "volcanic",
+  "cracked",
+  "floor",
+  "tile"
+ ],
+ "soilsulfur": [
+  "stone",
+  "terrain",
+  "soil",
+  "gravel",
+  "cracked",
+  "floor",
+  "tile"
+ ],
+ "spent": [
+  "metal",
+  "brass",
+  "burnt",
+  "grunge",
+  "worn"
+ ],
+ "spikecarbon": [
+  "metal",
+  "sci-fi",
+  "worn",
+  "scratched"
+ ],
+ "spikediver": [
+  "metal",
+  "sci-fi",
+  "worn",
+  "scratched"
+ ],
+ "spikesiren": [
+  "paint",
+  "metal",
+  "sci-fi",
+  "worn",
+  "scratched"
+ ],
+ "stairwaycarbon": [
+  "metal",
+  "sci-fi",
+  "floor",
+  "tread"
+ ],
+ "stairwaydiver": [
+  "metal",
+  "sci-fi",
+  "floor",
+  "tread"
+ ],
+ "stairwaysiren": [
+  "paint",
+  "sci-fi",
+  "floor",
+  "tread"
+ ],
+ "storm": [
+  "paint",
+  "rust",
+  "steel",
+  "metal",
+  "grunge",
+  "worn",
+  "industrial"
+ ],
+ "strata": [
+  "stone",
+  "terrain",
+  "sand",
+  "rock",
+  "volcanic",
+  "cracked",
+  "sci-fi",
+  "pattern"
+ ],
+ "stratawallcanyon": [
+  "stone",
+  "terrain",
+  "sand",
+  "rock",
+  "cracked",
+  "wall",
+  "burnt"
+ ],
+ "stratawallcobalt": [
+  "stone",
+  "terrain",
+  "sand",
+  "rock",
+  "cracked",
+  "wall"
+ ],
+ "stratawallglacial": [
+  "stone",
+  "terrain",
+  "sand",
+  "rock",
+  "ice",
+  "cracked",
+  "wall"
+ ],
+ "stratawalllunar": [
+  "stone",
+  "terrain",
+  "sand",
+  "rock",
+  "cracked",
+  "sci-fi",
+  "wall"
+ ],
+ "striation": [
+  "metal",
+  "steel",
+  "brushed",
+  "burnt",
+  "scratched"
+ ],
+ "strutbronze": [
+  "metal",
+  "brass",
+  "worn"
+ ],
+ "strutcopper": [
+  "metal",
+  "copper",
+  "brushed",
+  "worn"
+ ],
+ "strutgunmetal": [
+  "metal",
+  "worn",
+  "grunge"
+ ],
+ "strutnickel": [
+  "metal",
+  "brushed",
+  "worn"
+ ],
+ "sulfur": [
+  "paint",
+  "grunge",
+  "worn",
+  "scratched"
+ ],
+ "supplycarbon": [
+  "metal",
+  "sci-fi",
+  "wall",
+  "worn"
+ ],
+ "supplydiver": [
+  "metal",
+  "sci-fi",
+  "wall",
+  "worn"
+ ],
+ "supplysiren": [
+  "paint",
+  "metal",
+  "sci-fi",
+  "wall",
+  "worn"
+ ],
+ "surplus": [
+  "paint",
+  "steel",
+  "metal",
+  "grunge",
+  "military",
+  "worn"
+ ],
+ "tannery": [
+  "leather",
+  "worn",
+  "scratched"
+ ],
+ "tarmaccoal": [
+  "concrete",
+  "asphalt",
+  "worn",
+  "cracked",
+  "floor"
+ ],
+ "tarmacpolar": [
+  "concrete",
+  "asphalt",
+  "worn",
+  "cracked",
+  "floor"
+ ],
+ "tarmacquarry": [
+  "concrete",
+  "asphalt",
+  "worn",
+  "cracked",
+  "floor"
+ ],
+ "tarmacrust": [
+  "concrete",
+  "asphalt",
+  "worn",
+  "cracked",
+  "floor",
+  "grunge"
+ ],
+ "tensioncryo": [
+  "paint",
+  "steel",
+  "metal",
+  "sci-fi",
+  "mesh",
+  "grunge",
+  "worn"
+ ],
+ "tensionforge": [
+  "paint",
+  "steel",
+  "metal",
+  "sci-fi",
+  "mesh",
+  "grunge"
+ ],
+ "tensionwarden": [
+  "paint",
+  "steel",
+  "metal",
+  "sci-fi",
+  "mesh"
+ ],
+ "terminalcarbon": [
+  "metal",
+  "sci-fi"
+ ],
+ "terminaldiver": [
+  "metal",
+  "sci-fi"
+ ],
+ "terminalsiren": [
+  "paint",
+  "metal",
+  "sci-fi"
+ ],
+ "terrazzocoal": [
+  "concrete",
+  "worn",
+  "industrial",
+  "floor"
+ ],
+ "terrazzopolar": [
+  "concrete",
+  "worn",
+  "industrial",
+  "floor"
+ ],
+ "terrazzoquarry": [
+  "concrete",
+  "worn",
+  "industrial",
+  "floor"
+ ],
+ "terrazzorust": [
+  "concrete",
+  "worn",
+  "industrial",
+  "floor",
+  "grunge"
+ ],
+ "thermal": [
+  "metal"
+ ],
+ "towerscryo": [
+  "paint",
+  "rivets",
+  "sci-fi",
+  "worn"
+ ],
+ "towersforge": [
+  "paint",
+  "rivets",
+  "sci-fi",
+  "worn"
+ ],
+ "towerswarden": [
+  "paint",
+  "rivets",
+  "sci-fi",
+  "worn"
+ ],
+ "trackedc": [
+  "stone",
+  "terrain",
+  "soil",
+  "industrial",
+  "floor",
+  "tread"
+ ],
+ "trackedd": [
+  "stone",
+  "terrain",
+  "soil",
+  "industrial",
+  "floor",
+  "tread"
+ ],
+ "trackedn": [
+  "stone",
+  "terrain",
+  "soil",
+  "industrial",
+  "floor",
+  "tread"
+ ],
+ "trackedv": [
+  "stone",
+  "terrain",
+  "soil",
+  "industrial",
+  "floor",
+  "tread"
+ ],
+ "trailc": [
+  "stone",
+  "terrain",
+  "soil",
+  "rock",
+  "moss",
+  "grunge",
+  "worn",
+  "military"
+ ],
+ "traild": [
+  "stone",
+  "terrain",
+  "soil",
+  "rock",
+  "moss",
+  "grunge",
+  "worn",
+  "military"
+ ],
+ "trailn": [
+  "stone",
+  "terrain",
+  "soil",
+  "rock",
+  "moss",
+  "grunge",
+  "worn",
+  "military"
+ ],
+ "trailv": [
+  "stone",
+  "terrain",
+  "soil",
+  "rock",
+  "moss",
+  "grunge",
+  "worn",
+  "military"
+ ],
+ "transitcarbon": [
+  "metal",
+  "sci-fi"
+ ],
+ "transitdiver": [
+  "metal",
+  "sci-fi"
+ ],
+ "transitsiren": [
+  "paint",
+  "sci-fi"
+ ],
+ "tundra": [
+  "stone",
+  "terrain",
+  "rock",
+  "moss"
+ ],
+ "turbinecarbon": [
+  "metal",
+  "industrial",
+  "sci-fi",
+  "grunge",
+  "scratched",
+  "burnt"
+ ],
+ "turbinediver": [
+  "metal",
+  "industrial",
+  "sci-fi",
+  "grunge",
+  "scratched",
+  "burnt"
+ ],
+ "turbinesiren": [
+  "paint",
+  "industrial",
+  "sci-fi",
+  "grunge",
+  "scratched",
+  "burnt"
+ ],
+ "undercroftcryo": [
+  "paint",
+  "sci-fi"
+ ],
+ "undercroftforge": [
+  "paint",
+  "sci-fi"
+ ],
+ "undercroftwarden": [
+  "paint",
+  "sci-fi"
+ ],
+ "veinsc": [
+  "stone",
+  "terrain",
+  "rock",
+  "ice",
+  "worn"
+ ],
+ "veinsd": [
+  "stone",
+  "terrain",
+  "rock",
+  "ice",
+  "worn"
+ ],
+ "veinsn": [
+  "stone",
+  "terrain",
+  "rock",
+  "ice",
+  "worn"
+ ],
+ "veinsv": [
+  "stone",
+  "terrain",
+  "rock",
+  "ice",
+  "worn"
+ ],
+ "ventstackcryo": [
+  "paint",
+  "cracked",
+  "sci-fi"
+ ],
+ "ventstackforge": [
+  "paint",
+  "cracked",
+  "sci-fi"
+ ],
+ "ventstackwarden": [
+  "paint",
+  "cracked",
+  "sci-fi"
+ ],
+ "warpaintc": [
+  "paint",
+  "grunge",
+  "worn",
+  "scratched",
+  "sci-fi",
+  "military"
+ ],
+ "warpaintd": [
+  "paint",
+  "grunge",
+  "worn",
+  "scratched",
+  "sci-fi",
+  "military"
+ ],
+ "warpaintn": [
+  "paint",
+  "grunge",
+  "worn",
+  "scratched",
+  "sci-fi",
+  "military"
+ ],
+ "warpaintv": [
+  "paint",
+  "grunge",
+  "worn",
+  "scratched",
+  "burnt",
+  "sci-fi",
+  "military"
+ ],
+ "washc": [
+  "metal",
+  "industrial",
+  "floor",
+  "worn",
+  "scratched"
+ ],
+ "washd": [
+  "metal",
+  "industrial",
+  "floor",
+  "worn",
+  "scratched"
+ ],
+ "washn": [
+  "metal",
+  "industrial",
+  "floor",
+  "worn",
+  "scratched"
+ ],
+ "washoutc": [
+  "stone",
+  "terrain",
+  "sand",
+  "soil",
+  "rock",
+  "gravel"
+ ],
+ "washoutd": [
+  "stone",
+  "terrain",
+  "sand",
+  "soil",
+  "rock",
+  "gravel"
+ ],
+ "washoutn": [
+  "stone",
+  "terrain",
+  "sand",
+  "soil",
+  "rock",
+  "gravel"
+ ],
+ "washoutv": [
+  "stone",
+  "terrain",
+  "sand",
+  "soil",
+  "rock",
+  "gravel"
+ ],
+ "washv": [
+  "metal",
+  "burnt",
+  "industrial",
+  "floor",
+  "worn",
+  "scratched"
+ ],
+ "weavecrimson": [
+  "carbon",
+  "copper",
+  "paint",
+  "composite",
+  "worn",
+  "scratched",
+  "sci-fi",
+  "pattern",
+  "woven"
+ ],
+ "weavemarine": [
+  "carbon",
+  "paint",
+  "composite",
+  "worn",
+  "scratched",
+  "sci-fi",
+  "pattern",
+  "woven"
+ ],
+ "weavesolar": [
+  "carbon",
+  "paint",
+  "composite",
+  "worn",
+  "scratched",
+  "sci-fi",
+  "pattern",
+  "woven"
+ ],
+ "weavestealth": [
+  "carbon",
+  "paint",
+  "composite",
+  "worn",
+  "scratched",
+  "sci-fi",
+  "pattern",
+  "woven"
+ ],
+ "weldcopper": [
+  "metal",
+  "copper",
+  "brushed",
+  "industrial",
+  "panel",
+  "burnt"
+ ],
+ "weldgunmetal": [
+  "metal",
+  "industrial",
+  "panel",
+  "grunge",
+  "burnt"
+ ],
+ "weldnickel": [
+  "metal",
+  "steel",
+  "brushed",
+  "industrial",
+  "panel",
+  "burnt"
+ ],
+ "weldsteel": [
+  "metal",
+  "rust",
+  "steel",
+  "brushed",
+  "industrial",
+  "panel",
+  "grunge",
+  "burnt"
+ ],
+ "wick": [
+  "stone",
+  "terrain",
+  "grunge",
+  "cracked",
+  "burnt",
+  "sci-fi",
+  "ceramic"
+ ],
+ "wreckfield": [
+  "paint",
+  "rust",
+  "iron",
+  "metal",
+  "grunge",
+  "industrial",
+  "military"
+ ],
+ "wreckmarine": [
+  "paint",
+  "rust",
+  "iron",
+  "metal",
+  "grunge",
+  "industrial",
+  "military"
+ ],
+ "wreckrail": [
+  "paint",
+  "rust",
+  "iron",
+  "metal",
+  "grunge",
+  "industrial",
+  "military",
+  "worn"
+ ],
+ "wreckstorm": [
+  "paint",
+  "rust",
+  "iron",
+  "metal",
+  "grunge",
+  "industrial",
+  "military"
+ ],
+ "zincwash": [
+  "metal",
+  "steel",
+  "industrial",
+  "worn"
+ ]
+}

@@ -1,0 +1,7 @@
+@font-face{font-family:Manrope;src:url(/sans.woff2);font-display:swap}
+body{background:#151718;color:#faf8f6;margin:auto;padding:24px clamp(16px,4vw,72px);max-width:1440px;font:16px/1.5 Manrope,system-ui,sans-serif}
+header,header a,nav{display:flex;flex-wrap:wrap;gap:16px;align-items:center}header{justify-content:space-between;font-weight:750}header a{gap:9px}
+h1{margin:60px 0 20px;max-width:950px;letter-spacing:-.05em;font-size:clamp(34px,5vw,70px);line-height:1.08}
+p{color:#b8bfc8;max-width:770px;margin:6px 0}a{color:inherit;text-decoration:none}a:hover,a[aria-current],footer a,header>a:last-child{color:#ffb364}
+nav{margin:32px 0;font-size:15px;font-weight:650}section{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(41vw,200px),1fr));gap:26px 16px}section img{display:block;width:100%;height:auto;border-radius:12px;margin-bottom:12px}section a:hover img{outline:2px solid #ffb364}
+small{display:block;color:#b8bfc8}footer{padding:52px 0 16px;font-size:14px}

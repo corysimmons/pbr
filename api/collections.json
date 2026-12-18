@@ -1,0 +1,15 @@
+{
+ "armor": "cryogen ironclad core bulkhead brake flare icecap sandplatev mortarstorm ceramiccarbon warpaintn chalkaeroshell",
+ "weapons": "blackout carbide bore graphite brake brass magnesium hangar ironclad caulk oiled spent",
+ "vehicles": "chainn capstanwarden service shockforge drydock ridge chainv rescue matsoot hull igloocarbon drumstorm",
+ "bunkers": "breach servicebay ashcrete cinder forgewallwarden armorymarine chalkshelling abutment tarmaccoal chalklattice armoryrail ironclad",
+ "walls": "ashcrete breach cinder abutment forgewallforge claddingcryo fissurewarden airlockcryo slabcoal chalkprowl hull freight",
+ "floors": "chalkdocklift slagdocklift foundryfloor chalkmagdeck servicebay spikecarbon tarmaccoal matsoot grip chalklattice stairwaycarbon deepdeckdiver",
+ "machinery": "shockcryo capstanforge slagspline ventstackcryo chipsetcarbon mains thermal propellantbronze turbinecarbon pottingcarbon brass comb",
+ "spacecraft": "thermal cryogen deepdeckcarbon bulkhead igloocarbon ablativecarbon rivetsteel chalkaeroshell servicebay claddingwarden cowlcarbon airlockforge",
+ "fabric": "oilskin kevlar corsair scout quilt shred fireline nylonsolive mantle tannery canvasolive baffleolive",
+ "arctic": "moraine driftc chalkcrevasse veinsc screeglacial chipsc tundra gabbroc mudflatc alluviumc icecap cryogen",
+ "desert": "strata drymud chipsd trackedd mudflatd alluviumd traild sandplated soilsulfur cinderripples canvassand tarmacrust",
+ "temperate": "littern felln parkn alluviumn slaghummock trailn chipsn trackedn chalkhummock shale freight oilskin",
+ "volcanic": "ember furnace gabbrov chipsv screeobsidian basin alluviumv veinsv mudflatv riftsulfur trackedv washoutv"
+}

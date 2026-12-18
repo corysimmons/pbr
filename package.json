@@ -1,0 +1,26 @@
+{
+  "name": "pbr-surface-library",
+  "version": "1.0.0",
+  "description": "Interactive surface library with editable PBR textures and browser exports",
+  "scripts": {
+    "test": "node test.mjs http://127.0.0.1:5341/ full",
+    "build": "node build.mjs",
+    "thumbnails": "node render-thumbnails.mjs",
+    "deploy": "npm run build && wrangler deploy",
+    "preview": "python3 -m http.server 5341 --bind 127.0.0.1 -d public"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "esbuild": "^0.28.2",
+    "fast-png": "^8.0.0",
+    "fflate": "^0.8.4",
+    "playwright": "^1.58.2",
+    "three": "^0.187.0"
+  }
+}

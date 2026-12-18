@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 160" width="480" height="160">
+ <defs>
+  <linearGradient id="fill" x2="0" y2="1"><stop stop-color="#a67447"/><stop offset="1" stop-color="#332e29"/></linearGradient>
+  <path id="profile" d="M0 40H19Q27 40 31 28L48-27Q52-40 61-40H74Q84-40 88-27L105 28Q109 40 117 40H127Q134 40 138 30L152 0Q156-12 165-12H170Q178-12 183 1L194 30Q198 40 204 40H212V350H0Z"/>
+ </defs>
+ <rect width="480" height="160" fill="#23282d"/>
+ <g fill="url(#fill)" stroke="#ffbb77" stroke-width="4" stroke-linejoin="round">
+  <path transform="translate(14 80)" d="M0 10H19Q27 10 31 7L48-7Q52-10 61-10H74Q84-10 88-7L105 7Q109 10 117 10H127Q134 10 138 7L152 0Q156-3 165-3H170Q178-3 183 0L194 7Q198 10 204 10H212V116H0Z"/>
+  <use href="#profile" transform="translate(254 80)"/>
+ </g>
+ <path d="M10 80H230 M250 80H470" stroke="#d2d9de" stroke-width="2.5" stroke-dasharray="7 7"/>
+</svg>

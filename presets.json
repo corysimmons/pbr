@@ -1,0 +1,2670 @@
+{
+  "cryogen": {
+    "rough": -0.05, "metal": 0, "relief": 1.15, "depthScale": 0.045, "base": 0.68, "bump": 1.57, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -55, "elevation": 33, "power": 3.65, "env": 0.4, "ev": -0.25
+  },
+  "flare": {
+    "rough": -0.08, "metal": 0.12, "relief": 0.65, "depthScale": 0.035, "base": 0.27, "bump": 1.42, "scale": 1, "tiles": 1,
+    "azimuth": -49, "elevation": 41, "power": 3.45, "env": 0.46, "ev": -0.13
+  },
+  "refinery": {
+    "rough": -0.08, "metal": 0.14, "relief": 0.72, "depthScale": 0.03, "base": 0.32, "bump": 1.66, "scale": 1, "tiles": 1,
+    "azimuth": -53, "elevation": 47, "power": 3.75, "env": 0.45, "ev": -0.23
+  },
+  "ironclad": {
+    "rough": -0.15, "metal": 0.16, "relief": 0.74, "depthScale": 0.03, "base": 0.35, "bump": 1.83, "scale": 1, "tiles": 1,
+    "azimuth": -50, "elevation": 32, "power": 3.35, "env": 0.49, "ev": -0.22
+  },
+  "mortarstorm": {
+    "rough": -0.11, "metal": 0.12, "relief": 0.67, "depthScale": 0.03, "base": 0.27, "bump": 1.56, "scale": 1, "tiles": 1,
+    "azimuth": -51, "elevation": 41, "power": 3.7, "env": 0.62, "ev": 0.09
+  },
+  "oxidant": {
+    "rough": -0.07, "relief": 1.05, "depthScale": 0.035, "base": 0.31, "bump": 1.4,
+    "azimuth": -72, "elevation": 21, "power": 1.5, "env": 0.71, "ev": -0.85
+  },
+  "basin": {
+    "rough": 0.1, "relief": 1, "depthScale": 0.075, "bump": 1.04, "tiles": 2,
+    "azimuth": -62, "elevation": 27, "power": 3.55, "env": 0.64, "ev": 0.13
+  },
+  "oiled": {
+    "rough": -0.07, "metal": 0, "relief": 0.48, "depthScale": 0.01, "base": 0.75, "bump": 1.06, "ao": 0.78, "tiles": 1, "scale": 1,
+    "azimuth": -30, "elevation": -7, "power": 1.95, "env": 0.45, "ev": -0.09
+  },
+  "tannery": {
+    "rough": -0.1, "metal": 0, "relief": 0.74, "depthScale": 0.015, "base": 0.57, "bump": 1.68, "ao": 0.9, "tiles": 1, "scale": 1,
+    "azimuth": -42, "elevation": 7, "power": 2.95, "env": 0.4, "ev": -0.19
+  },
+  "grip": {
+    "rough": -0.06, "metal": 0, "relief": 0.54, "depthScale": 0.02, "base": 0.08, "bump": 0.94, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -59, "elevation": 26, "power": 3.45, "env": 0.42, "ev": -0.22
+  },
+  "brake": {
+    "rough": -0.05, "metal": 0, "relief": 0.42, "depthScale": 0.01, "base": 0.71, "bump": 0.85, "ao": 0.8, "tiles": 1, "scale": 1,
+    "azimuth": -41, "elevation": -6, "power": 1.15, "env": 0.36, "ev": -0.14
+  },
+  "thermal": {
+    "rough": -0.03, "metal": 0, "relief": 0.74, "depthScale": 0.055, "base": 0.55, "bump": 1.38, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -48, "elevation": 37, "power": 1.7, "env": 0.65, "ev": -0.59
+  },
+  "brass": {
+    "rough": -0.03, "metal": 0, "relief": 0.4, "depthScale": 0.01, "base": 0.45, "bump": 1.15, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -71, "elevation": 42, "power": 1.6, "env": 0.61, "ev": -0.84
+  },
+  "mains": {
+    "rough": -0.1, "metal": 0.08, "relief": 0.56, "depthScale": 0.015, "base": 0.14, "bump": 1.05, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -36, "elevation": 23, "power": 2.4, "env": 0.43, "ev": -0.27
+  },
+  "drymud": {
+    "rough": 0.04, "metal": 0, "relief": 0.72, "depthScale": 0.06, "base": 0.35, "bump": 1.39, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -70, "elevation": 25, "power": 3.35, "env": 0.3, "ev": -0.3
+  },
+  "tundra": {
+    "rough": 0.05, "metal": 0, "relief": 1.03, "depthScale": 0.055, "base": 0.62, "bump": 1.14, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.4, "env": 0.46, "ev": -0.17
+  },
+  "cinder": {
+    "rough": 0.04, "metal": 0, "relief": 0.64, "depthScale": 0.04, "base": 0.26, "bump": 1.23, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -57, "elevation": 35, "power": 3.15, "env": 0.4, "ev": -0.23
+  },
+  "fireline": {
+    "rough": 0.05, "metal": 0, "relief": 0.63, "depthScale": 0.02, "base": 0.73, "bump": 1.28, "ao": 0.95, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 28, "power": 3.05, "env": 0.46, "ev": -0.19
+  },
+  "obsidian": {
+    "rough": -0.16, "metal": 0, "relief": 0.67, "depthScale": 0.03, "base": 0.58, "bump": 1.07, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 18, "power": 2.65, "env": 0.35, "ev": -0.22
+  },
+  "rafters": {
+    "rough": 0.03, "metal": 0, "relief": 0.78, "depthScale": 0.085, "base": 0.69, "bump": 1.13, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -55, "elevation": 32, "power": 3.7, "env": 0.42, "ev": -0.1
+  },
+  "hull": {
+    "rough": 0.02, "metal": 0, "relief": 1.01, "depthScale": 0.04, "base": 0.55, "bump": 1.3, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -63, "elevation": 26, "power": 3.15, "env": 0.4, "ev": -0.32
+  },
+  "comb": {
+    "rough": 0.02, "metal": 0, "relief": 0.62, "depthScale": 0.025, "base": 0.8, "bump": 1.01, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -53, "elevation": 33, "power": 2.8, "env": 0.54, "ev": -0.3
+  },
+  "freight": {
+    "rough": -0.03, "metal": 0, "relief": 0.67, "depthScale": 0.01, "base": 0.76, "bump": 1.32, "ao": 0.96, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.46
+  },
+  "palletash": {
+    "rough": -0.06, "metal": 0, "relief": 0.65, "depthScale": 0.01, "base": 0.76, "bump": 1.26, "ao": 0.96, "tiles": 1, "scale": 1,
+    "azimuth": -70, "elevation": 32, "power": 3.35, "env": 0.35, "ev": -0.39
+  },
+  "palletcedar": {
+    "rough": -0.06, "metal": 0, "relief": 0.68, "depthScale": 0.01, "base": 0.71, "bump": 1.18, "ao": 0.96, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.27
+  },
+  "palletpitch": {
+    "rough": -0.16, "metal": 0, "relief": 0.73, "depthScale": 0.01, "base": 0.62, "bump": 1.13, "ao": 0.96, "tiles": 1, "scale": 1,
+    "azimuth": -46, "elevation": 5, "power": 2.8, "env": 0.61, "ev": 0.02
+  },
+  "palletwalnut": {
+    "rough": -0.17, "metal": 0, "relief": 0.57, "depthScale": 0.01, "base": 0.7, "bump": 1.19, "ao": 0.96, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.09
+  },
+  "chalkcrosstie": {
+    "rough": -0.05, "metal": 0, "relief": 0.71, "depthScale": 0.01, "base": 0.61, "bump": 1.47, "ao": 0.96, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.52
+  },
+  "cindercrosstie": {
+    "rough": -0.1, "metal": 0, "relief": 0.5, "depthScale": 0.02, "base": 0.79, "bump": 1.19, "ao": 0.96, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.07
+  },
+  "slagcrosstie": {
+    "rough": -0.08, "metal": 0, "relief": 0.64, "depthScale": 0.015, "base": 0.7, "bump": 0.97, "ao": 0.96, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.21
+  },
+  "chalkfibreboard": {
+    "rough": -0.06, "metal": 0, "relief": 1.14, "depthScale": 0.01, "base": 0.63, "bump": 1.7, "ao": 0.96, "tiles": 1, "scale": 1,
+    "azimuth": -70, "elevation": 32, "power": 3.35, "env": 0.35, "ev": -0.46
+  },
+  "cinderfibreboard": {
+    "rough": -0.07, "metal": 0, "relief": 0.75, "depthScale": 0.015, "base": 0.78, "bump": 1.41, "ao": 0.96, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.05
+  },
+  "slagfibreboard": {
+    "rough": -0.04, "metal": 0, "relief": 1.47, "depthScale": 0.01, "base": 0.66, "bump": 1.12, "ao": 0.96, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.3
+  },
+  "chalktimbermill": {
+    "rough": -0.05, "metal": 0, "relief": 1.25, "depthScale": 0.01, "base": 0.72, "bump": 1.58, "ao": 0.96, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.48
+  },
+  "cindertimbermill": {
+    "rough": -0.06, "metal": 0, "relief": 0.73, "depthScale": 0.04, "base": 0.66, "bump": 1.06, "ao": 0.96, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.16
+  },
+  "slagtimbermill": {
+    "rough": -0.04, "metal": 0, "relief": 1.53, "depthScale": 0.01, "base": 0.56, "bump": 1.37, "ao": 0.96, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.29
+  },
+  "scout": {
+    "rough": -0.17, "metal": 0, "relief": 1.02, "depthScale": 0.01, "base": 0.64, "bump": 1.21, "ao": 0.92, "tiles": 1, "scale": 1,
+    "azimuth": -46, "elevation": 5, "power": 2.8, "env": 0.61, "ev": -0.04
+  },
+  "shred": {
+    "rough": -0.01, "metal": 0, "relief": 0.77, "depthScale": 0.02, "base": 0.39, "bump": 0.9, "ao": 0.92, "tiles": 1, "scale": 1,
+    "azimuth": -46, "elevation": 5, "power": 2.8, "env": 0.61, "ev": 0.03
+  },
+  "skinarmy": {
+    "rough": -0.07, "metal": 0, "relief": 1.46, "depthScale": 0.015, "base": 0.5, "bump": 1.56, "ao": 0.92, "tiles": 1, "scale": 1,
+    "azimuth": -35, "elevation": 9, "power": 2.45, "env": 0.46, "ev": -0.15
+  },
+  "skincargo": {
+    "rough": -0.05, "metal": 0, "relief": 0.95, "depthScale": 0.015, "base": 0.42, "bump": 1.33, "ao": 0.92, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.39
+  },
+  "skingraphite": {
+    "rough": -0.14, "metal": 0, "relief": 0.83, "depthScale": 0.025, "base": 0.58, "bump": 1.37, "ao": 0.92, "tiles": 1, "scale": 1,
+    "azimuth": -46, "elevation": 5, "power": 2.8, "env": 0.61, "ev": 0.07
+  },
+  "skinport": {
+    "rough": -0.08, "metal": 0, "relief": 0.81, "depthScale": 0.015, "base": 0.63, "bump": 1.23, "ao": 0.92, "tiles": 1, "scale": 1,
+    "azimuth": -35, "elevation": 9, "power": 2.45, "env": 0.46, "ev": -0.29
+  },
+  "chalkforeman": {
+    "rough": -0.04, "metal": 0, "relief": 1.68, "depthScale": 0.02, "base": 0.67, "bump": 1.62, "ao": 0.92, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.52
+  },
+  "cinderforeman": {
+    "rough": -0.06, "metal": 0, "relief": 1.59, "depthScale": 0.02, "base": 0.73, "bump": 1.41, "ao": 0.92, "tiles": 1, "scale": 1,
+    "azimuth": -48, "elevation": 16, "power": 2.65, "env": 0.38, "ev": -0.18
+  },
+  "slagforeman": {
+    "rough": -0.02, "metal": 0, "relief": 1.59, "depthScale": 0.015, "base": 0.73, "bump": 1.26, "ao": 0.92, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.3
+  },
+  "corsair": {
+    "rough": -0.03, "metal": 0, "relief": 1.38, "depthScale": 0.025, "base": 0.66, "bump": 1.36, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.03
+  },
+  "mantle": {
+    "rough": 0.16, "metal": 0, "relief": 1.12, "depthScale": 0.01, "base": 0.51, "bump": 1.13, "ao": 0.88, "tiles": 1, "scale": 1,
+    "azimuth": -70, "elevation": 32, "power": 3.35, "env": 0.35, "ev": -0.41
+  },
+  "oilskin": {
+    "rough": -0.07, "metal": 0, "relief": 1.47, "depthScale": 0.015, "base": 0.76, "bump": 1.73, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.11
+  },
+  "kevlar": {
+    "rough": -0.05, "metal": 0, "relief": 0.75, "depthScale": 0.02, "base": 0.65, "bump": 0.97, "ao": 0.93, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 43, "power": 3.65, "env": 0.63, "ev": -0.09
+  },
+  "nylon": {
+    "rough": -0.09, "metal": 0, "relief": 0.85, "depthScale": 0.015, "base": 0.45, "bump": 1.19, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.23
+  },
+  "quilt": {
+    "rough": -0.01, "metal": 0, "relief": 0.91, "depthScale": 0.02, "base": 0.56, "bump": 1.39, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.08
+  },
+  "baffleflame": {
+    "rough": 0, "metal": 0, "relief": 0.76, "depthScale": 0.02, "base": 0.47, "bump": 1.27, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -73, "elevation": 16, "power": 3.9, "env": 0.43, "ev": -0.35
+  },
+  "bafflenight": {
+    "rough": 0.01, "metal": 0, "relief": 1.05, "depthScale": 0.015, "base": 0.49, "bump": 1.22, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": 0.01
+  },
+  "baffleolive": {
+    "rough": -0.03, "metal": 0, "relief": 0.89, "depthScale": 0.02, "base": 0.5, "bump": 1.16, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.07
+  },
+  "bafflesand": {
+    "rough": 0, "metal": 0, "relief": 0.79, "depthScale": 0.02, "base": 0.47, "bump": 1.21, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -70, "elevation": 32, "power": 3.35, "env": 0.35, "ev": -0.47
+  },
+  "canvasflame": {
+    "rough": -0.02, "metal": 0, "relief": 0.96, "depthScale": 0.01, "base": 0.5, "bump": 1.22, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.37
+  },
+  "canvasnight": {
+    "rough": 0.01, "metal": 0, "relief": 0.76, "depthScale": 0.01, "base": 0.43, "bump": 1.24, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": 0
+  },
+  "canvasolive": {
+    "rough": -0.07, "metal": 0, "relief": 1.2, "depthScale": 0.01, "base": 0.71, "bump": 1.52, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -46, "elevation": 5, "power": 2.8, "env": 0.61, "ev": -0.01
+  },
+  "canvassand": {
+    "rough": 0, "metal": 0, "relief": 1.01, "depthScale": 0.01, "base": 0.29, "bump": 1.29, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.44
+  },
+  "nylonsflame": {
+    "rough": -0.07, "metal": 0, "relief": 1.29, "depthScale": 0.015, "base": 0.43, "bump": 1.35, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -60, "elevation": 36, "power": 2.55, "env": 0.34, "ev": -0.16
+  },
+  "nylonsnight": {
+    "rough": -0.08, "metal": 0, "relief": 1.12, "depthScale": 0.01, "base": 0.53, "bump": 1.51, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -35, "elevation": 9, "power": 2.45, "env": 0.46, "ev": 0.06
+  },
+  "nylonsolive": {
+    "rough": -0.09, "metal": 0, "relief": 1.18, "depthScale": 0.01, "base": 0.59, "bump": 1.42, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -39, "elevation": 39, "power": 3.5, "env": 0.57, "ev": -0.01
+  },
+  "nylonssand": {
+    "rough": -0.06, "metal": 0, "relief": 1.16, "depthScale": 0.015, "base": 0.45, "bump": 1.54, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.38
+  },
+  "chalkfieldpack": {
+    "rough": -0.05, "metal": 0, "relief": 1.27, "depthScale": 0.015, "base": 0.32, "bump": 1.32, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.43
+  },
+  "cinderfieldpack": {
+    "rough": -0.06, "metal": 0, "relief": 0.77, "depthScale": 0.02, "base": 0.81, "bump": 1.14, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.21
+  },
+  "slagfieldpack": {
+    "rough": -0.02, "metal": 0, "relief": 0.63, "depthScale": 0.015, "base": 0.67, "bump": 1.04, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.22
+  },
+  "chalkfiltersock": {
+    "rough": -0.05, "metal": 0, "relief": 1.3, "depthScale": 0.015, "base": 0.41, "bump": 1.18, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -73, "elevation": 16, "power": 3.9, "env": 0.43, "ev": -0.39
+  },
+  "cinderfiltersock": {
+    "rough": -0.04, "metal": 0, "relief": 1.38, "depthScale": 0.025, "base": 0.81, "bump": 1.36, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.12
+  },
+  "slagfiltersock": {
+    "rough": -0.05, "metal": 0, "relief": 0.83, "depthScale": 0.02, "base": 0.28, "bump": 0.99, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.2
+  },
+  "chalkropeway": {
+    "rough": -0.03, "metal": 0, "relief": 0.79, "depthScale": 0.02, "base": 0.64, "bump": 1.16, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -70, "elevation": 32, "power": 3.35, "env": 0.35, "ev": -0.57
+  },
+  "cinderropeway": {
+    "rough": -0.04, "metal": 0, "relief": 0.72, "depthScale": 0.025, "base": 0.64, "bump": 1.06, "ao": 0.97, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.34
+  },
+  "slagropeway": {
+    "rough": -0.05, "metal": 0, "relief": 0.83, "depthScale": 0.02, "base": 0.6, "bump": 0.95, "ao": 0.94, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.27
+  },
+  "core": {
+    "rough": -0.01, "metal": 0.07, "relief": 0.74, "depthScale": 0.015, "base": 0.65, "bump": 0.96, "ao": 0.95, "tiles": 1, "scale": 1,
+    "azimuth": -46, "elevation": 5, "power": 2.8, "env": 0.61, "ev": -0.14
+  },
+  "weavecrimson": {
+    "rough": -0.11, "metal": 0.05, "relief": 1.65, "depthScale": 0.01, "base": 0.74, "bump": 0.84, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -35, "elevation": 9, "power": 2.45, "env": 0.46, "ev": -0.23
+  },
+  "weavemarine": {
+    "rough": -0.03, "metal": 0.05, "relief": 1.37, "depthScale": 0.01, "base": 0.77, "bump": 0.79, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -44, "elevation": -5, "power": 1.85, "env": 0.46, "ev": -0.22
+  },
+  "weavesolar": {
+    "rough": -0.07, "metal": 0.04, "relief": 0.78, "depthScale": 0.015, "base": 0.66, "bump": 0.93, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 15, "power": 2.1, "env": 0.36, "ev": -0.24
+  },
+  "weavestealth": {
+    "rough": -0.03, "metal": 0.03, "relief": 0.66, "depthScale": 0.01, "base": 0.49, "bump": 0.88, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -32, "elevation": 18, "power": 1.85, "env": 0.52, "ev": -0.47
+  },
+  "chalkaeroshell": {
+    "rough": -0.07, "metal": 0.04, "relief": 0.5, "depthScale": 0.01, "base": 0.79, "bump": 1.17, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -44, "elevation": -5, "power": 1.85, "env": 0.46, "ev": -0.36
+  },
+  "cinderaeroshell": {
+    "rough": -0.02, "metal": 0.07, "relief": 0.92, "depthScale": 0.01, "base": 0.68, "bump": 1.12, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -52, "elevation": 33, "power": 2.65, "env": 0.49, "ev": -0.21
+  },
+  "slagaeroshell": {
+    "rough": -0.02, "metal": 0.09, "relief": 1.06, "depthScale": 0.005, "base": 0.69, "bump": 0.75, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -35, "elevation": 26, "power": 2.05, "env": 0.37, "ev": -0.26
+  },
+  "caulk": {
+    "rough": -0.07, "metal": 0, "relief": 1.42, "depthScale": 0.01, "base": 0.8, "bump": 1.46, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -46, "elevation": 5, "power": 2.8, "env": 0.61, "ev": 0.01
+  },
+  "flint": {
+    "rough": -0.11, "metal": 0, "relief": 1.05, "depthScale": 0.01, "base": 0.8, "bump": 1.55, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -30, "elevation": -6, "power": 2.25, "env": 0.58, "ev": 0.06
+  },
+  "ceramiccarbon": {
+    "rough": -0.1, "metal": 0, "relief": 0.81, "depthScale": 0.005, "base": 0.54, "bump": 1.22, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -44, "elevation": -5, "power": 1.85, "env": 0.46, "ev": -0.07
+  },
+  "ceramicflight": {
+    "rough": -0.14, "metal": 0, "relief": 0.81, "depthScale": 0.005, "base": 0.61, "bump": 1.22, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.46
+  },
+  "ceramichazmat": {
+    "rough": -0.07, "metal": 0, "relief": 0.91, "depthScale": 0.005, "base": 0.59, "bump": 1.26, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.45
+  },
+  "ceramicsignal": {
+    "rough": -0.11, "metal": 0, "relief": 0.54, "depthScale": 0.01, "base": 0.33, "bump": 1.3, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -48, "elevation": 16, "power": 2.65, "env": 0.38, "ev": -0.25
+  },
+  "chipsetcarbon": {
+    "rough": -0.01, "metal": 0.07, "relief": 1.28, "depthScale": 0.015, "base": 0.6, "bump": 1.02, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -44, "elevation": -5, "power": 1.85, "env": 0.46, "ev": -0.03
+  },
+  "chipsetflight": {
+    "rough": -0.05, "metal": 0.07, "relief": 1.04, "depthScale": 0.015, "base": 0.61, "bump": 1.34, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -44, "elevation": -5, "power": 1.85, "env": 0.46, "ev": -0.34
+  },
+  "chipsethazmat": {
+    "rough": 0.02, "metal": 0.12, "relief": 1.65, "depthScale": 0.01, "base": 0.64, "bump": 1.06, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -48, "elevation": 16, "power": 2.65, "env": 0.38, "ev": -0.3
+  },
+  "chipsetsignal": {
+    "rough": -0.03, "metal": 0.09, "relief": 0.97, "depthScale": 0.01, "base": 0.44, "bump": 0.93, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -35, "elevation": 9, "power": 2.45, "env": 0.46, "ev": -0.16
+  },
+  "railcarbon": {
+    "rough": -0.07, "metal": 0, "relief": 0.61, "depthScale": 0.045, "base": 0.21, "bump": 1.05, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.1
+  },
+  "railflight": {
+    "rough": -0.07, "metal": 0, "relief": 0.72, "depthScale": 0.04, "base": 0.32, "bump": 1.25, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.39
+  },
+  "railhazmat": {
+    "rough": -0.06, "metal": 0, "relief": 0.58, "depthScale": 0.04, "base": 0.17, "bump": 1.01, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.4
+  },
+  "railsignal": {
+    "rough": -0.08, "metal": 0, "relief": 0.55, "depthScale": 0.045, "base": 0.19, "bump": 1.12, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.32
+  },
+  "chalkquartzmesh": {
+    "rough": -0.12, "metal": 0, "relief": 0.75, "depthScale": 0.02, "base": 0.5, "bump": 1.31, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -70, "elevation": 32, "power": 3.35, "env": 0.35, "ev": -0.41
+  },
+  "cinderquartzmesh": {
+    "rough": -0.09, "metal": 0, "relief": 0.68, "depthScale": 0.03, "base": 0.37, "bump": 0.96, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.45
+  },
+  "slagquartzmesh": {
+    "rough": -0.09, "metal": 0.06, "relief": 0.77, "depthScale": 0.025, "base": 0.66, "bump": 1.13, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.22
+  },
+  "clutch": {
+    "rough": -0.02, "metal": 0, "relief": 0.66, "depthScale": 0.02, "base": 0.37, "bump": 0.81, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.16
+  },
+  "skid": {
+    "rough": -0.11, "metal": 0, "relief": 0.7, "depthScale": 0.03, "base": 0.72, "bump": 1.28, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -46, "elevation": 5, "power": 2.8, "env": 0.61, "ev": 0.07
+  },
+  "bulkmat": {
+    "rough": 0, "metal": 0, "relief": 0.88, "depthScale": 0.055, "base": 0.43, "bump": 1.19, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.04
+  },
+  "cablerib": {
+    "rough": -0.03, "metal": 0, "relief": 0.63, "depthScale": 0.06, "base": 0.72, "bump": 0.83, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.19
+  },
+  "graphite": {
+    "rough": -0.09, "metal": 0, "relief": 0.57, "depthScale": 0.025, "base": 0.74, "bump": 1.05, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.17
+  },
+  "ridge": {
+    "rough": -0.05, "metal": 0, "relief": 0.64, "depthScale": 0.03, "base": 0.25, "bump": 0.89, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.19
+  },
+  "roadhog": {
+    "rough": -0.03, "metal": 0, "relief": 0.62, "depthScale": 0.08, "base": 0.25, "bump": 0.93, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.32
+  },
+  "linerash": {
+    "rough": -0.11, "metal": 0, "relief": 1.48, "depthScale": 0.015, "base": 0.84, "bump": 1.49, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -46, "elevation": 5, "power": 2.8, "env": 0.61, "ev": -0.04
+  },
+  "linerdune": {
+    "rough": -0.05, "metal": 0, "relief": 1.11, "depthScale": 0.01, "base": 0.65, "bump": 1.44, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.44
+  },
+  "linerfrost": {
+    "rough": -0.06, "metal": 0, "relief": 1.48, "depthScale": 0.01, "base": 0.82, "bump": 1.26, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.3
+  },
+  "linersoot": {
+    "rough": -0.13, "metal": 0, "relief": 0.67, "depthScale": 0.02, "base": 0.8, "bump": 1.42, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -39, "elevation": 39, "power": 3.5, "env": 0.57, "ev": 0.04
+  },
+  "matash": {
+    "rough": -0.08, "metal": 0, "relief": 0.49, "depthScale": 0.04, "base": 0.11, "bump": 0.97, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.27
+  },
+  "matdune": {
+    "rough": -0.07, "metal": 0, "relief": 0.53, "depthScale": 0.04, "base": 0.16, "bump": 1.02, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -70, "elevation": 32, "power": 3.35, "env": 0.35, "ev": -0.41
+  },
+  "matfrost": {
+    "rough": -0.04, "metal": 0, "relief": 0.54, "depthScale": 0.03, "base": 0.1, "bump": 0.98, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.33
+  },
+  "matsoot": {
+    "rough": -0.08, "metal": 0, "relief": 0.53, "depthScale": 0.035, "base": 0.13, "bump": 0.95, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.18
+  },
+  "ribbedash": {
+    "rough": -0.05, "metal": 0, "relief": 0.55, "depthScale": 0.05, "base": 0.15, "bump": 0.93, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.21
+  },
+  "ribbeddune": {
+    "rough": -0.06, "metal": 0, "relief": 0.57, "depthScale": 0.045, "base": 0.14, "bump": 1.19, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.42
+  },
+  "ribbedfrost": {
+    "rough": -0.06, "metal": 0, "relief": 0.6, "depthScale": 0.035, "base": 0.24, "bump": 0.97, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.37
+  },
+  "ribbedsoot": {
+    "rough": -0.06, "metal": 0, "relief": 0.63, "depthScale": 0.045, "base": 0.27, "bump": 1.01, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.14
+  },
+  "sealash": {
+    "rough": -0.05, "metal": 0, "relief": 0.91, "depthScale": 0.035, "base": 0.61, "bump": 1.12, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.26
+  },
+  "sealdune": {
+    "rough": -0.14, "metal": 0, "relief": 0.79, "depthScale": 0.035, "base": 0.36, "bump": 1.09, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.38
+  },
+  "sealfrost": {
+    "rough": -0.05, "metal": 0, "relief": 0.91, "depthScale": 0.03, "base": 0.46, "bump": 1.05, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.35
+  },
+  "sealsoot": {
+    "rough": -0.12, "metal": 0, "relief": 0.83, "depthScale": 0.04, "base": 0.64, "bump": 1.12, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.04
+  },
+  "chalkhoist": {
+    "rough": -0.06, "metal": 0, "relief": 0.51, "depthScale": 0.035, "base": 0.14, "bump": 1.01, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.45
+  },
+  "cinderhoist": {
+    "rough": -0.07, "metal": 0, "relief": 0.66, "depthScale": 0.035, "base": 0.28, "bump": 0.96, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.27
+  },
+  "slaghoist": {
+    "rough": -0.08, "metal": 0, "relief": 0.7, "depthScale": 0.02, "base": 0.29, "bump": 0.78, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.32
+  },
+  "chalkpressure": {
+    "rough": -0.06, "metal": 0, "relief": 0.69, "depthScale": 0.045, "base": 0.26, "bump": 1.15, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.45
+  },
+  "cinderpressure": {
+    "rough": -0.04, "metal": 0, "relief": 0.72, "depthScale": 0.045, "base": 0.33, "bump": 0.89, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.34
+  },
+  "slagpressure": {
+    "rough": -0.04, "metal": 0, "relief": 0.81, "depthScale": 0.035, "base": 0.47, "bump": 0.93, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.27
+  },
+  "ashcrete": {
+    "rough": 0, "metal": 0, "relief": 1.02, "depthScale": 0.01, "base": 0.56, "bump": 1.26, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.38
+  },
+  "breach": {
+    "rough": 0, "metal": 0, "relief": 0.92, "depthScale": 0.01, "base": 0.73, "bump": 1.39, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.52
+  },
+  "slipway": {
+    "rough": 0.02, "metal": 0, "relief": 1.61, "depthScale": 0.01, "base": 0.83, "bump": 1.22, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.43
+  },
+  "abutment": {
+    "rough": -0.01, "metal": 0, "relief": 1.08, "depthScale": 0.005, "base": 0.64, "bump": 1.55, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.44
+  },
+  "coredust": {
+    "rough": -0.03, "metal": 0, "relief": 1.02, "depthScale": 0.01, "base": 0.58, "bump": 1.43, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.1
+  },
+  "embers": {
+    "rough": 0.02, "metal": 0, "relief": 1.38, "depthScale": 0.005, "base": 0.53, "bump": 1.28, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.5
+  },
+  "blastcoal": {
+    "rough": 0, "metal": 0, "relief": 1.09, "depthScale": 0.01, "base": 0.83, "bump": 1.27, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.32
+  },
+  "blastpolar": {
+    "rough": -0.03, "metal": 0, "relief": 0.93, "depthScale": 0.01, "base": 0.53, "bump": 1.53, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -70, "elevation": 32, "power": 3.35, "env": 0.35, "ev": -0.54
+  },
+  "blastquarry": {
+    "rough": 0.02, "metal": 0, "relief": 1.22, "depthScale": 0.01, "base": 0.88, "bump": 1.25, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.41
+  },
+  "blastrust": {
+    "rough": -0.07, "metal": 0, "relief": 0.89, "depthScale": 0.01, "base": 0.52, "bump": 1.19, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.44
+  },
+  "slabcoal": {
+    "rough": -0.07, "metal": 0, "relief": 0.59, "depthScale": 0.015, "base": 0.64, "bump": 1.26, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -39, "elevation": 39, "power": 3.5, "env": 0.57, "ev": 0.04
+  },
+  "slabquarry": {
+    "rough": 0.04, "metal": 0, "relief": 0.82, "depthScale": 0.01, "base": 0.8, "bump": 1.28, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.42
+  },
+  "slabrust": {
+    "rough": -0.02, "metal": 0, "relief": 1.64, "depthScale": 0.005, "base": 0.7, "bump": 1.36, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.36
+  },
+  "tarmaccoal": {
+    "rough": 0.03, "metal": 0, "relief": 0.78, "depthScale": 0.01, "base": 0.76, "bump": 1.12, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.17
+  },
+  "tarmacpolar": {
+    "rough": 0.01, "metal": 0, "relief": 1.49, "depthScale": 0.005, "base": 0.76, "bump": 1.57, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -70, "elevation": 32, "power": 3.35, "env": 0.35, "ev": -0.54
+  },
+  "tarmacquarry": {
+    "rough": -0.02, "metal": 0, "relief": 0.92, "depthScale": 0.01, "base": 0.67, "bump": 1.57, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.29
+  },
+  "tarmacrust": {
+    "rough": -0.02, "metal": 0, "relief": 0.57, "depthScale": 0.01, "base": 0.41, "bump": 1.09, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.38
+  },
+  "terrazzocoal": {
+    "rough": -0.07, "metal": 0, "relief": 0.79, "depthScale": 0.005, "base": 0.83, "bump": 0.91, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.28
+  },
+  "terrazzopolar": {
+    "rough": -0.15, "metal": 0, "relief": 0.56, "depthScale": 0.005, "base": 0.7, "bump": 1.02, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.51
+  },
+  "terrazzoquarry": {
+    "rough": -0.1, "metal": 0, "relief": 0.4, "depthScale": 0.005, "base": 0.86, "bump": 0.73, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -48, "elevation": 16, "power": 2.65, "env": 0.38, "ev": -0.4
+  },
+  "terrazzorust": {
+    "rough": -0.13, "metal": 0, "relief": 1.01, "depthScale": 0.005, "base": 0.46, "bump": 0.87, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.42
+  },
+  "chalkoilpit": {
+    "rough": -0.11, "metal": 0, "relief": 0.7, "depthScale": 0.005, "base": 0.27, "bump": 1.23, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -44, "elevation": -5, "power": 1.85, "env": 0.46, "ev": -0.34
+  },
+  "cinderoilpit": {
+    "rough": -0.06, "metal": 0, "relief": 0.37, "depthScale": 0.005, "base": 0.41, "bump": 1.64, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.22
+  },
+  "slagoilpit": {
+    "rough": -0.12, "metal": 0, "relief": 0.54, "depthScale": 0.005, "base": 0.8, "bump": 1.56, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -46, "elevation": 5, "power": 2.8, "env": 0.61, "ev": -0.05
+  },
+  "chalkpylon": {
+    "rough": -0.06, "metal": 0, "relief": 0.62, "depthScale": 0.015, "base": 0.64, "bump": 1.43, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.39
+  },
+  "cinderpylon": {
+    "rough": -0.01, "metal": 0, "relief": 0.84, "depthScale": 0.015, "base": 0.54, "bump": 1.21, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.32
+  },
+  "slagpylon": {
+    "rough": -0.03, "metal": 0, "relief": 0.72, "depthScale": 0.015, "base": 0.44, "bump": 1.11, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.38
+  },
+  "chalkshelling": {
+    "rough": -0.06, "metal": 0, "relief": 1.17, "depthScale": 0.015, "base": 0.82, "bump": 1.63, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.38
+  },
+  "cindershelling": {
+    "rough": -0.03, "metal": 0, "relief": 0.65, "depthScale": 0.01, "base": 0.49, "bump": 1.33, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.31
+  },
+  "slagshelling": {
+    "rough": -0.03, "metal": 0, "relief": 0.51, "depthScale": 0.015, "base": 0.7, "bump": 1.18, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.36
+  },
+  "chalksluicebay": {
+    "rough": -0.02, "metal": 0, "relief": 0.44, "depthScale": 0.01, "base": 0.89, "bump": 1.32, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.43
+  },
+  "cindersluicebay": {
+    "rough": -0.06, "metal": 0, "relief": 0.62, "depthScale": 0.01, "base": 0.72, "bump": 1.13, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.3
+  },
+  "slagsluicebay": {
+    "rough": -0.04, "metal": 0, "relief": 0.58, "depthScale": 0.01, "base": 0.6, "bump": 0.96, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.45
+  },
+  "cleatc": {
+    "rough": 0, "metal": 0, "relief": 1, "depthScale": 0.01, "base": 0.79, "bump": 1.29, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.38
+  },
+  "cleatd": {
+    "rough": 0.01, "metal": 0, "relief": 0.9, "depthScale": 0.01, "base": 0.61, "bump": 1.26, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.42
+  },
+  "cleatn": {
+    "rough": 0.02, "metal": 0, "relief": 0.61, "depthScale": 0.01, "base": 0.58, "bump": 1.02, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.39
+  },
+  "cleatv": {
+    "rough": -0.09, "metal": 0, "relief": 1.06, "depthScale": 0.01, "base": 0.69, "bump": 1.28, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -46, "elevation": 5, "power": 2.8, "env": 0.61, "ev": -0.14
+  },
+  "blackout": {
+    "rough": -0.08, "metal": 0.11, "relief": 1.46, "depthScale": 0.005, "base": 0.29, "bump": 1.23, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -30, "elevation": -6, "power": 2.25, "env": 0.58, "ev": 0.01
+  },
+  "bone": {
+    "rough": -0.07, "metal": 0.06, "relief": 1.01, "depthScale": 0.015, "base": 0.44, "bump": 1.63, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.53
+  },
+  "bulkhead": {
+    "rough": -0.1, "metal": 0.12, "relief": 1.53, "depthScale": 0.005, "base": 0.78, "bump": 1.38, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -46, "elevation": 5, "power": 2.8, "env": 0.61, "ev": -0.03
+  },
+  "burnt": {
+    "rough": -0.09, "metal": 0.11, "relief": 1.7, "depthScale": 0.005, "base": 0.42, "bump": 1.42, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.29
+  },
+  "dockyard": {
+    "rough": -0.05, "metal": 0.09, "relief": 1.04, "depthScale": 0.015, "base": 0.57, "bump": 1.53, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.24
+  },
+  "drydock": {
+    "rough": -0.08, "metal": 0.11, "relief": 1.19, "depthScale": 0.005, "base": 0.66, "bump": 1.47, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -44, "elevation": -5, "power": 1.85, "env": 0.46, "ev": -0.12
+  },
+  "lifeboat": {
+    "rough": -0.09, "metal": 0.1, "relief": 0.94, "depthScale": 0.02, "base": 0.35, "bump": 1.47, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.34
+  },
+  "relay": {
+    "rough": -0.09, "metal": 0.06, "relief": 1.17, "depthScale": 0.005, "base": 0.74, "bump": 1.32, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -38, "elevation": -12, "power": 1.7, "env": 0.52, "ev": -0.49
+  },
+  "rescue": {
+    "rough": -0.08, "metal": 0.09, "relief": 1.13, "depthScale": 0.005, "base": 0.63, "bump": 1.25, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.41
+  },
+  "sulfur": {
+    "rough": -0.07, "metal": 0.13, "relief": 1.39, "depthScale": 0.005, "base": 0.48, "bump": 1.51, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.47
+  },
+  "chalk": {
+    "rough": -0.08, "metal": 0.07, "relief": 1.26, "depthScale": 0.01, "base": 0.63, "bump": 1.34, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.34
+  },
+  "dockteal": {
+    "rough": -0.1, "metal": 0.09, "relief": 1.24, "depthScale": 0.005, "base": 0.37, "bump": 1.52, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -48, "elevation": 16, "power": 2.65, "env": 0.38, "ev": -0.2
+  },
+  "hangar": {
+    "rough": -0.13, "metal": 0.14, "relief": 1.63, "depthScale": 0.005, "base": 0.38, "bump": 1.41, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -46, "elevation": 5, "power": 2.8, "env": 0.61, "ev": 0.05
+  },
+  "icecap": {
+    "rough": -0.06, "metal": 0.08, "relief": 1.24, "depthScale": 0.005, "base": 0.85, "bump": 1.17, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.47
+  },
+  "primrose": {
+    "rough": -0.05, "metal": 0.1, "relief": 1.35, "depthScale": 0.01, "base": 0.64, "bump": 1.37, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -70, "elevation": 32, "power": 3.35, "env": 0.35, "ev": -0.38
+  },
+  "service": {
+    "rough": -0.08, "metal": 0.1, "relief": 1.06, "depthScale": 0.005, "base": 0.85, "bump": 1.36, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -38, "elevation": -12, "power": 1.7, "env": 0.52, "ev": -0.15
+  },
+  "servicebay": {
+    "rough": -0.06, "metal": 0.13, "relief": 0.48, "depthScale": 0.01, "base": 0.83, "bump": 1.08, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.19
+  },
+  "storm": {
+    "rough": -0.08, "metal": 0.08, "relief": 1.28, "depthScale": 0.005, "base": 0.48, "bump": 1.32, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.24
+  },
+  "surplus": {
+    "rough": -0.11, "metal": 0.12, "relief": 1, "depthScale": 0.015, "base": 0.32, "bump": 1.59, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.06
+  },
+  "armaturebeacon": {
+    "rough": -0.03, "metal": 0.11, "relief": 0.91, "depthScale": 0.01, "base": 0.62, "bump": 1.03, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.32
+  },
+  "armaturefield": {
+    "rough": -0.02, "metal": 0.12, "relief": 0.75, "depthScale": 0.01, "base": 0.37, "bump": 1.14, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.23
+  },
+  "armaturelunar": {
+    "rough": -0.05, "metal": 0.06, "relief": 0.59, "depthScale": 0.01, "base": 0.43, "bump": 1.28, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.48
+  },
+  "armaturerail": {
+    "rough": -0.04, "metal": 0.11, "relief": 0.49, "depthScale": 0.015, "base": 0.69, "bump": 1.05, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.37
+  },
+  "armorybeacon": {
+    "rough": -0.03, "metal": 0.09, "relief": 0.83, "depthScale": 0.02, "base": 0.56, "bump": 0.96, "ao": 0.82, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.33
+  },
+  "armorymarine": {
+    "rough": -0.03, "metal": 0.12, "relief": 0.66, "depthScale": 0.025, "base": 0.29, "bump": 0.91, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.21
+  },
+  "armoryrail": {
+    "rough": -0.08, "metal": 0.1, "relief": 0.74, "depthScale": 0.02, "base": 0.52, "bump": 1.06, "ao": 0.91, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.36
+  },
+  "armorystorm": {
+    "rough": -0.07, "metal": 0.14, "relief": 0.82, "depthScale": 0.02, "base": 0.42, "bump": 1.02, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.16
+  },
+  "breakerbeacon": {
+    "rough": -0.06, "metal": 0.08, "relief": 1.63, "depthScale": 0.005, "base": 0.82, "bump": 1.21, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -35, "elevation": 9, "power": 2.45, "env": 0.46, "ev": -0.27
+  },
+  "breakerfield": {
+    "rough": -0.05, "metal": 0.12, "relief": 0.94, "depthScale": 0.01, "base": 0.43, "bump": 1.53, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.22
+  },
+  "breakerlunar": {
+    "rough": -0.04, "metal": 0.07, "relief": 0.94, "depthScale": 0.01, "base": 0.45, "bump": 1.49, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -70, "elevation": 32, "power": 3.35, "env": 0.35, "ev": -0.48
+  },
+  "breakerstorm": {
+    "rough": -0.05, "metal": 0.11, "relief": 1.47, "depthScale": 0.01, "base": 0.55, "bump": 1.58, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -46, "elevation": 5, "power": 2.8, "env": 0.61, "ev": 0.06
+  },
+  "canopybeacon": {
+    "rough": 0.1, "metal": 0.04, "relief": 0.85, "depthScale": 0.005, "base": 0.53, "bump": 1.14, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.3
+  },
+  "canopymarine": {
+    "rough": 0.08, "metal": 0.04, "relief": 1.01, "depthScale": 0.005, "base": 0.67, "bump": 1.02, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.27
+  },
+  "canopyrail": {
+    "rough": 0.05, "metal": 0.03, "relief": 1.03, "depthScale": 0.005, "base": 0.86, "bump": 1.13, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.33
+  },
+  "canopystorm": {
+    "rough": 0.03, "metal": 0.05, "relief": 1.09, "depthScale": 0.005, "base": 0.39, "bump": 1.08, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.17
+  },
+  "carrierbeacon": {
+    "rough": -0.12, "metal": 0.12, "relief": 0.62, "depthScale": 0.005, "base": 0.64, "bump": 1.41, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.21
+  },
+  "carrierfield": {
+    "rough": -0.07, "metal": 0.11, "relief": 0.61, "depthScale": 0.005, "base": 0.76, "bump": 1.26, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.11
+  },
+  "carrierlunar": {
+    "rough": -0.09, "metal": 0.05, "relief": 0.62, "depthScale": 0.005, "base": 0.75, "bump": 1.55, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.41
+  },
+  "carrierrail": {
+    "rough": -0.09, "metal": 0.1, "relief": 0.79, "depthScale": 0.005, "base": 0.74, "bump": 1.37, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.33
+  },
+  "cellfield": {
+    "rough": -0.01, "metal": 0.09, "relief": 0.75, "depthScale": 0.03, "base": 0.65, "bump": 1.02, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.24
+  },
+  "celllunar": {
+    "rough": -0.05, "metal": 0.07, "relief": 0.69, "depthScale": 0.035, "base": 0.34, "bump": 1.1, "ao": 0.99, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.45
+  },
+  "cellmarine": {
+    "rough": -0.01, "metal": 0.12, "relief": 0.71, "depthScale": 0.03, "base": 0.63, "bump": 0.98, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -52, "elevation": 33, "power": 2.65, "env": 0.49, "ev": -0.16
+  },
+  "cellrail": {
+    "rough": -0.02, "metal": 0.09, "relief": 0.59, "depthScale": 0.045, "base": 0.82, "bump": 1.04, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.34
+  },
+  "drumbeacon": {
+    "rough": -0.03, "metal": 0.09, "relief": 0.94, "depthScale": 0.015, "base": 0.63, "bump": 1.23, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.34
+  },
+  "drumlunar": {
+    "rough": -0.06, "metal": 0.06, "relief": 1.24, "depthScale": 0.01, "base": 0.43, "bump": 1.26, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.51
+  },
+  "drummarine": {
+    "rough": -0.08, "metal": 0.11, "relief": 1.22, "depthScale": 0.015, "base": 0.79, "bump": 1.38, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.04
+  },
+  "drumstorm": {
+    "rough": -0.07, "metal": 0.12, "relief": 0.85, "depthScale": 0.02, "base": 0.35, "bump": 1.19, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -46, "elevation": 5, "power": 2.8, "env": 0.61, "ev": -0.02
+  },
+  "freighterfield": {
+    "rough": -0.06, "metal": 0.11, "relief": 0.85, "depthScale": 0.015, "base": 0.5, "bump": 0.94, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.31
+  },
+  "freighterlunar": {
+    "rough": -0.06, "metal": 0.06, "relief": 1.48, "depthScale": 0.02, "base": 0.76, "bump": 1.23, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.57
+  },
+  "freighterrail": {
+    "rough": -0.11, "metal": 0.08, "relief": 1.38, "depthScale": 0.015, "base": 0.38, "bump": 1.12, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.42
+  },
+  "glacierbeacon": {
+    "rough": -0.03, "metal": 0.09, "relief": 0.88, "depthScale": 0.01, "base": 0.54, "bump": 1.03, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.31
+  },
+  "glacierlunar": {
+    "rough": -0.04, "metal": 0.04, "relief": 1.57, "depthScale": 0.005, "base": 0.69, "bump": 1.37, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -60, "elevation": 36, "power": 2.55, "env": 0.34, "ev": -0.43
+  },
+  "glaciermarine": {
+    "rough": -0.04, "metal": 0.16, "relief": 0.81, "depthScale": 0.005, "base": 0.86, "bump": 0.99, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -35, "elevation": 9, "power": 2.45, "env": 0.46, "ev": -0.43
+  },
+  "glacierstorm": {
+    "rough": -0.08, "metal": 0.14, "relief": 1.05, "depthScale": 0.005, "base": 0.9, "bump": 1.11, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -52, "elevation": 33, "power": 2.65, "env": 0.49, "ev": -0.06
+  },
+  "mortarbeacon": {
+    "rough": -0.08, "metal": 0.12, "relief": 1, "depthScale": 0.025, "base": 0.38, "bump": 1.48, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.24
+  },
+  "mortarfield": {
+    "rough": -0.05, "metal": 0.12, "relief": 0.69, "depthScale": 0.025, "base": 0.32, "bump": 1.44, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.09
+  },
+  "mortarlunar": {
+    "rough": -0.1, "metal": 0.07, "relief": 1.15, "depthScale": 0.015, "base": 0.44, "bump": 1.59, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.44
+  },
+  "resinfield": {
+    "rough": 0.04, "metal": 0.09, "relief": 0.91, "depthScale": 0.03, "base": 0.41, "bump": 1.28, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.24
+  },
+  "resinmarine": {
+    "rough": -0.03, "metal": 0.11, "relief": 0.89, "depthScale": 0.03, "base": 0.81, "bump": 1.22, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -52, "elevation": 33, "power": 2.65, "env": 0.49, "ev": -0.13
+  },
+  "resinrail": {
+    "rough": -0.05, "metal": 0.08, "relief": 1.56, "depthScale": 0.02, "base": 0.58, "bump": 1.41, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.44
+  },
+  "resinstorm": {
+    "rough": -0.03, "metal": 0.11, "relief": 1.07, "depthScale": 0.03, "base": 0.8, "bump": 1.24, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": 0.02
+  },
+  "wreckfield": {
+    "rough": -0.05, "metal": 0.04, "relief": 0.9, "depthScale": 0.02, "base": 0.41, "bump": 1.12, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -70, "elevation": 32, "power": 3.35, "env": 0.35, "ev": -0.29
+  },
+  "wreckmarine": {
+    "rough": -0.05, "metal": 0.06, "relief": 1, "depthScale": 0.02, "base": 0.26, "bump": 1.26, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.26
+  },
+  "wreckrail": {
+    "rough": -0.04, "metal": 0.03, "relief": 0.74, "depthScale": 0.015, "base": 0.41, "bump": 1.02, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.39
+  },
+  "wreckstorm": {
+    "rough": -0.09, "metal": 0.06, "relief": 0.54, "depthScale": 0.02, "base": 0.26, "bump": 1.11, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.2
+  },
+  "chalkcoburn": {
+    "rough": -0.11, "metal": 0, "relief": 0.83, "depthScale": 0.02, "base": 0.73, "bump": 1.09, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.52
+  },
+  "cindercoburn": {
+    "rough": -0.09, "metal": 0.11, "relief": 0.76, "depthScale": 0.02, "base": 0.74, "bump": 1.04, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.27
+  },
+  "slagcoburn": {
+    "rough": -0.08, "metal": 0.06, "relief": 1.02, "depthScale": 0.015, "base": 0.57, "bump": 1.18, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.21
+  },
+  "chalkderelict": {
+    "rough": -0.09, "metal": -0.19, "relief": 0.53, "depthScale": 0.005, "base": 0.73, "bump": 1.18, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.67
+  },
+  "cinderderelict": {
+    "rough": -0.05, "metal": 0.11, "relief": 0.8, "depthScale": 0.005, "base": 0.39, "bump": 1.09, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.24
+  },
+  "slagderelict": {
+    "rough": -0.03, "metal": 0.06, "relief": 1.09, "depthScale": 0.005, "base": 0.52, "bump": 0.88, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.27
+  },
+  "chalkdocklift": {
+    "rough": -0.08, "metal": -0.11, "relief": 0.61, "depthScale": 0.01, "base": 0.23, "bump": 1.17, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -68, "elevation": 20, "power": 1.5, "env": 0.48, "ev": -0.55
+  },
+  "cinderdocklift": {
+    "rough": -0.08, "metal": 0.15, "relief": 0.61, "depthScale": 0.015, "base": 0.37, "bump": 1.28, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.26
+  },
+  "slagdocklift": {
+    "rough": -0.11, "metal": 0.13, "relief": 0.51, "depthScale": 0.015, "base": 0.2, "bump": 1.53, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.14
+  },
+  "chalkjack": {
+    "rough": -0.07, "metal": -0.12, "relief": 0.77, "depthScale": 0.005, "base": 0.72, "bump": 1.32, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -49, "elevation": 38, "power": 1.75, "env": 0.64, "ev": -0.78
+  },
+  "cinderjack": {
+    "rough": -0.12, "metal": 0.11, "relief": 0.41, "depthScale": 0.015, "base": 0.9, "bump": 1.21, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.33
+  },
+  "slagjack": {
+    "rough": -0.06, "metal": 0.13, "relief": 0.79, "depthScale": 0.01, "base": 0.4, "bump": 1.22, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.23
+  },
+  "chalksap": {
+    "rough": -0.02, "metal": -0.1, "relief": 0.91, "depthScale": 0.01, "base": 0.44, "bump": 1.22, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -68, "elevation": 20, "power": 1.5, "env": 0.48, "ev": -0.64
+  },
+  "cindersap": {
+    "rough": -0.09, "metal": 0.09, "relief": 1.65, "depthScale": 0.015, "base": 0.41, "bump": 1.07, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.24
+  },
+  "slagsap": {
+    "rough": -0.01, "metal": 0.08, "relief": 1.15, "depthScale": 0.02, "base": 0.41, "bump": 0.9, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.33
+  },
+  "armorhidec": {
+    "rough": -0.07, "metal": 0.12, "relief": 0.69, "depthScale": 0.015, "base": 0.29, "bump": 1.27, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -52, "elevation": 33, "power": 2.65, "env": 0.49, "ev": -0.14
+  },
+  "armorhided": {
+    "rough": -0.07, "metal": 0.14, "relief": 0.66, "depthScale": 0.015, "base": 0.37, "bump": 1.31, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.17
+  },
+  "armorhiden": {
+    "rough": -0.03, "metal": 0.1, "relief": 0.69, "depthScale": 0.015, "base": 0.27, "bump": 1.25, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.25
+  },
+  "armorhidev": {
+    "rough": -0.09, "metal": 0.12, "relief": 0.89, "depthScale": 0.015, "base": 0.41, "bump": 1.39, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.05
+  },
+  "charringc": {
+    "rough": -0.06, "metal": 0.08, "relief": 0.71, "depthScale": 0.015, "base": 0.66, "bump": 1.25, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.38
+  },
+  "charringd": {
+    "rough": -0.06, "metal": 0.07, "relief": 0.9, "depthScale": 0.015, "base": 0.45, "bump": 1.21, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.19
+  },
+  "charringn": {
+    "rough": -0.08, "metal": 0.08, "relief": 1.1, "depthScale": 0.01, "base": 0.56, "bump": 1.15, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.34
+  },
+  "charringv": {
+    "rough": -0.11, "metal": 0.09, "relief": 0.93, "depthScale": 0.015, "base": 0.53, "bump": 1.26, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.11
+  },
+  "sandplatec": {
+    "rough": -0.09, "metal": 0.07, "relief": 1.07, "depthScale": 0.01, "base": 0.4, "bump": 1.11, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -60, "elevation": 36, "power": 2.55, "env": 0.34, "ev": -0.38
+  },
+  "sandplated": {
+    "rough": -0.06, "metal": 0.06, "relief": 1.07, "depthScale": 0.01, "base": 0.42, "bump": 1.24, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.45
+  },
+  "sandplaten": {
+    "rough": -0.05, "metal": 0.05, "relief": 1.26, "depthScale": 0.01, "base": 0.53, "bump": 1.14, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.45
+  },
+  "sandplatev": {
+    "rough": -0.1, "metal": 0.08, "relief": 0.87, "depthScale": 0.01, "base": 0.53, "bump": 1.28, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.42
+  },
+  "warpaintc": {
+    "rough": -0.08, "metal": 0.11, "relief": 1.2, "depthScale": 0.01, "base": 0.75, "bump": 1.22, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.21
+  },
+  "warpaintd": {
+    "rough": -0.07, "metal": 0.09, "relief": 0.85, "depthScale": 0.005, "base": 0.81, "bump": 1.49, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -35, "elevation": 9, "power": 2.45, "env": 0.46, "ev": -0.14
+  },
+  "warpaintn": {
+    "rough": -0.05, "metal": 0.1, "relief": 0.97, "depthScale": 0.01, "base": 0.69, "bump": 1.22, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.24
+  },
+  "warpaintv": {
+    "rough": -0.08, "metal": 0.11, "relief": 1.47, "depthScale": 0.005, "base": 0.73, "bump": 1.42, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -52, "elevation": 33, "power": 2.65, "env": 0.49, "ev": -0.11
+  },
+  "ablativesiren": {
+    "rough": -0.02, "metal": 0.11, "relief": 1.28, "depthScale": 0.01, "base": 0.64, "bump": 1.13, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.12
+  },
+  "airlockcryo": {
+    "rough": -0.02, "metal": 0.04, "relief": 0.75, "depthScale": 0.015, "base": 0.48, "bump": 1.01, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.61
+  },
+  "airlockforge": {
+    "rough": -0.06, "metal": 0.08, "relief": 0.67, "depthScale": 0.02, "base": 0.44, "bump": 1.07, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.49
+  },
+  "airlockwarden": {
+    "rough": -0.05, "metal": 0.14, "relief": 0.73, "depthScale": 0.015, "base": 0.56, "bump": 1.03, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.24
+  },
+  "bastioncryo": {
+    "rough": 0.01, "metal": 0.04, "relief": 0.67, "depthScale": 0.015, "base": 0.63, "bump": 1.14, "ao": 0.98, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.53
+  },
+  "bastionforge": {
+    "rough": -0.04, "metal": 0.11, "relief": 0.57, "depthScale": 0.015, "base": 0.33, "bump": 1.02, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.46
+  },
+  "bastionwarden": {
+    "rough": -0.08, "metal": 0.12, "relief": 0.74, "depthScale": 0.01, "base": 0.35, "bump": 1.16, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.16
+  },
+  "blockadecryo": {
+    "rough": -0.03, "metal": 0.1, "relief": 0.63, "depthScale": 0.01, "base": 0.71, "bump": 1.13, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.56
+  },
+  "blockadeforge": {
+    "rough": -0.03, "metal": 0.09, "relief": 0.59, "depthScale": 0.01, "base": 0.67, "bump": 1.08, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.4
+  },
+  "blockadewarden": {
+    "rough": -0.08, "metal": 0.13, "relief": 0.77, "depthScale": 0.01, "base": 0.59, "bump": 1.2, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.13
+  },
+  "breakerboxsiren": {
+    "rough": -0.01, "metal": 0.09, "relief": 0.57, "depthScale": 0.025, "base": 0.15, "bump": 1.16, "ao": 0.91, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.34
+  },
+  "capstancryo": {
+    "rough": -0.02, "metal": 0.07, "relief": 0.57, "depthScale": 0.015, "base": 0.73, "bump": 1.07, "ao": 0.9, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.56
+  },
+  "capstanforge": {
+    "rough": -0.04, "metal": 0.11, "relief": 0.9, "depthScale": 0.01, "base": 0.53, "bump": 1.06, "ao": 0.95, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.43
+  },
+  "capstanwarden": {
+    "rough": -0.07, "metal": 0.13, "relief": 0.77, "depthScale": 0.01, "base": 0.43, "bump": 1.15, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.32
+  },
+  "claddingcryo": {
+    "rough": -0.04, "metal": 0.06, "relief": 0.84, "depthScale": 0.01, "base": 0.81, "bump": 1.15, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.42
+  },
+  "claddingforge": {
+    "rough": -0.06, "metal": 0.11, "relief": 0.49, "depthScale": 0.015, "base": 0.71, "bump": 1.22, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.46
+  },
+  "claddingwarden": {
+    "rough": -0.07, "metal": 0.12, "relief": 0.79, "depthScale": 0.01, "base": 0.6, "bump": 1.21, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.22
+  },
+  "compressorcryo": {
+    "rough": -0.03, "metal": 0.04, "relief": 0.52, "depthScale": 0.015, "base": 0.75, "bump": 1.09, "ao": 0.88, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.51
+  },
+  "compressorforge": {
+    "rough": -0.08, "metal": 0.09, "relief": 0.89, "depthScale": 0.01, "base": 0.49, "bump": 1.12, "ao": 0.85, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.39
+  },
+  "compressorwarden": {
+    "rough": -0.07, "metal": 0.13, "relief": 0.6, "depthScale": 0.015, "base": 0.4, "bump": 1.07, "ao": 0.91, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.19
+  },
+  "convectorcryo": {
+    "rough": -0.07, "metal": 0.14, "relief": 0.58, "depthScale": 0.015, "base": 0.26, "bump": 1.21, "ao": 0.85, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.38
+  },
+  "convectorforge": {
+    "rough": -0.03, "metal": 0.09, "relief": 0.55, "depthScale": 0.015, "base": 0.72, "bump": 1.15, "ao": 0.91, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.4
+  },
+  "convectorwarden": {
+    "rough": -0.08, "metal": 0.12, "relief": 0.48, "depthScale": 0.02, "base": 0.82, "bump": 1.18, "ao": 0.82, "tiles": 1, "scale": 1,
+    "azimuth": -39, "elevation": 39, "power": 3.5, "env": 0.57, "ev": -0.07
+  },
+  "cowlsiren": {
+    "rough": -0.05, "metal": 0.1, "relief": 1, "depthScale": 0.015, "base": 0.69, "bump": 1.22, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.34
+  },
+  "cruisersiren": {
+    "rough": -0.04, "metal": 0.11, "relief": 0.55, "depthScale": 0.02, "base": 0.82, "bump": 1.01, "ao": 0.96, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.19
+  },
+  "deepdecksiren": {
+    "rough": -0.04, "metal": 0.11, "relief": 0.69, "depthScale": 0.015, "base": 0.31, "bump": 1.13, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.36
+  },
+  "diecastsiren": {
+    "rough": -0.03, "metal": 0.13, "relief": 0.54, "depthScale": 0.02, "base": 0.23, "bump": 1.09, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.28
+  },
+  "fissurecryo": {
+    "rough": -0.02, "metal": 0.07, "relief": 1.23, "depthScale": 0.01, "base": 0.63, "bump": 1.19, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.49
+  },
+  "fissureforge": {
+    "rough": -0.04, "metal": 0.09, "relief": 0.8, "depthScale": 0.01, "base": 0.57, "bump": 1.16, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.41
+  },
+  "fissurewarden": {
+    "rough": -0.05, "metal": 0.12, "relief": 0.86, "depthScale": 0.01, "base": 0.42, "bump": 1.05, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.1
+  },
+  "forgewallcryo": {
+    "rough": -0.01, "metal": 0.04, "relief": 0.42, "depthScale": 0.02, "base": 0.08, "bump": 1.15, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.62
+  },
+  "forgewallforge": {
+    "rough": -0.06, "metal": 0.08, "relief": 0.65, "depthScale": 0.015, "base": 0.25, "bump": 1.17, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.48
+  },
+  "forgewallwarden": {
+    "rough": -0.07, "metal": 0.14, "relief": 0.63, "depthScale": 0.015, "base": 0.33, "bump": 1.07, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.25
+  },
+  "gimbalcryo": {
+    "rough": -0.01, "metal": 0.05, "relief": 0.63, "depthScale": 0.015, "base": 0.41, "bump": 1.02, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.56
+  },
+  "gimbalforge": {
+    "rough": -0.08, "metal": 0.1, "relief": 0.62, "depthScale": 0.015, "base": 0.43, "bump": 1.26, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.44
+  },
+  "gimbalwarden": {
+    "rough": -0.09, "metal": 0.14, "relief": 0.65, "depthScale": 0.015, "base": 0.66, "bump": 1.18, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.18
+  },
+  "gunwellsiren": {
+    "rough": -0.02, "metal": 0.13, "relief": 0.55, "depthScale": 0.02, "base": 0.88, "bump": 1.17, "ao": 0.93, "tiles": 1, "scale": 1,
+    "azimuth": -52, "elevation": 33, "power": 2.65, "env": 0.49, "ev": -0.34
+  },
+  "hatchwaycryo": {
+    "rough": -0.03, "metal": 0.06, "relief": 0.54, "depthScale": 0.015, "base": 0.8, "bump": 1.21, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.52
+  },
+  "hatchwayforge": {
+    "rough": -0.04, "metal": 0.1, "relief": 0.86, "depthScale": 0.01, "base": 0.53, "bump": 1.14, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.41
+  },
+  "hatchwaywarden": {
+    "rough": -0.06, "metal": 0.13, "relief": 0.62, "depthScale": 0.015, "base": 0.7, "bump": 1.23, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.24
+  },
+  "igloosiren": {
+    "rough": -0.02, "metal": 0.1, "relief": 0.57, "depthScale": 0.015, "base": 0.83, "bump": 1.19, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.27
+  },
+  "instrumentsiren": {
+    "rough": -0.06, "metal": 0.14, "relief": 0.82, "depthScale": 0.01, "base": 0.78, "bump": 1.13, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -35, "elevation": 9, "power": 2.45, "env": 0.46, "ev": -0.19
+  },
+  "milspecsiren": {
+    "rough": -0.04, "metal": 0.11, "relief": 0.66, "depthScale": 0.015, "base": 0.4, "bump": 1.07, "ao": 0.98, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.31
+  },
+  "minersiren": {
+    "rough": -0.05, "metal": 0.12, "relief": 0.67, "depthScale": 0.015, "base": 0.53, "bump": 1.09, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.37
+  },
+  "modulecryo": {
+    "rough": -0.02, "metal": 0.11, "relief": 0.38, "depthScale": 0.015, "base": 0.11, "bump": 0.96, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.35
+  },
+  "moduleforge": {
+    "rough": -0.03, "metal": 0.09, "relief": 0.46, "depthScale": 0.015, "base": 0.13, "bump": 1.02, "ao": 0.93, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.44
+  },
+  "modulewarden": {
+    "rough": -0.06, "metal": 0.12, "relief": 0.67, "depthScale": 0.01, "base": 0.4, "bump": 1.15, "ao": 0.96, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.26
+  },
+  "outpostcryo": {
+    "rough": 0.01, "metal": 0.03, "relief": 0.64, "depthScale": 0.01, "base": 0.34, "bump": 1.15, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -68, "elevation": 20, "power": 1.5, "env": 0.48, "ev": -0.51
+  },
+  "outpostforge": {
+    "rough": -0.05, "metal": 0.09, "relief": 0.59, "depthScale": 0.01, "base": 0.29, "bump": 1.25, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.44
+  },
+  "outpostwarden": {
+    "rough": -0.09, "metal": 0.13, "relief": 0.45, "depthScale": 0.015, "base": 0.16, "bump": 1.12, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -52, "elevation": 33, "power": 2.65, "env": 0.49, "ev": -0.27
+  },
+  "patchcryo": {
+    "rough": -0.01, "metal": 0.06, "relief": 0.68, "depthScale": 0.01, "base": 0.58, "bump": 1.17, "ao": 0.95, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.45
+  },
+  "patchforge": {
+    "rough": -0.07, "metal": 0.09, "relief": 0.64, "depthScale": 0.01, "base": 0.44, "bump": 1.23, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.41
+  },
+  "patchwarden": {
+    "rough": -0.06, "metal": 0.14, "relief": 0.41, "depthScale": 0.015, "base": 0.11, "bump": 1.08, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.22
+  },
+  "pipeworksiren": {
+    "rough": -0.01, "metal": 0.1, "relief": 0.61, "depthScale": 0.025, "base": 0.67, "bump": 1.06, "ao": 0.9, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.46
+  },
+  "plateletsiren": {
+    "rough": -0.03, "metal": 0.12, "relief": 0.78, "depthScale": 0.01, "base": 0.57, "bump": 1.09, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.28
+  },
+  "pottingsiren": {
+    "rough": -0.04, "metal": 0.1, "relief": 1.15, "depthScale": 0.01, "base": 0.44, "bump": 1.12, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.32
+  },
+  "presscryo": {
+    "rough": -0.02, "metal": 0.05, "relief": 0.67, "depthScale": 0.01, "base": 0.64, "bump": 1.24, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.59
+  },
+  "pressforge": {
+    "rough": -0.05, "metal": 0.09, "relief": 0.75, "depthScale": 0.01, "base": 0.54, "bump": 1.33, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.43
+  },
+  "presswarden": {
+    "rough": -0.07, "metal": 0.14, "relief": 0.73, "depthScale": 0.01, "base": 0.48, "bump": 1.31, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.2
+  },
+  "reactorcryo": {
+    "rough": -0.02, "metal": 0.04, "relief": 0.71, "depthScale": 0.01, "base": 0.42, "bump": 1.26, "ao": 0.99, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.53
+  },
+  "reactorforge": {
+    "rough": -0.07, "metal": 0.09, "relief": 0.58, "depthScale": 0.015, "base": 0.4, "bump": 1.19, "ao": 0.99, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.44
+  },
+  "reactorwarden": {
+    "rough": -0.09, "metal": 0.12, "relief": 0.84, "depthScale": 0.01, "base": 0.46, "bump": 1.2, "ao": 0.95, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.09
+  },
+  "relaycoilcryo": {
+    "rough": -0.02, "metal": 0.1, "relief": 0.79, "depthScale": 0.01, "base": 0.62, "bump": 1.05, "ao": 0.83, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.39
+  },
+  "relaycoilforge": {
+    "rough": -0.05, "metal": 0.1, "relief": 0.5, "depthScale": 0.02, "base": 0.85, "bump": 1.14, "ao": 0.86, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.42
+  },
+  "relaycoilwarden": {
+    "rough": -0.1, "metal": 0.12, "relief": 0.64, "depthScale": 0.015, "base": 0.77, "bump": 1.19, "ao": 0.87, "tiles": 1, "scale": 1,
+    "azimuth": -46, "elevation": 5, "power": 2.8, "env": 0.61, "ev": -0.07
+  },
+  "rollupsiren": {
+    "rough": -0.05, "metal": 0.11, "relief": 0.79, "depthScale": 0.02, "base": 0.4, "bump": 1.16, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.39
+  },
+  "rosettesiren": {
+    "rough": -0.02, "metal": 0.11, "relief": 0.54, "depthScale": 0.015, "base": 0.82, "bump": 1.03, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.35
+  },
+  "separatorcryo": {
+    "rough": -0.03, "metal": 0.1, "relief": 0.51, "depthScale": 0.015, "base": 0.18, "bump": 1.17, "ao": 0.88, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.41
+  },
+  "separatorforge": {
+    "rough": -0.06, "metal": 0.09, "relief": 0.58, "depthScale": 0.015, "base": 0.22, "bump": 1.22, "ao": 0.93, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.36
+  },
+  "separatorwarden": {
+    "rough": -0.07, "metal": 0.13, "relief": 0.47, "depthScale": 0.02, "base": 0.11, "bump": 1.17, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.1
+  },
+  "severancesiren": {
+    "rough": -0.02, "metal": 0.11, "relief": 0.71, "depthScale": 0.015, "base": 0.6, "bump": 1.05, "ao": 0.87, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.34
+  },
+  "shockcryo": {
+    "rough": -0.02, "metal": 0.07, "relief": 0.66, "depthScale": 0.015, "base": 0.46, "bump": 1.06, "ao": 0.98, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.48
+  },
+  "shockforge": {
+    "rough": -0.06, "metal": 0.1, "relief": 0.74, "depthScale": 0.015, "base": 0.35, "bump": 1.04, "ao": 0.93, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.4
+  },
+  "shockwarden": {
+    "rough": -0.07, "metal": 0.14, "relief": 0.7, "depthScale": 0.015, "base": 0.66, "bump": 1.21, "ao": 0.85, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.23
+  },
+  "sledcryo": {
+    "rough": -0.01, "metal": 0.09, "relief": 0.56, "depthScale": 0.015, "base": 0.13, "bump": 1.1, "ao": 0.98, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.48
+  },
+  "sledforge": {
+    "rough": -0.06, "metal": 0.1, "relief": 0.58, "depthScale": 0.015, "base": 0.34, "bump": 1.23, "ao": 0.97, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.4
+  },
+  "sledwarden": {
+    "rough": -0.07, "metal": 0.1, "relief": 0.64, "depthScale": 0.015, "base": 0.31, "bump": 1.19, "ao": 0.97, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.36
+  },
+  "sluicesiren": {
+    "rough": -0.03, "metal": 0.13, "relief": 0.55, "depthScale": 0.025, "base": 0.86, "bump": 1.17, "ao": 0.89, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.29
+  },
+  "spikesiren": {
+    "rough": -0.03, "metal": 0.1, "relief": 0.56, "depthScale": 0.015, "base": 0.13, "bump": 1.24, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.37
+  },
+  "stairwaysiren": {
+    "rough": -0.03, "metal": 0.1, "relief": 0.53, "depthScale": 0.02, "base": 0.88, "bump": 1.08, "ao": 0.85, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.27
+  },
+  "supplysiren": {
+    "rough": -0.03, "metal": 0.13, "relief": 0.42, "depthScale": 0.02, "base": 0.9, "bump": 1.21, "ao": 0.87, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.34
+  },
+  "tensioncryo": {
+    "rough": -0.03, "metal": 0.09, "relief": 0.52, "depthScale": 0.015, "base": 0.14, "bump": 1.06, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.45
+  },
+  "tensionforge": {
+    "rough": -0.06, "metal": 0.1, "relief": 0.5, "depthScale": 0.015, "base": 0.24, "bump": 1.1, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.37
+  },
+  "tensionwarden": {
+    "rough": -0.08, "metal": 0.13, "relief": 0.49, "depthScale": 0.015, "base": 0.1, "bump": 1.18, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -52, "elevation": 33, "power": 2.65, "env": 0.49, "ev": -0.2
+  },
+  "terminalsiren": {
+    "rough": -0.03, "metal": 0.12, "relief": 0.65, "depthScale": 0.015, "base": 0.78, "bump": 1.16, "ao": 0.83, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.37
+  },
+  "towerscryo": {
+    "rough": -0.04, "metal": 0.05, "relief": 0.42, "depthScale": 0.015, "base": 0.86, "bump": 1.23, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.49
+  },
+  "towersforge": {
+    "rough": -0.06, "metal": 0.1, "relief": 0.44, "depthScale": 0.015, "base": 0.23, "bump": 1.17, "ao": 0.94, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.4
+  },
+  "towerswarden": {
+    "rough": -0.08, "metal": 0.13, "relief": 0.63, "depthScale": 0.01, "base": 0.26, "bump": 1.22, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.26
+  },
+  "transitsiren": {
+    "rough": -0.04, "metal": 0.12, "relief": 0.55, "depthScale": 0.02, "base": 0.12, "bump": 1.09, "ao": 0.93, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.26
+  },
+  "turbinesiren": {
+    "rough": -0.04, "metal": 0.13, "relief": 0.75, "depthScale": 0.015, "base": 0.51, "bump": 1.14, "ao": 0.96, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.32
+  },
+  "undercroftcryo": {
+    "rough": -0.04, "metal": 0.16, "relief": 0.57, "depthScale": 0.01, "base": 0.47, "bump": 1.08, "ao": 0.88, "tiles": 1, "scale": 1,
+    "azimuth": -52, "elevation": 33, "power": 2.65, "env": 0.49, "ev": -0.35
+  },
+  "undercroftforge": {
+    "rough": -0.05, "metal": 0.11, "relief": 0.61, "depthScale": 0.01, "base": 0.5, "bump": 1.06, "ao": 0.88, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.4
+  },
+  "undercroftwarden": {
+    "rough": -0.09, "metal": 0.15, "relief": 0.55, "depthScale": 0.01, "base": 0.44, "bump": 1.19, "ao": 0.89, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.24
+  },
+  "ventstackcryo": {
+    "rough": -0.03, "metal": 0.09, "relief": 0.54, "depthScale": 0.02, "base": 0.9, "bump": 1.22, "ao": 0.86, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.45
+  },
+  "ventstackforge": {
+    "rough": -0.05, "metal": 0.1, "relief": 0.49, "depthScale": 0.025, "base": 0.91, "bump": 1.23, "ao": 0.89, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.38
+  },
+  "ventstackwarden": {
+    "rough": -0.08, "metal": 0.12, "relief": 0.57, "depthScale": 0.02, "base": 0.79, "bump": 1.16, "ao": 0.9, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.13
+  },
+  "cast": {
+    "rough": -0.07, "metal": 0, "relief": 0.57, "depthScale": 0.01, "base": 0.37, "bump": 1.15, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.71
+  },
+  "catwalk": {
+    "rough": -0.07, "metal": 0, "relief": 0.61, "depthScale": 0.005, "base": 0.78, "bump": 1.48, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -68, "elevation": 20, "power": 1.5, "env": 0.48, "ev": -0.62
+  },
+  "feeder": {
+    "rough": -0.05, "metal": 0, "relief": 1.1, "depthScale": 0.005, "base": 0.55, "bump": 1.28, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -49, "elevation": 38, "power": 1.75, "env": 0.64, "ev": -0.81
+  },
+  "foundry": {
+    "rough": -0.02, "metal": 0, "relief": 0.94, "depthScale": 0.005, "base": 0.3, "bump": 1.31, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.79
+  },
+  "kiln": {
+    "rough": -0.03, "metal": 0, "relief": 0.85, "depthScale": 0.005, "base": 0.84, "bump": 1.44, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -32, "elevation": 18, "power": 1.85, "env": 0.52, "ev": -0.78
+  },
+  "smelter": {
+    "rough": -0.07, "metal": 0, "relief": 1.02, "depthScale": 0.005, "base": 0.21, "bump": 1.57, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -32, "elevation": 18, "power": 1.85, "env": 0.52, "ev": -0.65
+  },
+  "bore": {
+    "rough": -0.05, "metal": 0, "relief": 1.54, "depthScale": 0.005, "base": 0.75, "bump": 1.48, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -32, "elevation": 18, "power": 1.85, "env": 0.52, "ev": -0.43
+  },
+  "carbide": {
+    "rough": -0.02, "metal": 0, "relief": 0.81, "depthScale": 0.005, "base": 0.94, "bump": 1.51, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -32, "elevation": 18, "power": 1.85, "env": 0.52, "ev": -0.44
+  },
+  "curtain": {
+    "rough": -0.13, "metal": 0.14, "relief": 0.52, "depthScale": 0.04, "base": 0.9, "bump": 1.17, "ao": 0.85, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.21
+  },
+  "distill": {
+    "rough": -0.06, "metal": 0, "relief": 0.5, "depthScale": 0.03, "base": 0.13, "bump": 1.17, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.56
+  },
+  "foundryfloor": {
+    "rough": -0.14, "metal": 0.12, "relief": 0.75, "depthScale": 0.015, "base": 0.38, "bump": 1.14, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.49
+  },
+  "foundryhose": {
+    "rough": -0.01, "metal": 0, "relief": 0.82, "depthScale": 0.025, "base": 0.41, "bump": 1.05, "ao": 0.95, "tiles": 1, "scale": 1,
+    "azimuth": -49, "elevation": 38, "power": 1.75, "env": 0.64, "ev": -0.73
+  },
+  "isotope": {
+    "rough": -0.02, "metal": 0, "relief": 1.67, "depthScale": 0.005, "base": 0.81, "bump": 1.36, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -68, "elevation": 20, "power": 1.5, "env": 0.48, "ev": -0.63
+  },
+  "magnesium": {
+    "rough": -0.05, "metal": 0, "relief": 1.26, "depthScale": 0.01, "base": 0.33, "bump": 1.18, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.7
+  },
+  "oxideveil": {
+    "rough": -0.1, "metal": 0, "relief": 1.47, "depthScale": 0.005, "base": 0.5, "bump": 1.19, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -49, "elevation": 38, "power": 1.75, "env": 0.64, "ev": -0.52
+  },
+  "patchbay": {
+    "rough": -0.08, "metal": 0.06, "relief": 0.54, "depthScale": 0.015, "base": 0.31, "bump": 1.11, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.46
+  },
+  "riveter": {
+    "rough": -0.02, "metal": 0, "relief": 0.71, "depthScale": 0.01, "base": 0.53, "bump": 0.96, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.74
+  },
+  "scrub": {
+    "rough": -0.05, "metal": 0, "relief": 1.31, "depthScale": 0.005, "base": 0.44, "bump": 1.09, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -68, "elevation": 20, "power": 1.5, "env": 0.48, "ev": -0.65
+  },
+  "spent": {
+    "rough": -0.04, "metal": 0, "relief": 1.61, "depthScale": 0.01, "base": 0.51, "bump": 1.24, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.75
+  },
+  "striation": {
+    "rough": -0.01, "metal": 0, "relief": 1.33, "depthScale": 0.01, "base": 0.41, "bump": 1.16, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -49, "elevation": 38, "power": 1.75, "env": 0.64, "ev": -0.75
+  },
+  "zincwash": {
+    "rough": -0.05, "metal": 0, "relief": 0.89, "depthScale": 0.005, "base": 0.57, "bump": 1.19, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.69
+  },
+  "colliderbronze": {
+    "rough": -0.07, "metal": 0.06, "relief": 1.03, "depthScale": 0.015, "base": 0.63, "bump": 1.23, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.71
+  },
+  "collidercopper": {
+    "rough": -0.05, "metal": 0.04, "relief": 0.84, "depthScale": 0.015, "base": 0.66, "bump": 1.27, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -49, "elevation": 38, "power": 1.75, "env": 0.64, "ev": -0.76
+  },
+  "collidergunmetal": {
+    "rough": -0.21, "metal": 0.2, "relief": 0.76, "depthScale": 0.02, "base": 0.65, "bump": 1.22, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -45, "elevation": 22, "power": 2.45, "env": 0.72, "ev": -0.13
+  },
+  "collidernickel": {
+    "rough": -0.05, "metal": 0, "relief": 0.69, "depthScale": 0.02, "base": 0.72, "bump": 1.22, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -68, "elevation": 20, "power": 1.5, "env": 0.48, "ev": -0.65
+  },
+  "crushcopper": {
+    "rough": -0.01, "metal": 0, "relief": 0.81, "depthScale": 0.015, "base": 0.48, "bump": 0.88, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -68, "elevation": 20, "power": 1.5, "env": 0.48, "ev": -0.69
+  },
+  "crushgunmetal": {
+    "rough": -0.09, "metal": 0.09, "relief": 0.63, "depthScale": 0.02, "base": 0.41, "bump": 1.07, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -49, "elevation": 38, "power": 1.75, "env": 0.64, "ev": -0.39
+  },
+  "crushsteel": {
+    "rough": -0.03, "metal": 0.04, "relief": 0.8, "depthScale": 0.015, "base": 0.4, "bump": 0.96, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.63
+  },
+  "crushtitanium": {
+    "rough": -0.03, "metal": 0, "relief": 0.74, "depthScale": 0.015, "base": 0.43, "bump": 0.92, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -49, "elevation": 38, "power": 1.75, "env": 0.64, "ev": -0.8
+  },
+  "extrusioncopper": {
+    "rough": -0.01, "metal": 0.04, "relief": 0.61, "depthScale": 0.045, "base": 0.79, "bump": 1.16, "ao": 0.95, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.72
+  },
+  "extrusiongunmetal": {
+    "rough": -0.06, "metal": 0.09, "relief": 0.75, "depthScale": 0.04, "base": 0.62, "bump": 1.2, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.22
+  },
+  "extrusionnickel": {
+    "rough": -0.03, "metal": 0, "relief": 0.77, "depthScale": 0.04, "base": 0.34, "bump": 1.07, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -68, "elevation": 20, "power": 1.5, "env": 0.48, "ev": -0.61
+  },
+  "extrusionsteel": {
+    "rough": -0.02, "metal": 0.04, "relief": 0.56, "depthScale": 0.045, "base": 0.87, "bump": 1.21, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.73
+  },
+  "hammerbronze": {
+    "rough": -0.07, "metal": 0, "relief": 0.68, "depthScale": 0.02, "base": 0.41, "bump": 1.04, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -49, "elevation": 38, "power": 1.75, "env": 0.64, "ev": -0.82
+  },
+  "hammernickel": {
+    "rough": -0.05, "metal": 0, "relief": 0.82, "depthScale": 0.02, "base": 0.42, "bump": 1.04, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.72
+  },
+  "hammersteel": {
+    "rough": -0.07, "metal": 0, "relief": 0.74, "depthScale": 0.02, "base": 0.4, "bump": 1.13, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -68, "elevation": 20, "power": 1.5, "env": 0.48, "ev": -0.69
+  },
+  "hammertitanium": {
+    "rough": -0.03, "metal": 0, "relief": 0.79, "depthScale": 0.02, "base": 0.42, "bump": 0.94, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -49, "elevation": 38, "power": 1.75, "env": 0.64, "ev": -0.76
+  },
+  "patinabronze": {
+    "rough": -0.08, "metal": 0, "relief": 1.7, "depthScale": 0.005, "base": 0.62, "bump": 1.24, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -68, "elevation": 20, "power": 1.5, "env": 0.48, "ev": -0.68
+  },
+  "patinacopper": {
+    "rough": -0.1, "metal": 0, "relief": 1, "depthScale": 0.01, "base": 0.81, "bump": 1.37, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.81
+  },
+  "patinasteel": {
+    "rough": -0.15, "metal": 0.12, "relief": 1.04, "depthScale": 0.01, "base": 0.48, "bump": 1.02, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -52, "elevation": 33, "power": 2.65, "env": 0.49, "ev": -0.4
+  },
+  "patinatitanium": {
+    "rough": -0.05, "metal": 0, "relief": 0.52, "depthScale": 0.01, "base": 0.34, "bump": 1.13, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.7
+  },
+  "propellantbronze": {
+    "rough": -0.07, "metal": 0, "relief": 0.79, "depthScale": 0.02, "base": 0.51, "bump": 1.23, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -49, "elevation": 38, "power": 1.75, "env": 0.64, "ev": -0.83
+  },
+  "propellantgunmetal": {
+    "rough": -0.07, "metal": 0.06, "relief": 0.8, "depthScale": 0.015, "base": 0.58, "bump": 1.26, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -32, "elevation": 18, "power": 1.85, "env": 0.52, "ev": -0.46
+  },
+  "propellantnickel": {
+    "rough": -0.03, "metal": 0, "relief": 0.74, "depthScale": 0.02, "base": 0.47, "bump": 1.13, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -49, "elevation": 38, "power": 1.75, "env": 0.64, "ev": -0.78
+  },
+  "propellanttitanium": {
+    "rough": -0.05, "metal": 0, "relief": 0.65, "depthScale": 0.025, "base": 0.65, "bump": 1.16, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -68, "elevation": 20, "power": 1.5, "env": 0.48, "ev": -0.62
+  },
+  "quenchcopper": {
+    "rough": -0.03, "metal": 0, "relief": 1.08, "depthScale": 0.01, "base": 0.49, "bump": 1.13, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -68, "elevation": 20, "power": 1.5, "env": 0.48, "ev": -0.67
+  },
+  "quenchgunmetal": {
+    "rough": -0.14, "metal": 0.16, "relief": 1.21, "depthScale": 0.015, "base": 0.79, "bump": 1.21, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -45, "elevation": 22, "power": 2.45, "env": 0.72, "ev": -0.23
+  },
+  "quenchsteel": {
+    "rough": -0.08, "metal": 0.13, "relief": 0.63, "depthScale": 0.01, "base": 0.51, "bump": 1.19, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.54
+  },
+  "quenchtitanium": {
+    "rough": -0.05, "metal": 0.09, "relief": 0.93, "depthScale": 0.01, "base": 0.49, "bump": 1.21, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -49, "elevation": 38, "power": 1.75, "env": 0.64, "ev": -0.69
+  },
+  "rivetbronze": {
+    "rough": -0.11, "metal": 0, "relief": 1.4, "depthScale": 0.01, "base": 0.61, "bump": 1.17, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.78
+  },
+  "rivetcopper": {
+    "rough": -0.05, "metal": 0.06, "relief": 1.16, "depthScale": 0.015, "base": 0.78, "bump": 1.21, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -49, "elevation": 38, "power": 1.75, "env": 0.64, "ev": -0.79
+  },
+  "rivetsteel": {
+    "rough": -0.07, "metal": 0.07, "relief": 1.29, "depthScale": 0.01, "base": 0.68, "bump": 1.29, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -68, "elevation": 20, "power": 1.5, "env": 0.48, "ev": -0.6
+  },
+  "rivettitanium": {
+    "rough": -0.1, "metal": 0.05, "relief": 1.01, "depthScale": 0.01, "base": 0.79, "bump": 1.2, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.74
+  },
+  "screenbronze": {
+    "rough": -0.08, "metal": 0.08, "relief": 0.57, "depthScale": 0.035, "base": 0.78, "bump": 1.05, "ao": 0.96, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.66
+  },
+  "screengunmetal": {
+    "rough": -0.13, "metal": 0.18, "relief": 0.57, "depthScale": 0.035, "base": 0.81, "bump": 1.21, "ao": 0.8, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.25
+  },
+  "screennickel": {
+    "rough": -0.09, "metal": 0.13, "relief": 0.74, "depthScale": 0.03, "base": 0.56, "bump": 1.11, "ao": 0.91, "tiles": 1, "scale": 1,
+    "azimuth": -68, "elevation": 20, "power": 1.5, "env": 0.48, "ev": -0.55
+  },
+  "strutbronze": {
+    "rough": -0.05, "metal": 0, "relief": 1.35, "depthScale": 0.005, "base": 0.6, "bump": 1.48, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -32, "elevation": 18, "power": 1.85, "env": 0.52, "ev": -0.66
+  },
+  "strutcopper": {
+    "rough": -0.01, "metal": 0, "relief": 0.88, "depthScale": 0.005, "base": 0.52, "bump": 1.27, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.68
+  },
+  "strutgunmetal": {
+    "rough": -0.17, "metal": 0.44, "relief": 0.79, "depthScale": 0.005, "base": 0.55, "bump": 1.51, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -30, "elevation": -6, "power": 2.25, "env": 0.58, "ev": 0.11
+  },
+  "strutnickel": {
+    "rough": 0.01, "metal": 0, "relief": 0.73, "depthScale": 0.005, "base": 0.67, "bump": 1.3, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -32, "elevation": 18, "power": 1.85, "env": 0.52, "ev": -0.72
+  },
+  "weldcopper": {
+    "rough": -0.05, "metal": 0.12, "relief": 0.76, "depthScale": 0.02, "base": 0.68, "bump": 1.15, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.58
+  },
+  "weldgunmetal": {
+    "rough": -0.17, "metal": 0.15, "relief": 0.81, "depthScale": 0.02, "base": 0.61, "bump": 1.29, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.22
+  },
+  "weldnickel": {
+    "rough": -0.02, "metal": 0.04, "relief": 0.94, "depthScale": 0.015, "base": 0.74, "bump": 1.19, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -49, "elevation": 38, "power": 1.75, "env": 0.64, "ev": -0.83
+  },
+  "weldsteel": {
+    "rough": -0.17, "metal": 0.15, "relief": 0.57, "depthScale": 0.02, "base": 0.76, "bump": 1.11, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -68, "elevation": 20, "power": 1.5, "env": 0.48, "ev": -0.49
+  },
+  "chalkbabbitt": {
+    "rough": -0.06, "metal": 0.09, "relief": 0.62, "depthScale": 0.01, "base": 0.55, "bump": 1.17, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -68, "elevation": 20, "power": 1.5, "env": 0.48, "ev": -0.6
+  },
+  "cinderbabbitt": {
+    "rough": -0.09, "metal": 0.2, "relief": 0.86, "depthScale": 0.015, "base": 0.5, "bump": 1.13, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.39
+  },
+  "slagbabbitt": {
+    "rough": -0.07, "metal": 0.17, "relief": 1.03, "depthScale": 0.02, "base": 0.67, "bump": 1.11, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.35
+  },
+  "chalkcoldroll": {
+    "rough": -0.03, "metal": 0.06, "relief": 0.76, "depthScale": 0.005, "base": 0.48, "bump": 1.43, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.76
+  },
+  "cindercoldroll": {
+    "rough": -0.05, "metal": 0.13, "relief": 1.42, "depthScale": 0.005, "base": 0.81, "bump": 1.54, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -49, "elevation": 38, "power": 1.75, "env": 0.64, "ev": -0.55
+  },
+  "slagcoldroll": {
+    "rough": 0, "metal": 0.09, "relief": 1.06, "depthScale": 0.01, "base": 0.74, "bump": 1.26, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -68, "elevation": 20, "power": 1.5, "env": 0.48, "ev": -0.57
+  },
+  "chalkferrule": {
+    "rough": 0, "metal": 0, "relief": 0.86, "depthScale": 0.015, "base": 0.62, "bump": 0.96, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -49, "elevation": 38, "power": 1.75, "env": 0.64, "ev": -0.81
+  },
+  "cinderferrule": {
+    "rough": -0.06, "metal": 0.19, "relief": 0.81, "depthScale": 0.02, "base": 0.62, "bump": 1.32, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.48
+  },
+  "slagferrule": {
+    "rough": -0.03, "metal": 0.12, "relief": 0.7, "depthScale": 0.02, "base": 0.67, "bump": 1.07, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.58
+  },
+  "chalkgravdock": {
+    "rough": -0.16, "metal": 0.04, "relief": 0.58, "depthScale": 0.01, "base": 0.61, "bump": 1.06, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.76
+  },
+  "cindergravdock": {
+    "rough": -0.32, "metal": 0.28, "relief": 0.48, "depthScale": 0.015, "base": 0.84, "bump": 1.24, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.35
+  },
+  "slaggravdock": {
+    "rough": -0.22, "metal": 0.13, "relief": 0.51, "depthScale": 0.015, "base": 0.76, "bump": 1.18, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.42
+  },
+  "chalklamina": {
+    "rough": -0.01, "metal": 0, "relief": 0.69, "depthScale": 0.025, "base": 0.37, "bump": 1.01, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -68, "elevation": 20, "power": 1.5, "env": 0.48, "ev": -0.63
+  },
+  "cinderlamina": {
+    "rough": -0.1, "metal": 0.24, "relief": 1.1, "depthScale": 0.025, "base": 0.55, "bump": 1.22, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.24
+  },
+  "slaglamina": {
+    "rough": -0.04, "metal": 0.12, "relief": 1.04, "depthScale": 0.025, "base": 0.4, "bump": 1.05, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.35
+  },
+  "chalklattice": {
+    "rough": -0.13, "metal": 0.1, "relief": 0.73, "depthScale": 0.01, "base": 0.64, "bump": 1.11, "ao": 0.88, "tiles": 1, "scale": 1,
+    "azimuth": -68, "elevation": 20, "power": 1.5, "env": 0.48, "ev": -0.56
+  },
+  "cinderlattice": {
+    "rough": -0.23, "metal": 0.3, "relief": 0.81, "depthScale": 0.01, "base": 0.6, "bump": 1.15, "ao": 0.96, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.39
+  },
+  "slaglattice": {
+    "rough": -0.19, "metal": 0.18, "relief": 0.7, "depthScale": 0.01, "base": 0.58, "bump": 1.09, "ao": 0.94, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.49
+  },
+  "chalkmagdeck": {
+    "rough": -0.1, "metal": 0.02, "relief": 0.55, "depthScale": 0.015, "base": 0.87, "bump": 1.31, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.81
+  },
+  "cindermagdeck": {
+    "rough": -0.22, "metal": 0.16, "relief": 0.82, "depthScale": 0.01, "base": 0.51, "bump": 1.29, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.48
+  },
+  "slagmagdeck": {
+    "rough": -0.21, "metal": 0.19, "relief": 0.9, "depthScale": 0.01, "base": 0.55, "bump": 1.17, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.39
+  },
+  "chalkmilled": {
+    "rough": -0.04, "metal": 0.03, "relief": 0.5, "depthScale": 0.03, "base": 0.09, "bump": 0.98, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -68, "elevation": 20, "power": 1.5, "env": 0.48, "ev": -0.63
+  },
+  "cindermilled": {
+    "rough": -0.17, "metal": 0.21, "relief": 0.52, "depthScale": 0.03, "base": 0.08, "bump": 1.09, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.4
+  },
+  "slagmilled": {
+    "rough": -0.14, "metal": 0.17, "relief": 0.47, "depthScale": 0.03, "base": 0.13, "bump": 1, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -52, "elevation": 33, "power": 2.65, "env": 0.49, "ev": -0.43
+  },
+  "chalkplume": {
+    "rough": -0.02, "metal": 0.06, "relief": 0.89, "depthScale": 0.01, "base": 0.46, "bump": 1.04, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.68
+  },
+  "cinderplume": {
+    "rough": -0.11, "metal": 0.14, "relief": 0.55, "depthScale": 0.025, "base": 0.87, "bump": 1.17, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.51
+  },
+  "slagplume": {
+    "rough": -0.07, "metal": 0.15, "relief": 1.07, "depthScale": 0.01, "base": 0.54, "bump": 0.89, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -52, "elevation": 33, "power": 2.65, "env": 0.49, "ev": -0.37
+  },
+  "chalkprowl": {
+    "rough": -0.04, "metal": 0.07, "relief": 0.95, "depthScale": 0.01, "base": 0.72, "bump": 1.19, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -49, "elevation": 38, "power": 1.75, "env": 0.64, "ev": -0.74
+  },
+  "cinderprowl": {
+    "rough": -0.13, "metal": 0.22, "relief": 0.57, "depthScale": 0.01, "base": 0.15, "bump": 1.26, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.25
+  },
+  "slagprowl": {
+    "rough": -0.12, "metal": 0.17, "relief": 0.99, "depthScale": 0.01, "base": 0.53, "bump": 1.14, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.37
+  },
+  "chalkscavenge": {
+    "rough": -0.1, "metal": 0.04, "relief": 0.42, "depthScale": 0.01, "base": 0.38, "bump": 1.04, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.77
+  },
+  "cinderscavenge": {
+    "rough": -0.1, "metal": 0.09, "relief": 0.46, "depthScale": 0.01, "base": 0.36, "bump": 1.11, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -68, "elevation": 20, "power": 1.5, "env": 0.48, "ev": -0.58
+  },
+  "slagscavenge": {
+    "rough": -0.15, "metal": 0.15, "relief": 1.26, "depthScale": 0.005, "base": 0.47, "bump": 0.96, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.37
+  },
+  "chalkspline": {
+    "rough": -0.11, "metal": 0.14, "relief": 0.79, "depthScale": 0.02, "base": 0.45, "bump": 1.22, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -49, "elevation": 38, "power": 1.75, "env": 0.64, "ev": -0.7
+  },
+  "cinderspline": {
+    "rough": -0.18, "metal": 0.26, "relief": 0.55, "depthScale": 0.02, "base": 0.32, "bump": 1.18, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.4
+  },
+  "slagspline": {
+    "rough": -0.11, "metal": 0.16, "relief": 0.93, "depthScale": 0.02, "base": 0.53, "bump": 1.15, "ao": 0.96, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.49
+  },
+  "chalkthroat": {
+    "rough": -0.09, "metal": 0.12, "relief": 0.66, "depthScale": 0.025, "base": 0.64, "bump": 1.13, "ao": 0.88, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.64
+  },
+  "cinderthroat": {
+    "rough": -0.19, "metal": 0.25, "relief": 0.7, "depthScale": 0.025, "base": 0.62, "bump": 1.28, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.49
+  },
+  "slagthroat": {
+    "rough": -0.15, "metal": 0.17, "relief": 0.75, "depthScale": 0.02, "base": 0.63, "bump": 1.21, "ao": 0.95, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.45
+  },
+  "chalkwireloom": {
+    "rough": -0.07, "metal": 0.09, "relief": 0.7, "depthScale": 0.025, "base": 0.68, "bump": 1.13, "ao": 0.97, "tiles": 1, "scale": 1,
+    "azimuth": -49, "elevation": 38, "power": 1.75, "env": 0.64, "ev": -0.74
+  },
+  "cinderwireloom": {
+    "rough": -0.22, "metal": 0.27, "relief": 0.65, "depthScale": 0.03, "base": 0.26, "bump": 1.25, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.52
+  },
+  "slagwireloom": {
+    "rough": -0.16, "metal": 0.19, "relief": 0.66, "depthScale": 0.03, "base": 0.69, "bump": 1.19, "ao": 0.96, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.43
+  },
+  "carbonbathc": {
+    "rough": -0.11, "metal": 0.05, "relief": 0.71, "depthScale": 0.015, "base": 0.58, "bump": 1.25, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.71
+  },
+  "carbonbathd": {
+    "rough": -0.11, "metal": 0.04, "relief": 1.23, "depthScale": 0.01, "base": 0.55, "bump": 1.19, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -68, "elevation": 20, "power": 1.5, "env": 0.48, "ev": -0.58
+  },
+  "carbonbathn": {
+    "rough": -0.24, "metal": 0.16, "relief": 1.29, "depthScale": 0.02, "base": 0.51, "bump": 1.15, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.41
+  },
+  "carbonbathv": {
+    "rough": -0.17, "metal": 0.1, "relief": 0.68, "depthScale": 0.02, "base": 0.62, "bump": 1.1, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.2
+  },
+  "chainc": {
+    "rough": -0.03, "metal": 0.05, "relief": 0.91, "depthScale": 0.01, "base": 0.53, "bump": 1.14, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -49, "elevation": 38, "power": 1.75, "env": 0.64, "ev": -0.68
+  },
+  "chaind": {
+    "rough": -0.05, "metal": 0.08, "relief": 1.06, "depthScale": 0.01, "base": 0.62, "bump": 1.37, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -68, "elevation": 20, "power": 1.5, "env": 0.48, "ev": -0.61
+  },
+  "chainn": {
+    "rough": -0.15, "metal": 0.21, "relief": 1.59, "depthScale": 0.015, "base": 0.48, "bump": 1.16, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.44
+  },
+  "chainv": {
+    "rough": -0.1, "metal": 0.14, "relief": 0.91, "depthScale": 0.015, "base": 0.29, "bump": 1.18, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.47
+  },
+  "scrapperc": {
+    "rough": -0.08, "metal": 0, "relief": 0.68, "depthScale": 0.01, "base": 0.29, "bump": 1.21, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.73
+  },
+  "scrapperd": {
+    "rough": -0.09, "metal": 0, "relief": 0.55, "depthScale": 0.015, "base": 0.21, "bump": 1.3, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -49, "elevation": 38, "power": 1.75, "env": 0.64, "ev": -0.8
+  },
+  "scrappern": {
+    "rough": -0.23, "metal": 0.24, "relief": 0.46, "depthScale": 0.015, "base": 0.2, "bump": 1.23, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.31
+  },
+  "scrapperv": {
+    "rough": -0.06, "metal": 0.05, "relief": 1, "depthScale": 0.01, "base": 0.5, "bump": 1.15, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -68, "elevation": 20, "power": 1.5, "env": 0.48, "ev": -0.59
+  },
+  "washc": {
+    "rough": -0.04, "metal": 0.18, "relief": 0.77, "depthScale": 0.015, "base": 0.92, "bump": 1.21, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.49
+  },
+  "washd": {
+    "rough": -0.13, "metal": 0.23, "relief": 0.53, "depthScale": 0.01, "base": 0.79, "bump": 1.47, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -46, "elevation": 5, "power": 2.8, "env": 0.61, "ev": -0.05
+  },
+  "washn": {
+    "rough": -0.03, "metal": 0.16, "relief": 0.83, "depthScale": 0.015, "base": 0.9, "bump": 1.15, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.37
+  },
+  "washv": {
+    "rough": -0.12, "metal": 0.2, "relief": 0.5, "depthScale": 0.015, "base": 0.88, "bump": 1.33, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -46, "elevation": 5, "power": 2.8, "env": 0.61, "ev": -0.09
+  },
+  "ablativecarbon": {
+    "rough": -0.16, "metal": 0.23, "relief": 0.66, "depthScale": 0.015, "base": 0.35, "bump": 1.13, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.14
+  },
+  "ablativediver": {
+    "rough": -0.19, "metal": 0.14, "relief": 0.61, "depthScale": 0.015, "base": 0.75, "bump": 1.08, "ao": 0.95, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.38
+  },
+  "breakerboxcarbon": {
+    "rough": -0.05, "metal": 0.09, "relief": 0.63, "depthScale": 0.025, "base": 0.33, "bump": 1.14, "ao": 0.89, "tiles": 1, "scale": 1,
+    "azimuth": -49, "elevation": 38, "power": 1.75, "env": 0.64, "ev": -0.65
+  },
+  "breakerboxdiver": {
+    "rough": -0.26, "metal": 0.16, "relief": 0.49, "depthScale": 0.035, "base": 0.1, "bump": 1.22, "ao": 0.95, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.48
+  },
+  "cowlcarbon": {
+    "rough": -0.04, "metal": 0.1, "relief": 0.84, "depthScale": 0.015, "base": 0.55, "bump": 0.99, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.61
+  },
+  "cowldiver": {
+    "rough": -0.22, "metal": 0.11, "relief": 0.56, "depthScale": 0.02, "base": 0.21, "bump": 1.12, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.34
+  },
+  "cruisercarbon": {
+    "rough": -0.02, "metal": 0.06, "relief": 0.77, "depthScale": 0.015, "base": 0.6, "bump": 1.1, "ao": 0.88, "tiles": 1, "scale": 1,
+    "azimuth": -68, "elevation": 20, "power": 1.5, "env": 0.48, "ev": -0.58
+  },
+  "cruiserdiver": {
+    "rough": -0.2, "metal": 0.13, "relief": 0.64, "depthScale": 0.02, "base": 0.74, "bump": 1.15, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -52, "elevation": 33, "power": 2.65, "env": 0.49, "ev": -0.36
+  },
+  "deepdeckcarbon": {
+    "rough": -0.01, "metal": 0.04, "relief": 0.66, "depthScale": 0.02, "base": 0.32, "bump": 1.2, "ao": 0.91, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.7
+  },
+  "deepdeckdiver": {
+    "rough": -0.21, "metal": 0.12, "relief": 0.63, "depthScale": 0.015, "base": 0.47, "bump": 1.09, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.31
+  },
+  "diecastcarbon": {
+    "rough": -0.02, "metal": 0.07, "relief": 0.54, "depthScale": 0.025, "base": 0.14, "bump": 1.17, "ao": 0.97, "tiles": 1, "scale": 1,
+    "azimuth": -49, "elevation": 38, "power": 1.75, "env": 0.64, "ev": -0.71
+  },
+  "diecastdiver": {
+    "rough": -0.23, "metal": 0.14, "relief": 0.85, "depthScale": 0.015, "base": 0.4, "bump": 1.2, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.26
+  },
+  "gunwellcarbon": {
+    "rough": -0.08, "metal": 0.13, "relief": 0.54, "depthScale": 0.02, "base": 0.88, "bump": 1.15, "ao": 0.99, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.52
+  },
+  "gunwelldiver": {
+    "rough": -0.21, "metal": 0.12, "relief": 0.52, "depthScale": 0.025, "base": 0.9, "bump": 1.27, "ao": 0.97, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.17
+  },
+  "igloocarbon": {
+    "rough": -0.03, "metal": 0.08, "relief": 0.85, "depthScale": 0.01, "base": 0.66, "bump": 1.18, "ao": 0.99, "tiles": 1, "scale": 1,
+    "azimuth": -68, "elevation": 20, "power": 1.5, "env": 0.48, "ev": -0.59
+  },
+  "igloodiver": {
+    "rough": -0.22, "metal": 0.13, "relief": 0.53, "depthScale": 0.015, "base": 0.66, "bump": 1.14, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.38
+  },
+  "instrumentcarbon": {
+    "rough": -0.09, "metal": 0.13, "relief": 0.68, "depthScale": 0.015, "base": 0.77, "bump": 1.22, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -52, "elevation": 33, "power": 2.65, "env": 0.49, "ev": -0.46
+  },
+  "instrumentdiver": {
+    "rough": -0.23, "metal": 0.16, "relief": 1.05, "depthScale": 0.01, "base": 0.56, "bump": 1.11, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.33
+  },
+  "milspeccarbon": {
+    "rough": -0.05, "metal": 0.11, "relief": 0.69, "depthScale": 0.015, "base": 0.3, "bump": 1.14, "ao": 0.92, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.58
+  },
+  "milspecdiver": {
+    "rough": -0.24, "metal": 0.15, "relief": 0.66, "depthScale": 0.015, "base": 0.37, "bump": 1.19, "ao": 0.99, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.32
+  },
+  "minercarbon": {
+    "rough": -0.02, "metal": 0.03, "relief": 0.98, "depthScale": 0.015, "base": 0.71, "bump": 1.27, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -68, "elevation": 20, "power": 1.5, "env": 0.48, "ev": -0.62
+  },
+  "minerdiver": {
+    "rough": -0.22, "metal": 0.13, "relief": 0.63, "depthScale": 0.015, "base": 0.4, "bump": 1.13, "ao": 0.99, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.36
+  },
+  "pipeworkcarbon": {
+    "rough": -0.01, "metal": 0.02, "relief": 0.53, "depthScale": 0.02, "base": 0.77, "bump": 1.08, "ao": 0.81, "tiles": 1, "scale": 1,
+    "azimuth": -49, "elevation": 38, "power": 1.75, "env": 0.64, "ev": -0.7
+  },
+  "pipeworkdiver": {
+    "rough": -0.24, "metal": 0.15, "relief": 0.6, "depthScale": 0.02, "base": 0.69, "bump": 1.14, "ao": 0.85, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.42
+  },
+  "plateletcarbon": {
+    "rough": -0.02, "metal": 0.07, "relief": 0.66, "depthScale": 0.015, "base": 0.53, "bump": 1.15, "ao": 0.95, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.64
+  },
+  "plateletdiver": {
+    "rough": -0.21, "metal": 0.14, "relief": 0.62, "depthScale": 0.015, "base": 0.45, "bump": 1.02, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.33
+  },
+  "pottingcarbon": {
+    "rough": -0.09, "metal": 0.1, "relief": 0.8, "depthScale": 0.01, "base": 0.55, "bump": 1.09, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.44
+  },
+  "pottingdiver": {
+    "rough": -0.25, "metal": 0.17, "relief": 0.75, "depthScale": 0.015, "base": 0.43, "bump": 1.19, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.29
+  },
+  "rollupcarbon": {
+    "rough": -0.01, "metal": 0.02, "relief": 0.57, "depthScale": 0.025, "base": 0.19, "bump": 1.23, "ao": 0.95, "tiles": 1, "scale": 1,
+    "azimuth": -49, "elevation": 38, "power": 1.75, "env": 0.64, "ev": -0.74
+  },
+  "rollupdiver": {
+    "rough": -0.26, "metal": 0.16, "relief": 0.61, "depthScale": 0.025, "base": 0.19, "bump": 1.27, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.38
+  },
+  "rosettecarbon": {
+    "rough": -0.03, "metal": 0.06, "relief": 0.55, "depthScale": 0.015, "base": 0.31, "bump": 1.28, "ao": 0.96, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.66
+  },
+  "rosettediver": {
+    "rough": -0.24, "metal": 0.13, "relief": 0.59, "depthScale": 0.015, "base": 0.65, "bump": 1.1, "ao": 0.91, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.36
+  },
+  "severancecarbon": {
+    "rough": -0.06, "metal": 0.09, "relief": 0.63, "depthScale": 0.02, "base": 0.67, "bump": 1.15, "ao": 0.85, "tiles": 1, "scale": 1,
+    "azimuth": -68, "elevation": 20, "power": 1.5, "env": 0.48, "ev": -0.55
+  },
+  "severancediver": {
+    "rough": -0.21, "metal": 0.16, "relief": 0.78, "depthScale": 0.015, "base": 0.55, "bump": 1.18, "ao": 0.87, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.3
+  },
+  "sluicecarbon": {
+    "rough": -0.07, "metal": 0.18, "relief": 0.51, "depthScale": 0.03, "base": 0.88, "bump": 1.22, "ao": 0.81, "tiles": 1, "scale": 1,
+    "azimuth": -52, "elevation": 33, "power": 2.65, "env": 0.49, "ev": -0.49
+  },
+  "sluicediver": {
+    "rough": -0.25, "metal": 0.12, "relief": 0.47, "depthScale": 0.03, "base": 0.88, "bump": 1.19, "ao": 0.86, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.46
+  },
+  "spikecarbon": {
+    "rough": -0.02, "metal": 0.05, "relief": 0.5, "depthScale": 0.015, "base": 0.08, "bump": 1.11, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.72
+  },
+  "spikediver": {
+    "rough": -0.21, "metal": 0.13, "relief": 0.46, "depthScale": 0.02, "base": 0.14, "bump": 1.24, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.35
+  },
+  "stairwaycarbon": {
+    "rough": -0.13, "metal": 0.2, "relief": 0.6, "depthScale": 0.02, "base": 0.86, "bump": 1.23, "ao": 0.96, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.26
+  },
+  "stairwaydiver": {
+    "rough": -0.23, "metal": 0.16, "relief": 0.52, "depthScale": 0.02, "base": 0.85, "bump": 1.14, "ao": 0.87, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.34
+  },
+  "supplycarbon": {
+    "rough": -0.03, "metal": 0.09, "relief": 0.66, "depthScale": 0.015, "base": 0.49, "bump": 1.11, "ao": 0.85, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.56
+  },
+  "supplydiver": {
+    "rough": -0.22, "metal": 0.14, "relief": 0.6, "depthScale": 0.015, "base": 0.76, "bump": 1.16, "ao": 0.86, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.42
+  },
+  "terminalcarbon": {
+    "rough": -0.04, "metal": 0.09, "relief": 0.73, "depthScale": 0.015, "base": 0.59, "bump": 1.17, "ao": 0.89, "tiles": 1, "scale": 1,
+    "azimuth": -49, "elevation": 38, "power": 1.75, "env": 0.64, "ev": -0.67
+  },
+  "terminaldiver": {
+    "rough": -0.23, "metal": 0.16, "relief": 0.64, "depthScale": 0.02, "base": 0.75, "bump": 1.08, "ao": 0.88, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.37
+  },
+  "transitcarbon": {
+    "rough": -0.05, "metal": 0.06, "relief": 0.45, "depthScale": 0.025, "base": 0.08, "bump": 1.21, "ao": 0.87, "tiles": 1, "scale": 1,
+    "azimuth": -68, "elevation": 20, "power": 1.5, "env": 0.48, "ev": -0.6
+  },
+  "transitdiver": {
+    "rough": -0.22, "metal": 0.15, "relief": 0.48, "depthScale": 0.025, "base": 0.09, "bump": 1.25, "ao": 0.96, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.34
+  },
+  "turbinecarbon": {
+    "rough": -0.06, "metal": 0.12, "relief": 0.69, "depthScale": 0.02, "base": 0.54, "bump": 1.07, "ao": 0.9, "tiles": 1, "scale": 1,
+    "azimuth": -62, "elevation": 28, "power": 1.9, "env": 0.58, "ev": -0.53
+  },
+  "turbinediver": {
+    "rough": -0.23, "metal": 0.14, "relief": 0.82, "depthScale": 0.015, "base": 0.57, "bump": 1.12, "ao": 0.93, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.27
+  },
+  "ember": {
+    "rough": -0.12, "metal": 0, "relief": 0.83, "depthScale": 0.03, "base": 0.6, "bump": 1.27, "ao": 0.94, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.01
+  },
+  "furnace": {
+    "rough": -0.1, "metal": 0, "relief": 0.84, "depthScale": 0.01, "base": 0.5, "bump": 1.44, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -39, "elevation": 39, "power": 3.5, "env": 0.57, "ev": 0.06
+  },
+  "moon": {
+    "rough": -0.04, "metal": 0, "relief": 0.75, "depthScale": 0.02, "base": 0.31, "bump": 1.26, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.12
+  },
+  "moraine": {
+    "rough": -0.01, "metal": 0, "relief": 0.9, "depthScale": 0.005, "base": 0.8, "bump": 0.98, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -35, "elevation": 9, "power": 2.45, "env": 0.46, "ev": -0.43
+  },
+  "plasma": {
+    "rough": 0.02, "metal": 0, "relief": 0.64, "depthScale": 0.025, "base": 0.31, "bump": 1.17, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.54
+  },
+  "shale": {
+    "rough": -0.06, "metal": 0, "relief": 0.62, "depthScale": 0.02, "base": 0.4, "bump": 1.19, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.02
+  },
+  "strata": {
+    "rough": -0.04, "metal": 0, "relief": 0.87, "depthScale": 0.025, "base": 0.5, "bump": 1.33, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.34
+  },
+  "forgewalk": {
+    "rough": -0.05, "metal": 0, "relief": 0.72, "depthScale": 0.02, "base": 0.61, "bump": 1.14, "ao": 0.98, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.09
+  },
+  "wick": {
+    "rough": -0.18, "metal": 0, "relief": 0.99, "depthScale": 0.02, "base": 0.48, "bump": 1.36, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -46, "elevation": 5, "power": 2.8, "env": 0.61, "ev": -0.02
+  },
+  "aquifercanyon": {
+    "rough": -0.02, "metal": 0, "relief": 0.83, "depthScale": 0.01, "base": 0.5, "bump": 1.07, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -48, "elevation": 16, "power": 2.65, "env": 0.38, "ev": -0.3
+  },
+  "aquiferlunar": {
+    "rough": -0.03, "metal": 0, "relief": 0.65, "depthScale": 0.015, "base": 0.37, "bump": 1.18, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.47
+  },
+  "aquiferobsidian": {
+    "rough": -0.05, "metal": 0, "relief": 0.58, "depthScale": 0.015, "base": 0.4, "bump": 0.99, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -35, "elevation": 9, "power": 2.45, "env": 0.46, "ev": -0.07
+  },
+  "aquifersulfur": {
+    "rough": -0.03, "metal": 0, "relief": 0.66, "depthScale": 0.015, "base": 0.39, "bump": 1.06, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.39
+  },
+  "impactcanyon": {
+    "rough": -0.05, "metal": 0, "relief": 0.6, "depthScale": 0.025, "base": 0.23, "bump": 1.34, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.24
+  },
+  "impactcobalt": {
+    "rough": -0.07, "metal": 0, "relief": 0.71, "depthScale": 0.02, "base": 0.3, "bump": 1.13, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.07
+  },
+  "impactlunar": {
+    "rough": -0.06, "metal": 0, "relief": 0.55, "depthScale": 0.025, "base": 0.21, "bump": 1.32, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -70, "elevation": 32, "power": 3.35, "env": 0.35, "ev": -0.34
+  },
+  "impactobsidian": {
+    "rough": -0.11, "metal": 0, "relief": 0.67, "depthScale": 0.02, "base": 0.37, "bump": 1.23, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 43, "power": 3.65, "env": 0.63, "ev": 0.06
+  },
+  "riftcanyon": {
+    "rough": -0.07, "metal": 0, "relief": 0.57, "depthScale": 0.02, "base": 0.21, "bump": 1.06, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -35, "elevation": 9, "power": 2.45, "env": 0.46, "ev": -0.08
+  },
+  "riftcobalt": {
+    "rough": -0.07, "metal": 0, "relief": 0.82, "depthScale": 0.015, "base": 0.48, "bump": 1.24, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.1
+  },
+  "riftglacial": {
+    "rough": -0.08, "metal": 0, "relief": 0.73, "depthScale": 0.015, "base": 0.37, "bump": 1.13, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.37
+  },
+  "riftsulfur": {
+    "rough": -0.08, "metal": 0, "relief": 0.77, "depthScale": 0.015, "base": 0.46, "bump": 1.19, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.17
+  },
+  "schistcanyon": {
+    "rough": -0.07, "metal": 0, "relief": 0.74, "depthScale": 0.025, "base": 0.55, "bump": 1.37, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.37
+  },
+  "schistcobalt": {
+    "rough": -0.11, "metal": 0, "relief": 0.71, "depthScale": 0.02, "base": 0.54, "bump": 1.46, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.1
+  },
+  "schistglacial": {
+    "rough": -0.14, "metal": 0, "relief": 0.82, "depthScale": 0.02, "base": 0.4, "bump": 1.45, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -60, "elevation": 36, "power": 2.55, "env": 0.34, "ev": -0.44
+  },
+  "schistlunar": {
+    "rough": -0.11, "metal": 0, "relief": 0.96, "depthScale": 0.02, "base": 0.49, "bump": 1.46, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.34
+  },
+  "screecobalt": {
+    "rough": -0.06, "metal": 0, "relief": 0.81, "depthScale": 0.05, "base": 0.45, "bump": 1.21, "ao": 0.9, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.11
+  },
+  "screeglacial": {
+    "rough": -0.06, "metal": 0, "relief": 0.53, "depthScale": 0.065, "base": 0.12, "bump": 1.31, "ao": 0.98, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.5
+  },
+  "screeobsidian": {
+    "rough": -0.09, "metal": 0, "relief": 0.57, "depthScale": 0.06, "base": 0.17, "bump": 1.16, "ao": 0.87, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.04
+  },
+  "screesulfur": {
+    "rough": -0.06, "metal": 0, "relief": 0.59, "depthScale": 0.055, "base": 0.24, "bump": 1.08, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -70, "elevation": 32, "power": 3.35, "env": 0.35, "ev": -0.46
+  },
+  "slagcanyon": {
+    "rough": -0.07, "metal": 0, "relief": 0.62, "depthScale": 0.05, "base": 0.27, "bump": 1.22, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.15
+  },
+  "slagcobalt": {
+    "rough": -0.12, "metal": 0, "relief": 0.68, "depthScale": 0.05, "base": 0.35, "bump": 1.11, "ao": 0.93, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.11
+  },
+  "slagglacial": {
+    "rough": -0.14, "metal": 0, "relief": 0.53, "depthScale": 0.05, "base": 0.16, "bump": 1.18, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.31
+  },
+  "slagsulfur": {
+    "rough": -0.14, "metal": 0, "relief": 0.68, "depthScale": 0.045, "base": 0.31, "bump": 1.16, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.25
+  },
+  "soilglacial": {
+    "rough": -0.09, "metal": 0, "relief": 0.67, "depthScale": 0.025, "base": 0.35, "bump": 1.39, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -70, "elevation": 32, "power": 3.35, "env": 0.35, "ev": -0.44
+  },
+  "soillunar": {
+    "rough": -0.08, "metal": 0, "relief": 0.96, "depthScale": 0.015, "base": 0.51, "bump": 1.46, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.41
+  },
+  "soilobsidian": {
+    "rough": -0.07, "metal": 0, "relief": 0.6, "depthScale": 0.025, "base": 0.74, "bump": 1.32, "ao": 0.95, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.23
+  },
+  "soilsulfur": {
+    "rough": -0.08, "metal": 0, "relief": 0.79, "depthScale": 0.02, "base": 0.5, "bump": 1.37, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.42
+  },
+  "stratawallcanyon": {
+    "rough": -0.08, "metal": 0, "relief": 0.83, "depthScale": 0.035, "base": 0.54, "bump": 1.18, "ao": 0.99, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.41
+  },
+  "stratawallcobalt": {
+    "rough": -0.09, "metal": 0, "relief": 0.78, "depthScale": 0.035, "base": 0.42, "bump": 1.26, "ao": 0.97, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.17
+  },
+  "stratawallglacial": {
+    "rough": -0.11, "metal": 0, "relief": 0.77, "depthScale": 0.03, "base": 0.4, "bump": 1.33, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.48
+  },
+  "stratawalllunar": {
+    "rough": -0.08, "metal": 0, "relief": 0.85, "depthScale": 0.03, "base": 0.46, "bump": 1.45, "ao": 0.96, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.46
+  },
+  "chalkburnline": {
+    "rough": -0.15, "metal": 0, "relief": 0.61, "depthScale": 0.03, "base": 0.27, "bump": 1.21, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.3
+  },
+  "cinderburnline": {
+    "rough": -0.12, "metal": 0, "relief": 0.68, "depthScale": 0.025, "base": 0.33, "bump": 1.15, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.28
+  },
+  "slagburnline": {
+    "rough": -0.11, "metal": 0, "relief": 0.62, "depthScale": 0.025, "base": 0.24, "bump": 1.15, "ao": 0.99, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.14
+  },
+  "chalkcrevasse": {
+    "rough": -0.04, "metal": 0, "relief": 0.67, "depthScale": 0.01, "base": 0.74, "bump": 1.28, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -60, "elevation": 36, "power": 2.55, "env": 0.34, "ev": -0.43
+  },
+  "cindercrevasse": {
+    "rough": -0.01, "metal": 0, "relief": 1.15, "depthScale": 0.01, "base": 0.5, "bump": 1.12, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.34
+  },
+  "slagcrevasse": {
+    "rough": -0.06, "metal": 0, "relief": 1.08, "depthScale": 0.005, "base": 0.82, "bump": 1.55, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -35, "elevation": 9, "power": 2.45, "env": 0.46, "ev": -0.2
+  },
+  "chalkcrusher": {
+    "rough": -0.09, "metal": 0, "relief": 0.63, "depthScale": 0.045, "base": 0.26, "bump": 1.25, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -70, "elevation": 32, "power": 3.35, "env": 0.35, "ev": -0.37
+  },
+  "cindercrusher": {
+    "rough": -0.06, "metal": 0, "relief": 0.56, "depthScale": 0.055, "base": 0.18, "bump": 1.14, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.31
+  },
+  "slagcrusher": {
+    "rough": -0.09, "metal": 0, "relief": 0.73, "depthScale": 0.035, "base": 0.37, "bump": 1.18, "ao": 0.97, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.21
+  },
+  "chalkfissures": {
+    "rough": -0.08, "metal": 0, "relief": 0.74, "depthScale": 0.015, "base": 0.46, "bump": 1.49, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -70, "elevation": 32, "power": 3.35, "env": 0.35, "ev": -0.4
+  },
+  "cinderfissures": {
+    "rough": -0.08, "metal": 0, "relief": 0.79, "depthScale": 0.02, "base": 0.55, "bump": 1.29, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.31
+  },
+  "slagfissures": {
+    "rough": -0.15, "metal": 0, "relief": 0.72, "depthScale": 0.025, "base": 0.59, "bump": 1.45, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.11
+  },
+  "chalkgranitewall": {
+    "rough": -0.09, "metal": 0, "relief": 0.8, "depthScale": 0.02, "base": 0.54, "bump": 1.27, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.42
+  },
+  "cindergranitewall": {
+    "rough": -0.09, "metal": 0, "relief": 0.76, "depthScale": 0.02, "base": 0.63, "bump": 1.13, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.36
+  },
+  "slaggranitewall": {
+    "rough": -0.16, "metal": 0, "relief": 0.85, "depthScale": 0.02, "base": 0.51, "bump": 1.24, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.14
+  },
+  "chalkgully": {
+    "rough": -0.06, "metal": 0, "relief": 0.81, "depthScale": 0.02, "base": 0.47, "bump": 1.34, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -70, "elevation": 32, "power": 3.35, "env": 0.35, "ev": -0.33
+  },
+  "cindergully": {
+    "rough": -0.1, "metal": 0, "relief": 0.83, "depthScale": 0.02, "base": 0.55, "bump": 1.21, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.33
+  },
+  "slaggully": {
+    "rough": -0.17, "metal": 0, "relief": 0.62, "depthScale": 0.03, "base": 0.75, "bump": 1.28, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.13
+  },
+  "chalkhummock": {
+    "rough": -0.06, "metal": 0, "relief": 0.79, "depthScale": 0.02, "base": 0.62, "bump": 1.18, "ao": 0.95, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.32
+  },
+  "cinderhummock": {
+    "rough": -0.1, "metal": 0, "relief": 0.66, "depthScale": 0.025, "base": 0.26, "bump": 1.17, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.31
+  },
+  "slaghummock": {
+    "rough": -0.11, "metal": 0, "relief": 0.99, "depthScale": 0.02, "base": 0.52, "bump": 1.22, "ao": 0.95, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.19
+  },
+  "chalkmorainebed": {
+    "rough": -0.09, "metal": 0, "relief": 0.62, "depthScale": 0.025, "base": 0.72, "bump": 1.32, "ao": 0.97, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.39
+  },
+  "cindermorainebed": {
+    "rough": -0.09, "metal": 0, "relief": 0.84, "depthScale": 0.02, "base": 0.44, "bump": 1.23, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.36
+  },
+  "slagmorainebed": {
+    "rough": -0.13, "metal": 0, "relief": 0.71, "depthScale": 0.025, "base": 0.59, "bump": 1.41, "ao": 0.98, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.16
+  },
+  "chalkpeatland": {
+    "rough": -0.05, "metal": 0, "relief": 1.3, "depthScale": 0.02, "base": 0.78, "bump": 1.2, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.21
+  },
+  "cinderpeatland": {
+    "rough": -0.08, "metal": 0, "relief": 0.7, "depthScale": 0.02, "base": 0.35, "bump": 1.22, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.28
+  },
+  "slagpeatland": {
+    "rough": -0.05, "metal": 0, "relief": 1.14, "depthScale": 0.02, "base": 0.67, "bump": 1.31, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -39, "elevation": 39, "power": 3.5, "env": 0.57, "ev": -0.06
+  },
+  "chalkripples": {
+    "rough": -0.03, "metal": 0, "relief": 1.05, "depthScale": 0.02, "base": 0.47, "bump": 1.48, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.41
+  },
+  "cinderripples": {
+    "rough": 0, "metal": 0, "relief": 0.93, "depthScale": 0.02, "base": 0.43, "bump": 1.56, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -70, "elevation": 32, "power": 3.35, "env": 0.35, "ev": -0.39
+  },
+  "slagripples": {
+    "rough": -0.07, "metal": 0, "relief": 1.35, "depthScale": 0.025, "base": 0.69, "bump": 1.49, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.18
+  },
+  "chalksaltpan": {
+    "rough": -0.05, "metal": 0, "relief": 0.94, "depthScale": 0.015, "base": 0.5, "bump": 1.44, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -60, "elevation": 36, "power": 2.55, "env": 0.34, "ev": -0.4
+  },
+  "cindersaltpan": {
+    "rough": -0.02, "metal": 0, "relief": 0.88, "depthScale": 0.015, "base": 0.42, "bump": 1.12, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.36
+  },
+  "slagsaltpan": {
+    "rough": -0.12, "metal": 0, "relief": 0.94, "depthScale": 0.015, "base": 0.49, "bump": 1.26, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.17
+  },
+  "chalkslope": {
+    "rough": -0.09, "metal": 0, "relief": 0.85, "depthScale": 0.02, "base": 0.38, "bump": 1.3, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -70, "elevation": 32, "power": 3.35, "env": 0.35, "ev": -0.39
+  },
+  "cinderslope": {
+    "rough": -0.1, "metal": 0, "relief": 0.59, "depthScale": 0.025, "base": 0.16, "bump": 1.29, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -70, "elevation": 32, "power": 3.35, "env": 0.35, "ev": -0.29
+  },
+  "slagslope": {
+    "rough": -0.09, "metal": 0, "relief": 1.15, "depthScale": 0.015, "base": 0.61, "bump": 1.52, "ao": 0.96, "tiles": 1, "scale": 1,
+    "azimuth": -39, "elevation": 39, "power": 3.5, "env": 0.57, "ev": 0
+  },
+  "chalksylvan": {
+    "rough": -0.08, "metal": 0, "relief": 1.02, "depthScale": 0.015, "base": 0.45, "bump": 1.16, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.26
+  },
+  "cindersylvan": {
+    "rough": -0.08, "metal": 0, "relief": 0.9, "depthScale": 0.015, "base": 0.39, "bump": 1.07, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.34
+  },
+  "slagsylvan": {
+    "rough": -0.12, "metal": 0, "relief": 1.14, "depthScale": 0.015, "base": 0.51, "bump": 1.21, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -39, "elevation": 39, "power": 3.5, "env": 0.57, "ev": -0.03
+  },
+  "chalktolbachik": {
+    "rough": -0.07, "metal": 0, "relief": 0.83, "depthScale": 0.05, "base": 0.55, "bump": 1.19, "ao": 0.96, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.34
+  },
+  "cindertolbachik": {
+    "rough": -0.07, "metal": 0, "relief": 0.6, "depthScale": 0.055, "base": 0.23, "bump": 1.23, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.3
+  },
+  "slagtolbachik": {
+    "rough": -0.09, "metal": 0, "relief": 0.65, "depthScale": 0.06, "base": 0.31, "bump": 1.16, "ao": 0.93, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.12
+  },
+  "alluviumc": {
+    "rough": -0.08, "metal": 0, "relief": 0.57, "depthScale": 0.035, "base": 0.19, "bump": 1.19, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.3
+  },
+  "alluviumd": {
+    "rough": -0.09, "metal": 0, "relief": 0.71, "depthScale": 0.02, "base": 0.34, "bump": 1.27, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.36
+  },
+  "alluviumn": {
+    "rough": -0.09, "metal": 0, "relief": 0.53, "depthScale": 0.03, "base": 0.22, "bump": 1.25, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -70, "elevation": 32, "power": 3.35, "env": 0.35, "ev": -0.33
+  },
+  "alluviumv": {
+    "rough": -0.13, "metal": 0, "relief": 0.57, "depthScale": 0.03, "base": 0.19, "bump": 1.13, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.09
+  },
+  "chipsc": {
+    "rough": -0.07, "metal": 0, "relief": 0.75, "depthScale": 0.03, "base": 0.59, "bump": 1.17, "ao": 0.92, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.41
+  },
+  "chipsd": {
+    "rough": -0.05, "metal": 0, "relief": 0.61, "depthScale": 0.025, "base": 0.29, "bump": 1.22, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.36
+  },
+  "chipsn": {
+    "rough": -0.03, "metal": 0, "relief": 0.79, "depthScale": 0.025, "base": 0.47, "bump": 1.1, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.39
+  },
+  "chipsv": {
+    "rough": -0.08, "metal": 0, "relief": 0.69, "depthScale": 0.03, "base": 0.29, "bump": 1.18, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.14
+  },
+  "driftc": {
+    "rough": -0.09, "metal": 0, "relief": 0.97, "depthScale": 0.015, "base": 0.48, "bump": 1.17, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.47
+  },
+  "driftn": {
+    "rough": -0.04, "metal": 0, "relief": 0.7, "depthScale": 0.02, "base": 0.41, "bump": 1.09, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -48, "elevation": 16, "power": 2.65, "env": 0.38, "ev": -0.29
+  },
+  "driftv": {
+    "rough": -0.09, "metal": 0, "relief": 0.78, "depthScale": 0.015, "base": 0.5, "bump": 1.07, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.27
+  },
+  "fellc": {
+    "rough": -0.1, "metal": 0, "relief": 0.96, "depthScale": 0.03, "base": 0.55, "bump": 1.14, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.34
+  },
+  "felld": {
+    "rough": -0.11, "metal": 0, "relief": 0.92, "depthScale": 0.025, "base": 0.52, "bump": 1.22, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.36
+  },
+  "felln": {
+    "rough": -0.06, "metal": 0, "relief": 0.74, "depthScale": 0.025, "base": 0.62, "bump": 1.03, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.31
+  },
+  "fellv": {
+    "rough": -0.09, "metal": 0, "relief": 1.09, "depthScale": 0.02, "base": 0.4, "bump": 1.02, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.15
+  },
+  "gabbroc": {
+    "rough": -0.09, "metal": 0, "relief": 0.85, "depthScale": 0.03, "base": 0.46, "bump": 1.15, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.41
+  },
+  "gabbrod": {
+    "rough": -0.05, "metal": 0, "relief": 0.93, "depthScale": 0.025, "base": 0.54, "bump": 1.32, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.34
+  },
+  "gabbron": {
+    "rough": -0.08, "metal": 0, "relief": 0.9, "depthScale": 0.02, "base": 0.52, "bump": 1.26, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -70, "elevation": 32, "power": 3.35, "env": 0.35, "ev": -0.29
+  },
+  "gabbrov": {
+    "rough": -0.12, "metal": 0, "relief": 0.78, "depthScale": 0.03, "base": 0.48, "bump": 1.19, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -52, "elevation": 33, "power": 2.65, "env": 0.49, "ev": -0.09
+  },
+  "litterc": {
+    "rough": -0.07, "metal": 0, "relief": 0.78, "depthScale": 0.015, "base": 0.41, "bump": 1.04, "ao": 0.97, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.26
+  },
+  "litterd": {
+    "rough": -0.11, "metal": 0, "relief": 1.41, "depthScale": 0.01, "base": 0.53, "bump": 1.22, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.23
+  },
+  "littern": {
+    "rough": -0.07, "metal": 0, "relief": 0.62, "depthScale": 0.015, "base": 0.38, "bump": 1.02, "ao": 0.98, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.34
+  },
+  "litterv": {
+    "rough": -0.1, "metal": 0, "relief": 0.54, "depthScale": 0.015, "base": 0.28, "bump": 1.08, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.08
+  },
+  "lodec": {
+    "rough": -0.08, "metal": 0, "relief": 0.53, "depthScale": 0.02, "base": 0.84, "bump": 1.13, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -35, "elevation": 9, "power": 2.45, "env": 0.46, "ev": -0.29
+  },
+  "loded": {
+    "rough": -0.03, "metal": 0, "relief": 0.79, "depthScale": 0.015, "base": 0.39, "bump": 1.13, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.2
+  },
+  "loden": {
+    "rough": -0.05, "metal": 0, "relief": 0.92, "depthScale": 0.01, "base": 0.52, "bump": 1.09, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -48, "elevation": 16, "power": 2.65, "env": 0.38, "ev": -0.2
+  },
+  "lodev": {
+    "rough": -0.06, "metal": 0, "relief": 0.82, "depthScale": 0.015, "base": 0.43, "bump": 1.17, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -52, "elevation": 33, "power": 2.65, "env": 0.49, "ev": -0.11
+  },
+  "mirec": {
+    "rough": -0.13, "metal": 0, "relief": 0.61, "depthScale": 0.03, "base": 0.27, "bump": 1.09, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.22
+  },
+  "mired": {
+    "rough": -0.15, "metal": 0, "relief": 0.74, "depthScale": 0.015, "base": 0.34, "bump": 1.22, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.32
+  },
+  "miren": {
+    "rough": -0.18, "metal": 0, "relief": 0.63, "depthScale": 0.02, "base": 0.39, "bump": 1.18, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -35, "elevation": 9, "power": 2.45, "env": 0.46, "ev": -0.25
+  },
+  "mirev": {
+    "rough": -0.15, "metal": 0, "relief": 0.62, "depthScale": 0.02, "base": 0.31, "bump": 1.14, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -39, "elevation": 39, "power": 3.5, "env": 0.57, "ev": -0.05
+  },
+  "mudflatc": {
+    "rough": -0.05, "metal": 0, "relief": 0.67, "depthScale": 0.025, "base": 0.36, "bump": 1.44, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.36
+  },
+  "mudflatd": {
+    "rough": -0.06, "metal": 0, "relief": 0.74, "depthScale": 0.02, "base": 0.57, "bump": 1.38, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.38
+  },
+  "mudflatn": {
+    "rough": -0.07, "metal": 0, "relief": 1.4, "depthScale": 0.01, "base": 0.55, "bump": 1.12, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -56, "elevation": 37, "power": 3.05, "env": 0.39, "ev": -0.45
+  },
+  "mudflatv": {
+    "rough": -0.1, "metal": 0, "relief": 0.88, "depthScale": 0.015, "base": 0.46, "bump": 1.28, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.21
+  },
+  "parkc": {
+    "rough": -0.06, "metal": 0, "relief": 0.89, "depthScale": 0.02, "base": 0.42, "bump": 1.11, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.21
+  },
+  "parkd": {
+    "rough": -0.04, "metal": 0, "relief": 0.84, "depthScale": 0.02, "base": 0.38, "bump": 1.14, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.38
+  },
+  "parkn": {
+    "rough": -0.08, "metal": 0, "relief": 0.57, "depthScale": 0.025, "base": 0.25, "bump": 1.22, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.28
+  },
+  "parkv": {
+    "rough": -0.05, "metal": 0, "relief": 0.79, "depthScale": 0.02, "base": 0.31, "bump": 1.33, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -39, "elevation": 39, "power": 3.5, "env": 0.57, "ev": -0.06
+  },
+  "shelfc": {
+    "rough": -0.11, "metal": 0, "relief": 0.75, "depthScale": 0.03, "base": 0.66, "bump": 1.15, "ao": 0.99, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.3
+  },
+  "shelfd": {
+    "rough": -0.09, "metal": 0, "relief": 0.9, "depthScale": 0.025, "base": 0.5, "bump": 1.15, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.23
+  },
+  "shelfn": {
+    "rough": -0.08, "metal": 0, "relief": 0.82, "depthScale": 0.025, "base": 0.48, "bump": 1.27, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -51, "elevation": 52, "power": 3.4, "env": 0.44, "ev": -0.29
+  },
+  "shelfv": {
+    "rough": -0.11, "metal": 0, "relief": 0.8, "depthScale": 0.03, "base": 0.59, "bump": 1.23, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.12
+  },
+  "trackedc": {
+    "rough": -0.04, "metal": 0, "relief": 0.8, "depthScale": 0.02, "base": 0.47, "bump": 1.24, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -70, "elevation": 32, "power": 3.35, "env": 0.35, "ev": -0.34
+  },
+  "trackedd": {
+    "rough": -0.06, "metal": 0, "relief": 0.72, "depthScale": 0.025, "base": 0.64, "bump": 1.44, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.38
+  },
+  "trackedn": {
+    "rough": -0.08, "metal": 0, "relief": 0.73, "depthScale": 0.025, "base": 0.64, "bump": 1.29, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.3
+  },
+  "trackedv": {
+    "rough": -0.1, "metal": 0, "relief": 0.99, "depthScale": 0.015, "base": 0.51, "bump": 1.18, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.13
+  },
+  "trailc": {
+    "rough": -0.07, "metal": 0, "relief": 0.87, "depthScale": 0.015, "base": 0.49, "bump": 1.09, "ao": 0.99, "tiles": 1, "scale": 1,
+    "azimuth": -50, "elevation": 35, "power": 3.15, "env": 0.47, "ev": -0.28
+  },
+  "traild": {
+    "rough": -0.06, "metal": 0, "relief": 0.66, "depthScale": 0.025, "base": 0.34, "bump": 1.37, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.34
+  },
+  "trailn": {
+    "rough": -0.08, "metal": 0, "relief": 0.7, "depthScale": 0.025, "base": 0.35, "bump": 1.21, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.29
+  },
+  "trailv": {
+    "rough": -0.07, "metal": 0, "relief": 0.64, "depthScale": 0.025, "base": 0.23, "bump": 1.13, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -43, "elevation": 24, "power": 2.95, "env": 0.45, "ev": -0.13
+  },
+  "veinsc": {
+    "rough": -0.06, "metal": 0, "relief": 0.62, "depthScale": 0.01, "base": 0.51, "bump": 1.08, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -48, "elevation": 16, "power": 2.65, "env": 0.38, "ev": -0.21
+  },
+  "veinsd": {
+    "rough": -0.08, "metal": 0, "relief": 0.89, "depthScale": 0.005, "base": 0.52, "bump": 0.98, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -35, "elevation": 9, "power": 2.45, "env": 0.46, "ev": -0.12
+  },
+  "veinsn": {
+    "rough": -0.01, "metal": 0, "relief": 0.79, "depthScale": 0.01, "base": 0.4, "bump": 1.19, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.21
+  },
+  "veinsv": {
+    "rough": -0.07, "metal": 0, "relief": 0.77, "depthScale": 0.01, "base": 0.41, "bump": 1.07, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -52, "elevation": 33, "power": 2.65, "env": 0.49, "ev": -0.08
+  },
+  "washoutc": {
+    "rough": -0.09, "metal": 0, "relief": 0.56, "depthScale": 0.04, "base": 0.18, "bump": 1.24, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -64, "elevation": 24, "power": 3.55, "env": 0.39, "ev": -0.32
+  },
+  "washoutd": {
+    "rough": -0.06, "metal": 0, "relief": 0.83, "depthScale": 0.02, "base": 0.44, "bump": 1.26, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.32
+  },
+  "washoutn": {
+    "rough": -0.06, "metal": 0, "relief": 0.65, "depthScale": 0.03, "base": 0.33, "bump": 1.27, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -70, "elevation": 32, "power": 3.35, "env": 0.35, "ev": -0.29
+  },
+  "washoutv": {
+    "rough": -0.11, "metal": 0, "relief": 0.51, "depthScale": 0.04, "base": 0.15, "bump": 1.25, "ao": 1, "tiles": 1, "scale": 1,
+    "azimuth": -58, "elevation": 30, "power": 3.15, "env": 0.44, "ev": -0.11
+  }
+}
