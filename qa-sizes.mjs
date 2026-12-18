@@ -14,7 +14,7 @@ try{
  if(process.env.PBR_FIXTURE){
    await page.route('**/maps/cryogen/**/*.png',route=>route.fulfill({path:process.env.PBR_FIXTURE+new URL(route.request().url()).pathname,contentType:'image/png'}))
  }
- const ready=()=>page.waitForFunction(()=>document.querySelector('#loading')?.hidden,null,{timeout:150000})
+ const ready=()=>page.locator('#loading[hidden]').waitFor({state:'attached',timeout:150000})
  const pressed=id=>page.getAttribute('#'+id+' [aria-pressed=true]','data-size')
  async function test(size,kind,depth){
    const value=String(size)
