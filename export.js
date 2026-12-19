@@ -1,6 +1,6 @@
 import pkg from './package.json' with {type:'json'}
 import {dimensions} from './dimensions.js'
-import {asset,mapPath,channels} from './request.js'
+import {asset,mapError,mapPath,channels} from './request.js'
 import {decode,encode} from 'fast-png'
 import {zipSync,strToU8} from 'fflate'
 
@@ -17,7 +17,7 @@ export async function build({m,s,kind,size},load=asset,license=__PBR_LICENSE__){
  const maps=channels
  const get=async k=>{
     const r=await load(mapPath(id,k,size))
-    if(!r.ok)throw Error('Missing '+k)
+    if(!r.ok)throw mapError(r,k)
     return new Uint8Array(await r.arrayBuffer())
  }
  const inputs=await Promise.all(maps.map(get))
@@ -76,5 +76,5 @@ export async function build({m,s,kind,size},load=asset,license=__PBR_LICENSE__){
 }
 if(typeof self!=='undefined')self.onmessage=async({data})=>{
  try{const bytes=await build(data);postMessage({bytes},[bytes.buffer])}
- catch(e){postMessage({error:e.message})}
+ catch(e){postMessage({error:e.message,retryAfter:e.retryAfter})}
 }

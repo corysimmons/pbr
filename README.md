@@ -81,6 +81,12 @@ Drag to orbit, right-drag or use two fingers to pan, and Shift-drag to change th
 - Edit `presets.json`, `tile-sizes.json` or `tags.json`, run `node tools/sync-metadata.mjs` and rebuild. Refresh the measured catalog with `python3 api/measure.py` and rebuild. Use `python3 api/sheets.py` after changing thumbnails or physical widths and run the build again to publish the sheets. Run `node tools/sync-metadata.mjs --check` and `python3 api/sheets.py --check` to verify the published labels against the build. The analysis tools use Pillow.
 - Run `node qa-sizes.mjs` to exercise the three resolutions and check exported PNG sizes and depth.
 
+### GitHub download caching
+
+Run `node --test qa-worker.mjs` to test caching and retries without contacting GitHub. In Worker mode, the default 2K preview uses static WebP files. PNG downloads use a release-specific cache key with a 30-day edge lifetime and a one-day browser lifetime. Cache entries may be evicted earlier.
+
+Within each Cloudflare data center, a separate Cache API namespace holds temporary GitHub links for up to 30 minutes and records upstream cooldowns. Cached PNGs remain available while GitHub is busy. A throttled miss returns HTTP 503 with `Retry-After`. The viewer and ZIP exporter respect that delay and retry at most twice. The Worker makes no automatic upstream retries and requires only the existing `ASSETS` binding.
+
 ## Generate textures and releases
 
 The generator evaluates 51 families of periodic procedural fields at 4096 × 4096 on CUDA. The maps share the same wear masks and shapes. The smaller sizes use linear-light averaging for color and normalized vector averages for normals. Height stays at 16 bits in every PNG.

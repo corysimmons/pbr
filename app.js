@@ -1,6 +1,6 @@
 import {installHelp} from './help.js'
 import {dimensions} from './dimensions.js'
-import {asset,mapPath,previewPath} from './request.js'
+import {asset,mapError,mapPath,previewPath} from './request.js'
 import {createStage} from './stage.js'
 const $=id=>document.getElementById(id)
 const ico={
@@ -327,7 +327,7 @@ async function select(m,resizing=false){
        await Promise.all(['albedo','normal','arm','height'].map(async (channel,i)=>{
          const path=level===512||level===2048?previewPath(m.id,channel,level):mapPath(m.id,channel,level)
          const r=await asset(path,signal)
-         if(!r.ok)throw Error('Missing '+channel)
+         if(!r.ok)throw mapError(r,channel)
          const bit=await createImageBitmap(await r.blob(),{imageOrientation:'flipY',colorSpaceConversion:'none',premultiplyAlpha:'none'})
          if(disposed||signal.aborted||bit.width!==level||bit.height!==level){bit.close();throw Error('Invalid texture size')}
          bits[i]=bit
@@ -346,8 +346,11 @@ async function select(m,resizing=false){
    await show(size)
    if(index===seq)$('loading').hidden=true
  }catch(error){
-   if(index===seq){$('loading').classList.remove('progress');$('loading').textContent='Could not load maps. Select the material again to retry.';console.error(error)}
+   if(index===seq){$('loading').classList.remove('progress');$('loading').textContent=error.retryAfter?busyMessage(error.retryAfter):'Could not load maps. Select the material again to retry.';console.error(error)}
  }
+}
+function busyMessage(seconds){
+ return 'Texture downloads are busy. Try again in '+seconds+(seconds===1?' second.':' seconds.')
 }
 function format(){
  let type=$('kind').value,raw=type==='original'
@@ -381,7 +384,7 @@ $('download').onclick=()=>{
  job.onerror=e=>{finish();$('sourceSize').textContent='Export failed. Retry or choose a smaller size.';console.error(e)}
  job.onmessage=({data})=>{
    if(data.packing){btn.textContent='Packing '+sizeLabel(size)+' maps…';return}
-   if(data.error){finish();$('sourceSize').textContent='Export failed. Retry or choose a smaller size.';return}
+   if(data.error){finish();$('sourceSize').textContent=data.retryAfter?busyMessage(data.retryAfter):'Export failed. Retry or choose a smaller size.';return}
    const a=document.createElement('a')
    a.download=m.id+'-'+kind+'-'+size+'.zip'
    a.href=URL.createObjectURL(new Blob([data.bytes],{type:'application/zip'}))
